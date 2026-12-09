@@ -8,3 +8,14 @@ __pycache__/
 *.pyc
 *.tmp
 GeoStory-Pack/workspace/_styletest/
+# per-project generated media (regenerable or too heavy for git)
+GeoStory-Pack/workspace/*/plates/
+GeoStory-Pack/workspace/*/plates.done
+GeoStory-Pack/workspace/*/characters/
+GeoStory-Pack/workspace/*/bg/
+GeoStory-Pack/workspace/*/*.wav
+GeoStory-Pack/workspace/*/*.mp3
+GeoStory-Pack/workspace/*/*.log
+GeoStory-Pack/workspace/*/check.jpg
+GeoStory-Pack/workspace/*/.spec_resolved.json
+GeoStory-Pack/workspace/*/frames_preview/

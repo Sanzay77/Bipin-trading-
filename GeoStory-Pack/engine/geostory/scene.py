@@ -13,6 +13,13 @@ class Workspace:
     def __init__(self, root): self.root = root; self.plates = os.path.join(root, 'plates'); self.envs = os.path.join(root, 'envs'); self.chars = os.path.join(root, 'characters'); self.assets = os.path.join(root, 'assets')
 
 # ------------------------------------------------------------------ map plates
+def _unwrap_lon(ring):
+    a = np.array(ring, np.float64)
+    if len(a) < 2: return a
+    d = np.diff(a[:, 0]); d -= 360 * np.round(d / 360); lon = np.concatenate([[a[0, 0]], a[0, 0] + np.cumsum(d)])
+    if lon.min() < -180: lon += 360
+    elif lon.max() > 360: lon -= 360
+    a[:, 0] = lon; return a
 class MapPlate:
     cache = {}
     def __init__(self, ws, name):
@@ -28,10 +35,11 @@ class MapPlate:
     def px(self, ll): return self.meta.xy(ll[0], ll[1])
     def pxs(self, lls): return np.array([self.meta.xy(a, b) for a, b in lls], np.float32)
     def region_rings(self, name):
-        out = []
-        for r in self.regions:
-            if r['name'] and name.lower() in r['name'].lower():
-                for poly in r['polygons']: out.append([self.pxs(ring) for ring in poly])
+        # exact name first ('India' must not also pick 'Indian Ocean Ter.'), substring only as a fallback;
+        # rings crossing the 180th meridian (Russia, Fiji...) are unwrapped so they never smear a band across the map
+        nl = name.lower(); exact = [r for r in self.regions if r['name'] and r['name'].lower() == nl]; out = []
+        for r in exact or [r for r in self.regions if r['name'] and nl in r['name'].lower()]:
+            for poly in r['polygons']: out.append([self.pxs(_unwrap_lon(ring)) for ring in poly])
         return out
     def zoom_for_km(self, view_km, lat=None): return W / (view_km / self.meta.km_per_px(lat))
 
@@ -163,12 +171,12 @@ def S_bars(img, d, t, ctx):
         put_text(img, f"{val:0.0f}{d.get('unit', '%')}", px + pw - 70 * k, y_ - 4 * k, pr, 1, 0, wt='ExtraBold' if hi else 'SemiBold', size=int(34 * k), fill=col, shad=False)
 def S_text(img, d, t, ctx):
     p = e_back(seg(t, d['t0'], d['t0'] + .35)) * (1 - sm(d.get('t1', 1e9) - .35, d.get('t1', 1e9), t))
-    if p > 0: put_text(img, d['text'], d['pos'][0] * W, d['pos'][1] * H + (1 - clamp(p)) * 14, clamp(p), min(1.05, p), d.get('rot', 0), wt=d.get('weight', 'ExtraBold'), size=d.get('size', 100), fill=tuple(d.get('color', [255, 255, 255])), stroke=d.get('stroke', 0), sfill=tuple(d.get('stroke_color', [0, 0, 0])))
+    if p > 0: put_text(img, d['text'], d['pos'][0] * W, d['pos'][1] * H + (1 - clamp(p)) * 14 * K, clamp(p), min(1.05, p), d.get('rot', 0), wt=d.get('weight', 'ExtraBold'), size=int(d.get('size', 100) * K), fill=tuple(d.get('color', [255, 255, 255])), stroke=d.get('stroke', 0), sfill=tuple(d.get('stroke_color', [0, 0, 0])))
 def S_counter(img, d, t, ctx):
     p = e_out(seg(t, d['t0'], d['t0'] + d.get('dur', 1.0))); a = sm(d['t0'] - .0, d['t0'] + .25, t) * (1 - sm(d.get('t1', 1e9) - .3, d.get('t1', 1e9), t))
     if a <= 0: return
     val = d.get('from', 0) + (d['to'] - d.get('from', 0)) * p; txt = f"{d.get('prefix', '')}{val:,.{d.get('decimals', 0)}f}{d.get('suffix', '')}"; x, y = d['pos'][0] * W, d['pos'][1] * H; col = tuple(d.get('color', [120, 255, 130]))
-    put_text(img, txt, x, y, a, 1.0, 0, wt='ExtraBold', size=d.get('size', 150), fill=col); lay = np.zeros((H, W, 3), np.float32); put_text(lay, txt, x, y, 1.0, 1.0, 0, wt='ExtraBold', size=d.get('size', 150), fill=col, shad=False); img += cv2.GaussianBlur(lay, (0, 0), 22) * .9 * a
+    put_text(img, txt, x, y, a, 1.0, 0, wt='ExtraBold', size=int(d.get('size', 150) * K), fill=col); lay = np.zeros((H, W, 3), np.float32); put_text(lay, txt, x, y, 1.0, 1.0, 0, wt='ExtraBold', size=int(d.get('size', 150) * K), fill=col, shad=False); img += cv2.GaussianBlur(lay, (0, 0), 22 * K) * .9 * a
 def _stamp_spr(txt, color, size):
     k = ('stamp', txt, tuple(color), size)
     if k in C._TXT: return C._TXT[k]
@@ -188,11 +196,11 @@ def person(img, x, y, h, color=(255, 255, 255), a=1.0, arms_up=0.0):
     ay = y - h * .72; ex = h * .3; ey = lerp(h * .30, -h * .22, arms_up)
     for sx in (-1, 1): cv2.line(img, (int(x + sx * h * .17), int(ay)), (int(x + sx * ex), int(ay + ey)), c, max(2, int(h * .09)), cv2.LINE_AA)
 def S_pictos(img, d, t, ctx):
-    n = d['count']; cols = d.get('cols', min(n, 8)); h = d.get('h', 110 if W > H else 90); x0, y0 = d['pos'][0] * W, d['pos'][1] * H
+    n = d['count']; cols = d.get('cols', min(n, 8)); h = d.get('h', 110 if W > H else 90) * K; x0, y0 = d['pos'][0] * W, d['pos'][1] * H
     for i in range(n):
         p = e_back(seg(t, d['t0'] + .06 * i, d['t0'] + .06 * i + .35)); out = 1 - sm(d.get('t1', 1e9), d.get('t1', 1e9) + .4, t)
-        if p > 0: r, c = divmod(i, cols); person(img, x0 + (c - cols / 2) * h * .62, y0 + r * h * 1.05 + (1 - clamp(p)) * 60, h, tuple(d.get('color', [255, 255, 255])), clamp(p) * out, d.get('arms_up', 0) * (.5 + .5 * math.sin(t * 8 + i)))
-    if d.get('label'): put_text(img, d['label'], x0, y0 - h * 1.5, e_out(seg(t, d['t0'], d['t0'] + .4)), 1.0, 0, wt='ExtraBold', size=d.get('size', 80), fill=(255, 226, 60))
+        if p > 0: r, c = divmod(i, cols); person(img, x0 + (c - cols / 2) * h * .62, y0 + r * h * 1.05 + (1 - clamp(p)) * 60 * K, h, tuple(d.get('color', [255, 255, 255])), clamp(p) * out, d.get('arms_up', 0) * (.5 + .5 * math.sin(t * 8 + i)))
+    if d.get('label'): put_text(img, d['label'], x0, y0 - h * 1.5, e_out(seg(t, d['t0'], d['t0'] + .4)), 1.0, 0, wt='ExtraBold', size=int(d.get('size', 80) * K), fill=(255, 226, 60))
 def S_sticker(img, d, t, ctx):
     p = e_back(seg(t, d['t0'], d['t0'] + .4)) * (1 - sm(d.get('t1', 1e9) - .3, d.get('t1', 1e9), t))
     if p > 0: spr = load_sprite(os.path.join(ctx['ws'].root, d['file']), d.get('scale', 1.0), crop=False); blit(img, spr, d['pos'][0] * W, d['pos'][1] * H, clamp(p) * d.get('size', 1), clamp(p) * d.get('size', 1), d.get('rot', 0), clamp(p))
@@ -356,6 +364,11 @@ def L_zonefill(img, cam, mp, d, t, ctx):
         for p in d['clip']:
             q = cam.projp(mp.pxs(p)); cv2.fillPoly(cm, [np.round((q - off) * 16).astype(np.int32)], 1.0, cv2.LINE_AA, shift=4)
         m *= cm
+    if d.get('exclude'):   # lon/lat rings cut out of the fill (e.g. internationally disputed areas not to be coloured)
+        em = np.zeros((h_, w_), np.float32)
+        for p in d['exclude']:
+            q = cam.projp(mp.pxs(p)); cv2.fillPoly(em, [np.round((q - off) * 16).astype(np.int32)], 1.0, cv2.LINE_AA, shift=4)
+        m *= (1 - em)
     if d.get('land_only', True):
         if ctx.get('_lm_key') != (id(cam), mp.meta.name if hasattr(mp.meta, 'name') else 0, t): ctx['_lm'] = np.clip((mp.land_plate().render(cam, 'const', (0, 0, 0))[..., 0] / 255.0 - .35) * 4, 0, 1); ctx['_lm_key'] = (id(cam), mp.meta.name if hasattr(mp.meta, 'name') else 0, t)
         m *= ctx['_lm'][y0:y1, x0:x1]

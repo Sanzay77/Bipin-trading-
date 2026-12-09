@@ -1,0 +1,365 @@
+{
+"workspace": "/home/user/Bipin-trading-/GeoStory-Pack/workspace/brics-dollar",
+"format": "9x16",
+"t": 0.5,
+"shot": {
+"type": "map",
+"plate": "world",
+"camera": [
+{
+"t": 0,
+"lonlat": [
+76,
+30
+],
+"view_km": 9400,
+"pitch": 0.1
+},
+{
+"t": 1,
+"lonlat": [
+76,
+30
+],
+"view_km": 9400,
+"pitch": 0.1
+}
+],
+"layers": [
+{
+"type": "zonefill",
+"t0": -5,
+"regions": [
+"Russia"
+],
+"color": [
+236,
+142,
+40
+],
+"fill_s": 0.5,
+"fill_a": 0.85,
+"rim": 4,
+"rim_gain": 0.6,
+"sweep": false,
+"exclude": [
+[
+[
+32.3,
+45.35
+],
+[
+33.4,
+46.25
+],
+[
+34.7,
+46.2
+],
+[
+35.5,
+45.55
+],
+[
+36.62,
+45.5
+],
+[
+36.62,
+44.95
+],
+[
+35.3,
+44.5
+],
+[
+33.7,
+44.3
+],
+[
+32.3,
+45.1
+]
+]
+]
+},
+{
+"type": "zonefill",
+"t0": -5,
+"regions": [
+"China"
+],
+"color": [
+236,
+142,
+40
+],
+"fill_s": 0.5,
+"fill_a": 0.85,
+"rim": 4,
+"rim_gain": 0.6,
+"sweep": false
+},
+{
+"type": "zonefill",
+"t0": -5,
+"regions": [
+"India"
+],
+"color": [
+236,
+142,
+40
+],
+"fill_s": 0.5,
+"fill_a": 0.85,
+"rim": 4,
+"rim_gain": 0.6,
+"sweep": false
+},
+{
+"type": "zonefill",
+"t0": -5,
+"regions": [
+"Iran"
+],
+"color": [
+236,
+142,
+40
+],
+"fill_s": 0.5,
+"fill_a": 0.85,
+"rim": 4,
+"rim_gain": 0.6,
+"sweep": false
+},
+{
+"type": "zonefill",
+"t0": -5,
+"regions": [
+"United Arab Emirates"
+],
+"color": [
+236,
+142,
+40
+],
+"fill_s": 0.5,
+"fill_a": 0.85,
+"rim": 4,
+"rim_gain": 0.6,
+"sweep": false
+},
+{
+"type": "zonefill",
+"t0": -5,
+"regions": [
+"Egypt"
+],
+"color": [
+236,
+142,
+40
+],
+"fill_s": 0.5,
+"fill_a": 0.85,
+"rim": 4,
+"rim_gain": 0.6,
+"sweep": false
+},
+{
+"type": "zonefill",
+"t0": -5,
+"regions": [
+"Ethiopia"
+],
+"color": [
+236,
+142,
+40
+],
+"fill_s": 0.5,
+"fill_a": 0.85,
+"rim": 4,
+"rim_gain": 0.6,
+"sweep": false
+},
+{
+"type": "zonefill",
+"t0": -5,
+"regions": [
+"Indonesia"
+],
+"color": [
+236,
+142,
+40
+],
+"fill_s": 0.5,
+"fill_a": 0.85,
+"rim": 4,
+"rim_gain": 0.6,
+"sweep": false
+},
+{
+"type": "zonefill",
+"t0": -5,
+"regions": [
+"Brazil"
+],
+"color": [
+236,
+142,
+40
+],
+"fill_s": 0.5,
+"fill_a": 0.85,
+"rim": 4,
+"rim_gain": 0.6,
+"sweep": false
+},
+{
+"type": "zonefill",
+"t0": -5,
+"regions": [
+"South Africa"
+],
+"color": [
+236,
+142,
+40
+],
+"fill_s": 0.5,
+"fill_a": 0.85,
+"rim": 4,
+"rim_gain": 0.6,
+"sweep": false
+},
+{
+"type": "panel",
+"t0": -1,
+"box": [
+0,
+0,
+1,
+1
+],
+"alpha": 0.25
+},
+{
+"type": "sprite",
+"file": "@dollar",
+"t0": 0,
+"pos": [
+0.5,
+0.47
+],
+"size": 0.8,
+"rot": -0.06,
+"bob": 0,
+"face": {
+"look": [
+[
+0,
+[
+-0.3,
+0.5
+]
+]
+],
+"mouth": [
+[
+0,
+"o"
+]
+],
+"brow": [
+[
+0,
+"worried"
+]
+],
+"sweat": true
+}
+},
+{
+"type": "sprite",
+"file": "@coin:¥:#d23c3c",
+"t0": 0,
+"pos": [
+0.2,
+0.31
+],
+"size": 0.19,
+"rot": -0.2,
+"bob": 0
+},
+{
+"type": "sprite",
+"file": "@coin:₹:#e98a15",
+"t0": 0,
+"pos": [
+0.83,
+0.33
+],
+"size": 0.18,
+"rot": 0.2,
+"bob": 0
+},
+{
+"type": "sprite",
+"file": "@coin:₽:#2f5fb3",
+"t0": 0,
+"pos": [
+0.17,
+0.62
+],
+"size": 0.17,
+"rot": 0.15,
+"bob": 0
+},
+{
+"type": "sprite",
+"file": "@coin:R$:#1f9d55",
+"t0": 0,
+"pos": [
+0.84,
+0.61
+],
+"size": 0.18,
+"rot": -0.15,
+"bob": 0
+}
+]
+},
+"characters": [
+{
+"id": "cn_delegate",
+"state": "grin",
+"x": 0.27,
+"y": 1.0,
+"h": 0.3
+},
+{
+"id": "us_official",
+"state": "shock",
+"x": 0.74,
+"y": 1.0,
+"h": 0.31,
+"flip": true
+}
+],
+"text": {
+"words": [
+"BRICS",
+"VS",
+"DOLLAR"
+],
+"highlight": [
+"DOLLAR"
+],
+"pos": "top",
+"size": 120
+}
+}

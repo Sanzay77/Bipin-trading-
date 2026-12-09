@@ -1,0 +1,113 @@
+{
+"workspace": "/home/user/Bipin-trading-/GeoStory-Pack/workspace/brics-dollar",
+"format": "9x16",
+"t": 0.5,
+"shot": {
+"type": "photo",
+"image": "bg/_preview_vault.png",
+"camera": {
+"push": [
+1.06,
+1.06
+]
+},
+"characters": [],
+"layers": [
+{
+"type": "panel",
+"t0": -1,
+"box": [
+0.16,
+0.28,
+0.84,
+0.47
+],
+"alpha": 0.5
+},
+{
+"type": "bigtext",
+"t0": -1,
+"text": "57%",
+"pos": [
+0.5,
+0.375
+],
+"size": 230,
+"color": [
+235,
+255,
+235
+],
+"glow": [
+90,
+255,
+110
+]
+},
+{
+"type": "sprite",
+"file": "@dollar",
+"t0": 0,
+"pos": [
+0.5,
+0.6
+],
+"size": 0.72,
+"rot": 0.05,
+"bob": 0,
+"face": {
+"look": [
+[
+0,
+[
+0,
+-0.4
+]
+]
+],
+"mouth": [
+[
+0,
+"grin"
+]
+],
+"brow": [
+[
+0,
+"up"
+]
+]
+}
+}
+]
+},
+"characters": [
+{
+"id": "us_official",
+"state": "grin",
+"x": 0.3,
+"y": 1.0,
+"h": 0.3
+},
+{
+"id": "br_delegate",
+"state": "worried",
+"x": 0.74,
+"y": 1.0,
+"h": 0.29,
+"flip": true
+}
+],
+"text": {
+"words": [
+"DOLLAR",
+"STILL",
+"KING?"
+],
+"highlight": [
+"KING?"
+],
+"pos": "top",
+"size": 120
+}
+}

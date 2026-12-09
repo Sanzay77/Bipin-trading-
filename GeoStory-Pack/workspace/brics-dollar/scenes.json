@@ -1,0 +1,4403 @@
+{
+ "format": "9x16",
+ "fps": 30,
+ "tail": 0.6,
+ "exposure": 1.05,
+ "voice": "voiceover.wav",
+ "captions": {
+  "words": "words.json",
+  "y": 0.715,
+  "size": 42,
+  "stroke": 3
+ },
+ "shots": [
+  {
+   "type": "map",
+   "t0": 0,
+   "t1": 12.3,
+   "plate": "world",
+   "tilt_shift": 0,
+   "camera": [
+    {
+     "t": 0,
+     "lonlat": [
+      -96,
+      39
+     ],
+     "view_km": 6600,
+     "rot": -0.03,
+     "pitch": 0.08
+    },
+    {
+     "t": 2.7,
+     "lonlat": [
+      -86,
+      36
+     ],
+     "view_km": 7800,
+     "rot": 0,
+     "pitch": 0.1
+    },
+    {
+     "t": 3.4,
+     "lonlat": [
+      -72,
+      33
+     ],
+     "view_km": 8600
+    },
+    {
+     "t": 5.4,
+     "lonlat": [
+      74,
+      30
+     ],
+     "view_km": 9800
+    },
+    {
+     "t": 9.0,
+     "lonlat": [
+      80,
+      32
+     ],
+     "view_km": 9400
+    },
+    {
+     "t": 10.1,
+     "lonlat": [
+      92,
+      40
+     ],
+     "view_km": 8200
+    },
+    {
+     "t": 12.3,
+     "lonlat": [
+      88,
+      37
+     ],
+     "view_km": 8600
+    }
+   ],
+   "layers": [
+    {
+     "type": "zonefill",
+     "t0": 0.05,
+     "regions": [
+      "United States of America"
+     ],
+     "color": [
+      70,
+      196,
+      200
+     ],
+     "fill_s": 0.6,
+     "fill_a": 0.8,
+     "rim": 4,
+     "rim_gain": 0.5,
+     "sweep": false
+    },
+    {
+     "type": "fly",
+     "from": [
+      -77.0,
+      38.9
+     ],
+     "to": [
+      -0.1,
+      51.5
+     ],
+     "t0": 1.45,
+     "dur": 1.1,
+     "file": "@coin:$:#3c8d4f",
+     "size": 0.065,
+     "arc": 0.25,
+     "count": 1,
+     "every": 0.3
+    },
+    {
+     "type": "fly",
+     "from": [
+      -77.0,
+      38.9
+     ],
+     "to": [
+      3.4,
+      6.5
+     ],
+     "t0": 1.5899999999999999,
+     "dur": 1.1,
+     "file": "@coin:$:#3c8d4f",
+     "size": 0.065,
+     "arc": 0.25,
+     "count": 1,
+     "every": 0.3
+    },
+    {
+     "type": "fly",
+     "from": [
+      -77.0,
+      38.9
+     ],
+     "to": [
+      -46.6,
+      -23.5
+     ],
+     "t0": 1.73,
+     "dur": 1.1,
+     "file": "@coin:$:#3c8d4f",
+     "size": 0.065,
+     "arc": 0.25,
+     "count": 1,
+     "every": 0.3
+    },
+    {
+     "type": "fly",
+     "from": [
+      -77.0,
+      38.9
+     ],
+     "to": [
+      -99.1,
+      19.4
+     ],
+     "t0": 1.87,
+     "dur": 1.1,
+     "file": "@coin:$:#3c8d4f",
+     "size": 0.065,
+     "arc": 0.25,
+     "count": 1,
+     "every": 0.3
+    },
+    {
+     "type": "fly",
+     "from": [
+      -77.0,
+      38.9
+     ],
+     "to": [
+      -9.1,
+      38.7
+     ],
+     "t0": 2.01,
+     "dur": 1.1,
+     "file": "@coin:$:#3c8d4f",
+     "size": 0.065,
+     "arc": 0.25,
+     "count": 1,
+     "every": 0.3
+    },
+    {
+     "type": "zonefill",
+     "t0": 5.45,
+     "regions": [
+      "Russia"
+     ],
+     "color": [
+      236,
+      142,
+      40
+     ],
+     "fill_s": 1.3,
+     "fill_a": 0.8,
+     "rim": 4,
+     "rim_gain": 0.5,
+     "sweep": false,
+     "exclude": [
+      [
+       [
+        32.3,
+        45.35
+       ],
+       [
+        33.4,
+        46.25
+       ],
+       [
+        34.7,
+        46.2
+       ],
+       [
+        35.5,
+        45.55
+       ],
+       [
+        36.62,
+        45.5
+       ],
+       [
+        36.62,
+        44.95
+       ],
+       [
+        35.3,
+        44.5
+       ],
+       [
+        33.7,
+        44.3
+       ],
+       [
+        32.3,
+        45.1
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "zonefill",
+     "t0": 5.51,
+     "regions": [
+      "China"
+     ],
+     "color": [
+      236,
+      142,
+      40
+     ],
+     "fill_s": 1.3,
+     "fill_a": 0.8,
+     "rim": 4,
+     "rim_gain": 0.5,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 5.57,
+     "regions": [
+      "India"
+     ],
+     "color": [
+      236,
+      142,
+      40
+     ],
+     "fill_s": 1.3,
+     "fill_a": 0.8,
+     "rim": 4,
+     "rim_gain": 0.5,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 5.63,
+     "regions": [
+      "Iran"
+     ],
+     "color": [
+      236,
+      142,
+      40
+     ],
+     "fill_s": 1.3,
+     "fill_a": 0.8,
+     "rim": 4,
+     "rim_gain": 0.5,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 5.69,
+     "regions": [
+      "United Arab Emirates"
+     ],
+     "color": [
+      236,
+      142,
+      40
+     ],
+     "fill_s": 1.3,
+     "fill_a": 0.8,
+     "rim": 4,
+     "rim_gain": 0.5,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 5.75,
+     "regions": [
+      "Egypt"
+     ],
+     "color": [
+      236,
+      142,
+      40
+     ],
+     "fill_s": 1.3,
+     "fill_a": 0.8,
+     "rim": 4,
+     "rim_gain": 0.5,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 5.8100000000000005,
+     "regions": [
+      "Ethiopia"
+     ],
+     "color": [
+      236,
+      142,
+      40
+     ],
+     "fill_s": 1.3,
+     "fill_a": 0.8,
+     "rim": 4,
+     "rim_gain": 0.5,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 5.87,
+     "regions": [
+      "Indonesia"
+     ],
+     "color": [
+      236,
+      142,
+      40
+     ],
+     "fill_s": 1.3,
+     "fill_a": 0.8,
+     "rim": 4,
+     "rim_gain": 0.5,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 5.93,
+     "regions": [
+      "Brazil"
+     ],
+     "color": [
+      236,
+      142,
+      40
+     ],
+     "fill_s": 1.3,
+     "fill_a": 0.8,
+     "rim": 4,
+     "rim_gain": 0.5,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 5.99,
+     "regions": [
+      "South Africa"
+     ],
+     "color": [
+      236,
+      142,
+      40
+     ],
+     "fill_s": 1.3,
+     "fill_a": 0.8,
+     "rim": 4,
+     "rim_gain": 0.5,
+     "sweep": false
+    },
+    {
+     "type": "fly",
+     "from": [
+      116.4,
+      39.9
+     ],
+     "to": [
+      51.4,
+      35.7
+     ],
+     "t0": 6.9,
+     "dur": 1.1,
+     "file": "@coin:¥:#d23c3c",
+     "size": 0.072,
+     "arc": 0.25,
+     "count": 1,
+     "every": 0.3
+    },
+    {
+     "type": "fly",
+     "from": [
+      77.2,
+      28.6
+     ],
+     "to": [
+      54.4,
+      24.5
+     ],
+     "t0": 7.25,
+     "dur": 1.1,
+     "file": "@coin:₹:#e98a15",
+     "size": 0.072,
+     "arc": 0.25,
+     "count": 1,
+     "every": 0.3
+    },
+    {
+     "type": "fly",
+     "from": [
+      37.6,
+      55.75
+     ],
+     "to": [
+      77.2,
+      28.6
+     ],
+     "t0": 7.6,
+     "dur": 1.1,
+     "file": "@coin:₽:#2f5fb3",
+     "size": 0.072,
+     "arc": 0.25,
+     "count": 1,
+     "every": 0.3
+    },
+    {
+     "type": "fly",
+     "from": [
+      116.4,
+      39.9
+     ],
+     "to": [
+      38.7,
+      9.0
+     ],
+     "t0": 7.95,
+     "dur": 1.1,
+     "file": "@coin:¥:#d23c3c",
+     "size": 0.072,
+     "arc": 0.25,
+     "count": 1,
+     "every": 0.3
+    },
+    {
+     "type": "fly",
+     "from": [
+      77.2,
+      28.6
+     ],
+     "to": [
+      37.6,
+      55.75
+     ],
+     "t0": 8.3,
+     "dur": 1.1,
+     "file": "@coin:₹:#e98a15",
+     "size": 0.072,
+     "arc": 0.25,
+     "count": 1,
+     "every": 0.3
+    },
+    {
+     "type": "fly",
+     "from": [
+      51.4,
+      35.7
+     ],
+     "to": [
+      116.4,
+      39.9
+     ],
+     "t0": 8.6,
+     "dur": 1.1,
+     "file": "@coin:¥:#d23c3c",
+     "size": 0.072,
+     "arc": 0.25,
+     "count": 1,
+     "every": 0.3
+    },
+    {
+     "type": "zonefill",
+     "t0": 10.24,
+     "t1": 10.84,
+     "regions": [
+      "China"
+     ],
+     "color": [
+      255,
+      236,
+      190
+     ],
+     "fill_s": 0.15,
+     "out_s": 0.4,
+     "fill_a": 0.55,
+     "rim": 4,
+     "rim_gain": 0.9,
+     "sweep": false
+    },
+    {
+     "type": "fflag",
+     "t0": 10.24,
+     "lonlat": [
+      104,
+      35
+     ],
+     "design": "cn",
+     "size": 0.1
+    },
+    {
+     "type": "zonefill",
+     "t0": 10.96,
+     "t1": 11.56,
+     "regions": [
+      "India"
+     ],
+     "color": [
+      255,
+      236,
+      190
+     ],
+     "fill_s": 0.15,
+     "out_s": 0.4,
+     "fill_a": 0.55,
+     "rim": 4,
+     "rim_gain": 0.9,
+     "sweep": false
+    },
+    {
+     "type": "fflag",
+     "t0": 10.96,
+     "lonlat": [
+      79,
+      22
+     ],
+     "design": "in",
+     "size": 0.1
+    },
+    {
+     "type": "zonefill",
+     "t0": 11.68,
+     "t1": 12.28,
+     "regions": [
+      "Russia"
+     ],
+     "color": [
+      255,
+      236,
+      190
+     ],
+     "fill_s": 0.15,
+     "out_s": 0.4,
+     "fill_a": 0.55,
+     "rim": 4,
+     "rim_gain": 0.9,
+     "sweep": false,
+     "exclude": [
+      [
+       [
+        32.3,
+        45.35
+       ],
+       [
+        33.4,
+        46.25
+       ],
+       [
+        34.7,
+        46.2
+       ],
+       [
+        35.5,
+        45.55
+       ],
+       [
+        36.62,
+        45.5
+       ],
+       [
+        36.62,
+        44.95
+       ],
+       [
+        35.3,
+        44.5
+       ],
+       [
+        33.7,
+        44.3
+       ],
+       [
+        32.3,
+        45.1
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "fflag",
+     "t0": 11.68,
+     "lonlat": [
+      92,
+      61
+     ],
+     "design": "ru",
+     "size": 0.1
+    },
+    {
+     "type": "sprite",
+     "file": "@dollar",
+     "t0": 0.15,
+     "t1": 3.45,
+     "pos": [
+      0.5,
+      0.3
+     ],
+     "size": 0.58,
+     "shake": [
+      [
+       0.96,
+       1.6
+      ]
+     ],
+     "face": {
+      "look": [
+       [
+        0.15,
+        [
+         0,
+         0
+        ]
+       ],
+       [
+        1.0,
+        [
+         0,
+         0.6
+        ]
+       ]
+      ],
+      "mouth": [
+       [
+        0.15,
+        "smile"
+       ],
+       [
+        0.96,
+        "o"
+       ]
+      ],
+      "brow": [
+       [
+        0.15,
+        "none"
+       ],
+       [
+        0.96,
+        "worried"
+       ]
+      ],
+      "sweat": [
+       [
+        1.0,
+        3.5
+       ]
+      ]
+     }
+    },
+    {
+     "type": "panel",
+     "t0": 5.45,
+     "t1": 9.2,
+     "box": [
+      0.05,
+      0.12,
+      0.95,
+      0.34
+     ],
+     "alpha": 0.5
+    },
+    {
+     "type": "bigtext",
+     "t0": 5.52,
+     "t1": 9.2,
+     "text": "B",
+     "pos": [
+      0.17,
+      0.19
+     ],
+     "size": 150,
+     "color": [
+      255,
+      255,
+      255
+     ],
+     "glow": [
+      236,
+      142,
+      40
+     ]
+    },
+    {
+     "type": "bigtext",
+     "t0": 5.6,
+     "t1": 9.2,
+     "text": "R",
+     "pos": [
+      0.335,
+      0.19
+     ],
+     "size": 150,
+     "color": [
+      255,
+      255,
+      255
+     ],
+     "glow": [
+      236,
+      142,
+      40
+     ]
+    },
+    {
+     "type": "bigtext",
+     "t0": 5.68,
+     "t1": 9.2,
+     "text": "I",
+     "pos": [
+      0.5,
+      0.19
+     ],
+     "size": 150,
+     "color": [
+      255,
+      255,
+      255
+     ],
+     "glow": [
+      236,
+      142,
+      40
+     ]
+    },
+    {
+     "type": "bigtext",
+     "t0": 5.76,
+     "t1": 9.2,
+     "text": "C",
+     "pos": [
+      0.665,
+      0.19
+     ],
+     "size": 150,
+     "color": [
+      255,
+      255,
+      255
+     ],
+     "glow": [
+      236,
+      142,
+      40
+     ]
+    },
+    {
+     "type": "bigtext",
+     "t0": 5.84,
+     "t1": 9.2,
+     "text": "S",
+     "pos": [
+      0.8300000000000001,
+      0.19
+     ],
+     "size": 150,
+     "color": [
+      255,
+      255,
+      255
+     ],
+     "glow": [
+      236,
+      142,
+      40
+     ]
+    },
+    {
+     "type": "sflag",
+     "t0": 5.62,
+     "t1": 9.2,
+     "design": "br",
+     "pos": [
+      0.17,
+      0.285
+     ],
+     "size": 0.115
+    },
+    {
+     "type": "sflag",
+     "t0": 5.7,
+     "t1": 9.2,
+     "design": "ru",
+     "pos": [
+      0.335,
+      0.285
+     ],
+     "size": 0.115
+    },
+    {
+     "type": "sflag",
+     "t0": 5.78,
+     "t1": 9.2,
+     "design": "in",
+     "pos": [
+      0.5,
+      0.285
+     ],
+     "size": 0.115
+    },
+    {
+     "type": "sflag",
+     "t0": 5.86,
+     "t1": 9.2,
+     "design": "cn",
+     "pos": [
+      0.665,
+      0.285
+     ],
+     "size": 0.115
+    },
+    {
+     "type": "sflag",
+     "t0": 5.94,
+     "t1": 9.2,
+     "design": "za",
+     "pos": [
+      0.8300000000000001,
+      0.285
+     ],
+     "size": 0.115
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "t0": 12.3,
+   "t1": 16.25,
+   "plate": "world",
+   "tilt_shift": 0,
+   "camera": [
+    {
+     "t": 12.3,
+     "lonlat": [
+      -55,
+      -12
+     ],
+     "view_km": 6200,
+     "pitch": 0.08
+    },
+    {
+     "t": 12.9,
+     "lonlat": [
+      -50,
+      -11
+     ],
+     "view_km": 6800
+    },
+    {
+     "t": 13.4,
+     "lonlat": [
+      28,
+      4
+     ],
+     "view_km": 9600
+    },
+    {
+     "t": 16.25,
+     "lonlat": [
+      31,
+      6
+     ],
+     "view_km": 9900
+    }
+   ],
+   "layers": [
+    {
+     "type": "zonefill",
+     "t0": 0,
+     "regions": [
+      "United States of America"
+     ],
+     "color": [
+      70,
+      196,
+      200
+     ],
+     "fill_s": 0.6,
+     "fill_a": 0.8,
+     "rim": 4,
+     "rim_gain": 0.5,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 0,
+     "regions": [
+      "Russia"
+     ],
+     "color": [
+      236,
+      142,
+      40
+     ],
+     "fill_s": 1.3,
+     "fill_a": 0.8,
+     "rim": 4,
+     "rim_gain": 0.5,
+     "sweep": false,
+     "exclude": [
+      [
+       [
+        32.3,
+        45.35
+       ],
+       [
+        33.4,
+        46.25
+       ],
+       [
+        34.7,
+        46.2
+       ],
+       [
+        35.5,
+        45.55
+       ],
+       [
+        36.62,
+        45.5
+       ],
+       [
+        36.62,
+        44.95
+       ],
+       [
+        35.3,
+        44.5
+       ],
+       [
+        33.7,
+        44.3
+       ],
+       [
+        32.3,
+        45.1
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "zonefill",
+     "t0": 0,
+     "regions": [
+      "China"
+     ],
+     "color": [
+      236,
+      142,
+      40
+     ],
+     "fill_s": 1.3,
+     "fill_a": 0.8,
+     "rim": 4,
+     "rim_gain": 0.5,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 0,
+     "regions": [
+      "India"
+     ],
+     "color": [
+      236,
+      142,
+      40
+     ],
+     "fill_s": 1.3,
+     "fill_a": 0.8,
+     "rim": 4,
+     "rim_gain": 0.5,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 0,
+     "regions": [
+      "Iran"
+     ],
+     "color": [
+      236,
+      142,
+      40
+     ],
+     "fill_s": 1.3,
+     "fill_a": 0.8,
+     "rim": 4,
+     "rim_gain": 0.5,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 0,
+     "regions": [
+      "United Arab Emirates"
+     ],
+     "color": [
+      236,
+      142,
+      40
+     ],
+     "fill_s": 1.3,
+     "fill_a": 0.8,
+     "rim": 4,
+     "rim_gain": 0.5,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 0,
+     "regions": [
+      "Egypt"
+     ],
+     "color": [
+      236,
+      142,
+      40
+     ],
+     "fill_s": 1.3,
+     "fill_a": 0.8,
+     "rim": 4,
+     "rim_gain": 0.5,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 0,
+     "regions": [
+      "Ethiopia"
+     ],
+     "color": [
+      236,
+      142,
+      40
+     ],
+     "fill_s": 1.3,
+     "fill_a": 0.8,
+     "rim": 4,
+     "rim_gain": 0.5,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 0,
+     "regions": [
+      "Indonesia"
+     ],
+     "color": [
+      236,
+      142,
+      40
+     ],
+     "fill_s": 1.3,
+     "fill_a": 0.8,
+     "rim": 4,
+     "rim_gain": 0.5,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 0,
+     "regions": [
+      "Brazil"
+     ],
+     "color": [
+      236,
+      142,
+      40
+     ],
+     "fill_s": 1.3,
+     "fill_a": 0.8,
+     "rim": 4,
+     "rim_gain": 0.5,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 0,
+     "regions": [
+      "South Africa"
+     ],
+     "color": [
+      236,
+      142,
+      40
+     ],
+     "fill_s": 1.3,
+     "fill_a": 0.8,
+     "rim": 4,
+     "rim_gain": 0.5,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 12.48,
+     "t1": 13.08,
+     "regions": [
+      "Brazil"
+     ],
+     "color": [
+      255,
+      236,
+      190
+     ],
+     "fill_s": 0.15,
+     "out_s": 0.4,
+     "fill_a": 0.55,
+     "rim": 4,
+     "rim_gain": 0.9,
+     "sweep": false
+    },
+    {
+     "type": "fflag",
+     "t0": 12.48,
+     "t1": 13.9,
+     "lonlat": [
+      -52,
+      -10
+     ],
+     "design": "br",
+     "size": 0.1
+    },
+    {
+     "type": "zonefill",
+     "t0": 13.3,
+     "t1": 14.200000000000001,
+     "regions": [
+      "South Africa"
+     ],
+     "color": [
+      255,
+      236,
+      190
+     ],
+     "fill_s": 0.15,
+     "out_s": 0.4,
+     "fill_a": 0.55,
+     "rim": 4,
+     "rim_gain": 0.9,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 13.360000000000001,
+     "t1": 14.260000000000002,
+     "regions": [
+      "Ethiopia"
+     ],
+     "color": [
+      255,
+      236,
+      190
+     ],
+     "fill_s": 0.15,
+     "out_s": 0.4,
+     "fill_a": 0.55,
+     "rim": 4,
+     "rim_gain": 0.9,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 13.42,
+     "t1": 14.32,
+     "regions": [
+      "Egypt"
+     ],
+     "color": [
+      255,
+      236,
+      190
+     ],
+     "fill_s": 0.15,
+     "out_s": 0.4,
+     "fill_a": 0.55,
+     "rim": 4,
+     "rim_gain": 0.9,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 13.48,
+     "t1": 14.38,
+     "regions": [
+      "United Arab Emirates"
+     ],
+     "color": [
+      255,
+      236,
+      190
+     ],
+     "fill_s": 0.15,
+     "out_s": 0.4,
+     "fill_a": 0.55,
+     "rim": 4,
+     "rim_gain": 0.9,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 13.540000000000001,
+     "t1": 14.440000000000001,
+     "regions": [
+      "Iran"
+     ],
+     "color": [
+      255,
+      236,
+      190
+     ],
+     "fill_s": 0.15,
+     "out_s": 0.4,
+     "fill_a": 0.55,
+     "rim": 4,
+     "rim_gain": 0.9,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 13.600000000000001,
+     "t1": 14.500000000000002,
+     "regions": [
+      "Indonesia"
+     ],
+     "color": [
+      255,
+      236,
+      190
+     ],
+     "fill_s": 0.15,
+     "out_s": 0.4,
+     "fill_a": 0.55,
+     "rim": 4,
+     "rim_gain": 0.9,
+     "sweep": false
+    },
+    {
+     "type": "bigtext",
+     "t0": 13.2,
+     "t1": 13.95,
+     "text": "+6 MORE",
+     "pos": [
+      0.5,
+      0.22
+     ],
+     "size": 110,
+     "color": [
+      255,
+      255,
+      255
+     ],
+     "glow": [
+      236,
+      142,
+      40
+     ]
+    },
+    {
+     "type": "panel",
+     "t0": 13.85,
+     "t1": 16.25,
+     "box": [
+      0.08,
+      0.17,
+      0.92,
+      0.5
+     ],
+     "alpha": 0.58
+    },
+    {
+     "type": "pictos",
+     "t0": 13.9,
+     "t1": 16.0,
+     "count": 10,
+     "cols": 5,
+     "h": 150,
+     "pos": [
+      0.543,
+      0.345
+     ],
+     "color": [
+      235,
+      238,
+      242
+     ],
+     "label": "~49% OF ALL PEOPLE",
+     "size": 54
+    },
+    {
+     "type": "pictos",
+     "t0": 14.6,
+     "t1": 16.0,
+     "count": 5,
+     "cols": 5,
+     "h": 150,
+     "pos": [
+      0.543,
+      0.345
+     ],
+     "color": [
+      236,
+      142,
+      40
+     ]
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "t0": 16.25,
+   "t1": 20.3,
+   "plate": "world",
+   "tilt_shift": 0,
+   "camera": [
+    {
+     "t": 16.25,
+     "lonlat": [
+      -68,
+      29
+     ],
+     "view_km": 9200,
+     "pitch": 0.1
+    },
+    {
+     "t": 20.3,
+     "lonlat": [
+      -62,
+      26
+     ],
+     "view_km": 9700,
+     "pitch": 0.1
+    }
+   ],
+   "layers": [
+    {
+     "type": "zonefill",
+     "t0": 0,
+     "regions": [
+      "United States of America"
+     ],
+     "color": [
+      70,
+      196,
+      200
+     ],
+     "fill_s": 0.6,
+     "fill_a": 0.8,
+     "rim": 4,
+     "rim_gain": 0.5,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 0,
+     "regions": [
+      "Russia"
+     ],
+     "color": [
+      236,
+      142,
+      40
+     ],
+     "fill_s": 1.3,
+     "fill_a": 0.45,
+     "rim": 4,
+     "rim_gain": 0.5,
+     "sweep": false,
+     "exclude": [
+      [
+       [
+        32.3,
+        45.35
+       ],
+       [
+        33.4,
+        46.25
+       ],
+       [
+        34.7,
+        46.2
+       ],
+       [
+        35.5,
+        45.55
+       ],
+       [
+        36.62,
+        45.5
+       ],
+       [
+        36.62,
+        44.95
+       ],
+       [
+        35.3,
+        44.5
+       ],
+       [
+        33.7,
+        44.3
+       ],
+       [
+        32.3,
+        45.1
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "zonefill",
+     "t0": 0,
+     "regions": [
+      "China"
+     ],
+     "color": [
+      236,
+      142,
+      40
+     ],
+     "fill_s": 1.3,
+     "fill_a": 0.45,
+     "rim": 4,
+     "rim_gain": 0.5,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 0,
+     "regions": [
+      "India"
+     ],
+     "color": [
+      236,
+      142,
+      40
+     ],
+     "fill_s": 1.3,
+     "fill_a": 0.45,
+     "rim": 4,
+     "rim_gain": 0.5,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 0,
+     "regions": [
+      "Iran"
+     ],
+     "color": [
+      236,
+      142,
+      40
+     ],
+     "fill_s": 1.3,
+     "fill_a": 0.45,
+     "rim": 4,
+     "rim_gain": 0.5,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 0,
+     "regions": [
+      "United Arab Emirates"
+     ],
+     "color": [
+      236,
+      142,
+      40
+     ],
+     "fill_s": 1.3,
+     "fill_a": 0.45,
+     "rim": 4,
+     "rim_gain": 0.5,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 0,
+     "regions": [
+      "Egypt"
+     ],
+     "color": [
+      236,
+      142,
+      40
+     ],
+     "fill_s": 1.3,
+     "fill_a": 0.45,
+     "rim": 4,
+     "rim_gain": 0.5,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 0,
+     "regions": [
+      "Ethiopia"
+     ],
+     "color": [
+      236,
+      142,
+      40
+     ],
+     "fill_s": 1.3,
+     "fill_a": 0.45,
+     "rim": 4,
+     "rim_gain": 0.5,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 0,
+     "regions": [
+      "Indonesia"
+     ],
+     "color": [
+      236,
+      142,
+      40
+     ],
+     "fill_s": 1.3,
+     "fill_a": 0.45,
+     "rim": 4,
+     "rim_gain": 0.5,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 0,
+     "regions": [
+      "Brazil"
+     ],
+     "color": [
+      236,
+      142,
+      40
+     ],
+     "fill_s": 1.3,
+     "fill_a": 0.45,
+     "rim": 4,
+     "rim_gain": 0.5,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 0,
+     "regions": [
+      "South Africa"
+     ],
+     "color": [
+      236,
+      142,
+      40
+     ],
+     "fill_s": 1.3,
+     "fill_a": 0.45,
+     "rim": 4,
+     "rim_gain": 0.5,
+     "sweep": false
+    },
+    {
+     "type": "fly",
+     "from": [
+      -77.0,
+      38.9
+     ],
+     "to": [
+      -9.1,
+      38.7
+     ],
+     "t0": 18.45,
+     "dur": 1.0,
+     "file": "@coin:$:#3c8d4f",
+     "size": 0.06,
+     "arc": 0.25,
+     "count": 2,
+     "every": 0.4
+    },
+    {
+     "type": "fly",
+     "from": [
+      -77.0,
+      38.9
+     ],
+     "to": [
+      -17.4,
+      14.7
+     ],
+     "t0": 18.57,
+     "dur": 1.0,
+     "file": "@coin:$:#3c8d4f",
+     "size": 0.06,
+     "arc": 0.25,
+     "count": 2,
+     "every": 0.4
+    },
+    {
+     "type": "fly",
+     "from": [
+      -77.0,
+      38.9
+     ],
+     "to": [
+      -46.6,
+      -23.5
+     ],
+     "t0": 18.689999999999998,
+     "dur": 1.0,
+     "file": "@coin:$:#3c8d4f",
+     "size": 0.06,
+     "arc": 0.25,
+     "count": 2,
+     "every": 0.4
+    },
+    {
+     "type": "fly",
+     "from": [
+      -77.0,
+      38.9
+     ],
+     "to": [
+      -74.1,
+      4.7
+     ],
+     "t0": 18.81,
+     "dur": 1.0,
+     "file": "@coin:$:#3c8d4f",
+     "size": 0.06,
+     "arc": 0.25,
+     "count": 2,
+     "every": 0.4
+    },
+    {
+     "type": "fly",
+     "from": [
+      -77.0,
+      38.9
+     ],
+     "to": [
+      -0.1,
+      51.5
+     ],
+     "t0": 18.93,
+     "dur": 1.0,
+     "file": "@coin:$:#3c8d4f",
+     "size": 0.06,
+     "arc": 0.25,
+     "count": 2,
+     "every": 0.4
+    },
+    {
+     "type": "fly",
+     "from": [
+      -77.0,
+      38.9
+     ],
+     "to": [
+      3.4,
+      6.5
+     ],
+     "t0": 19.05,
+     "dur": 1.0,
+     "file": "@coin:$:#3c8d4f",
+     "size": 0.06,
+     "arc": 0.25,
+     "count": 2,
+     "every": 0.4
+    },
+    {
+     "type": "sprite",
+     "file": "@dollar",
+     "t0": 16.4,
+     "t1": 20.3,
+     "pos": [
+      0.5,
+      0.22
+     ],
+     "size": 0.5,
+     "bob": 0.01,
+     "face": {
+      "look": [
+       [
+        16.4,
+        [
+         0,
+         0
+        ]
+       ]
+      ],
+      "mouth": [
+       [
+        16.4,
+        "smile"
+       ],
+       [
+        18.44,
+        "grin"
+       ]
+      ],
+      "brow": [
+       [
+        16.4,
+        "none"
+       ],
+       [
+        18.44,
+        "up"
+       ]
+      ]
+     }
+    },
+    {
+     "type": "bigtext",
+     "t0": 16.55,
+     "t1": 18.4,
+     "text": "SINCE 1944",
+     "pos": [
+      0.5,
+      0.345
+     ],
+     "size": 72,
+     "color": [
+      255,
+      255,
+      255
+     ],
+     "glow": [
+      60,
+      160,
+      90
+     ]
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "t0": 20.3,
+   "t1": 29.35,
+   "image": "bg/_preview_summit.png",
+   "camera": {
+    "push": [
+     1.0,
+     1.08
+    ]
+   },
+   "caption_y": 0.53,
+   "characters": [
+    {
+     "id": "cn_delegate",
+     "at": [
+      0.15,
+      0.885
+     ],
+     "h": 0.19,
+     "flip": false,
+     "script": [
+      {
+       "t": 20.3,
+       "state": "idle"
+      },
+      {
+       "t": 20.5,
+       "state": "talk"
+      },
+      {
+       "t": 22.85,
+       "state": "cheer"
+      },
+      {
+       "t": 24.1,
+       "state": "grin"
+      },
+      {
+       "t": 24.8,
+       "state": "point"
+      },
+      {
+       "t": 26.35,
+       "state": "talk"
+      },
+      {
+       "t": 28.5,
+       "state": "grin"
+      }
+     ]
+    },
+    {
+     "id": "in_delegate",
+     "at": [
+      0.385,
+      0.885
+     ],
+     "h": 0.19,
+     "flip": false,
+     "script": [
+      {
+       "t": 20.3,
+       "state": "idle"
+      },
+      {
+       "t": 20.57,
+       "state": "smile"
+      },
+      {
+       "t": 23.05,
+       "state": "cheer"
+      },
+      {
+       "t": 24.17,
+       "state": "smile"
+      },
+      {
+       "t": 24.87,
+       "state": "think"
+      },
+      {
+       "t": 26.42,
+       "state": "smile"
+      },
+      {
+       "t": 28.57,
+       "state": "grin"
+      }
+     ]
+    },
+    {
+     "id": "ru_delegate",
+     "at": [
+      0.615,
+      0.885
+     ],
+     "h": 0.19,
+     "flip": true,
+     "script": [
+      {
+       "t": 20.3,
+       "state": "idle"
+      },
+      {
+       "t": 20.64,
+       "state": "idle"
+      },
+      {
+       "t": 23.25,
+       "state": "cheer"
+      },
+      {
+       "t": 24.240000000000002,
+       "state": "grin"
+      },
+      {
+       "t": 24.94,
+       "state": "think"
+      },
+      {
+       "t": 26.490000000000002,
+       "state": "talk"
+      },
+      {
+       "t": 28.64,
+       "state": "grin"
+      }
+     ]
+    },
+    {
+     "id": "br_delegate",
+     "at": [
+      0.85,
+      0.885
+     ],
+     "h": 0.19,
+     "flip": true,
+     "script": [
+      {
+       "t": 20.3,
+       "state": "idle"
+      },
+      {
+       "t": 20.71,
+       "state": "talk"
+      },
+      {
+       "t": 23.450000000000003,
+       "state": "cheer"
+      },
+      {
+       "t": 24.310000000000002,
+       "state": "smile"
+      },
+      {
+       "t": 25.01,
+       "state": "point"
+      },
+      {
+       "t": 26.560000000000002,
+       "state": "think"
+      },
+      {
+       "t": 28.71,
+       "state": "grin"
+      }
+     ]
+    }
+   ],
+   "layers": [
+    {
+     "type": "sprite",
+     "file": "@coin:¥:#d23c3c",
+     "t0": 22.85,
+     "t1": 26.3,
+     "pos": [
+      0.15,
+      0.645
+     ],
+     "size": 0.1,
+     "bob": 0.008
+    },
+    {
+     "type": "sprite",
+     "file": "@coin:₹:#e98a15",
+     "t0": 23.05,
+     "t1": 26.3,
+     "pos": [
+      0.385,
+      0.645
+     ],
+     "size": 0.1,
+     "bob": 0.008
+    },
+    {
+     "type": "sprite",
+     "file": "@coin:₽:#2f5fb3",
+     "t0": 23.25,
+     "t1": 26.3,
+     "pos": [
+      0.615,
+      0.645
+     ],
+     "size": 0.1,
+     "bob": 0.008
+    },
+    {
+     "type": "sprite",
+     "file": "@coin:R$:#1f9d55",
+     "t0": 23.450000000000003,
+     "t1": 26.3,
+     "pos": [
+      0.85,
+      0.645
+     ],
+     "size": 0.1,
+     "bob": 0.008
+    },
+    {
+     "type": "sprite",
+     "file": "@dollar",
+     "t0": 24.05,
+     "t1": 29.35,
+     "pos": [
+      0.5,
+      0.24
+     ],
+     "size": 0.44,
+     "move": [
+      [
+       24.05,
+       [
+        0.5,
+        -0.12
+       ]
+      ],
+      [
+       24.45,
+       [
+        0.5,
+        0.24
+       ]
+      ]
+     ],
+     "shake": [
+      [
+       28.5,
+       29.25
+      ]
+     ],
+     "face": {
+      "look": [
+       [
+        24.05,
+        [
+         0,
+         0.7
+        ]
+       ],
+       [
+        28.5,
+        [
+         0,
+         0.2
+        ]
+       ]
+      ],
+      "mouth": [
+       [
+        24.05,
+        "frown"
+       ],
+       [
+        28.48,
+        "o"
+       ]
+      ],
+      "brow": [
+       [
+        24.05,
+        "worried"
+       ]
+      ],
+      "sweat": [
+       [
+        24.3,
+        29.4
+       ]
+      ]
+     }
+    },
+    {
+     "type": "sprite",
+     "file": "@coin:?:#d4a017",
+     "t0": 27.3,
+     "t1": 29.35,
+     "pos": [
+      0.5,
+      0.42
+     ],
+     "size": 0.2
+    },
+    {
+     "type": "bigtext",
+     "t0": 27.95,
+     "t1": 29.35,
+     "text": "X",
+     "pos": [
+      0.5,
+      0.42
+     ],
+     "size": 280,
+     "color": [
+      232,
+      36,
+      40
+     ],
+     "stroke": 6
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "t0": 29.35,
+   "t1": 31.55,
+   "plate": "world",
+   "tilt_shift": 0,
+   "camera": [
+    {
+     "t": 29.35,
+     "lonlat": [
+      76,
+      28
+     ],
+     "view_km": 10000,
+     "pitch": 0.1
+    },
+    {
+     "t": 31.55,
+     "lonlat": [
+      76,
+      28
+     ],
+     "view_km": 9000,
+     "pitch": 0.1
+    }
+   ],
+   "layers": [
+    {
+     "type": "zonefill",
+     "t0": 0,
+     "regions": [
+      "Russia"
+     ],
+     "color": [
+      236,
+      142,
+      40
+     ],
+     "fill_s": 1.3,
+     "fill_a": 0.7,
+     "rim": 4,
+     "rim_gain": 0.5,
+     "sweep": false,
+     "exclude": [
+      [
+       [
+        32.3,
+        45.35
+       ],
+       [
+        33.4,
+        46.25
+       ],
+       [
+        34.7,
+        46.2
+       ],
+       [
+        35.5,
+        45.55
+       ],
+       [
+        36.62,
+        45.5
+       ],
+       [
+        36.62,
+        44.95
+       ],
+       [
+        35.3,
+        44.5
+       ],
+       [
+        33.7,
+        44.3
+       ],
+       [
+        32.3,
+        45.1
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "zonefill",
+     "t0": 0,
+     "regions": [
+      "China"
+     ],
+     "color": [
+      236,
+      142,
+      40
+     ],
+     "fill_s": 1.3,
+     "fill_a": 0.7,
+     "rim": 4,
+     "rim_gain": 0.5,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 0,
+     "regions": [
+      "India"
+     ],
+     "color": [
+      236,
+      142,
+      40
+     ],
+     "fill_s": 1.3,
+     "fill_a": 0.7,
+     "rim": 4,
+     "rim_gain": 0.5,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 0,
+     "regions": [
+      "Iran"
+     ],
+     "color": [
+      236,
+      142,
+      40
+     ],
+     "fill_s": 1.3,
+     "fill_a": 0.7,
+     "rim": 4,
+     "rim_gain": 0.5,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 0,
+     "regions": [
+      "United Arab Emirates"
+     ],
+     "color": [
+      236,
+      142,
+      40
+     ],
+     "fill_s": 1.3,
+     "fill_a": 0.7,
+     "rim": 4,
+     "rim_gain": 0.5,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 0,
+     "regions": [
+      "Egypt"
+     ],
+     "color": [
+      236,
+      142,
+      40
+     ],
+     "fill_s": 1.3,
+     "fill_a": 0.7,
+     "rim": 4,
+     "rim_gain": 0.5,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 0,
+     "regions": [
+      "Ethiopia"
+     ],
+     "color": [
+      236,
+      142,
+      40
+     ],
+     "fill_s": 1.3,
+     "fill_a": 0.7,
+     "rim": 4,
+     "rim_gain": 0.5,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 0,
+     "regions": [
+      "Indonesia"
+     ],
+     "color": [
+      236,
+      142,
+      40
+     ],
+     "fill_s": 1.3,
+     "fill_a": 0.7,
+     "rim": 4,
+     "rim_gain": 0.5,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 0,
+     "regions": [
+      "Brazil"
+     ],
+     "color": [
+      236,
+      142,
+      40
+     ],
+     "fill_s": 1.3,
+     "fill_a": 0.7,
+     "rim": 4,
+     "rim_gain": 0.5,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 0,
+     "regions": [
+      "South Africa"
+     ],
+     "color": [
+      236,
+      142,
+      40
+     ],
+     "fill_s": 1.3,
+     "fill_a": 0.7,
+     "rim": 4,
+     "rim_gain": 0.5,
+     "sweep": false
+    },
+    {
+     "type": "marker",
+     "t0": 29.6,
+     "lonlat": [
+      116.4,
+      39.9
+     ],
+     "color": [
+      255,
+      214,
+      110
+     ]
+    },
+    {
+     "type": "marker",
+     "t0": 29.650000000000002,
+     "lonlat": [
+      37.6,
+      55.75
+     ],
+     "color": [
+      255,
+      214,
+      110
+     ]
+    },
+    {
+     "type": "marker",
+     "t0": 29.700000000000003,
+     "lonlat": [
+      77.2,
+      28.6
+     ],
+     "color": [
+      255,
+      214,
+      110
+     ]
+    },
+    {
+     "type": "marker",
+     "t0": 29.75,
+     "lonlat": [
+      51.4,
+      35.7
+     ],
+     "color": [
+      255,
+      214,
+      110
+     ]
+    },
+    {
+     "type": "marker",
+     "t0": 29.8,
+     "lonlat": [
+      54.4,
+      24.5
+     ],
+     "color": [
+      255,
+      214,
+      110
+     ]
+    },
+    {
+     "type": "marker",
+     "t0": 29.85,
+     "lonlat": [
+      31.2,
+      30.0
+     ],
+     "color": [
+      255,
+      214,
+      110
+     ]
+    },
+    {
+     "type": "marker",
+     "t0": 29.900000000000002,
+     "lonlat": [
+      38.7,
+      9.0
+     ],
+     "color": [
+      255,
+      214,
+      110
+     ]
+    },
+    {
+     "type": "marker",
+     "t0": 29.950000000000003,
+     "lonlat": [
+      106.8,
+      -6.2
+     ],
+     "color": [
+      255,
+      214,
+      110
+     ]
+    },
+    {
+     "type": "route",
+     "t0": 30.45,
+     "t1": 30.95,
+     "points": [
+      [
+       116.4,
+       39.9
+      ],
+      [
+       37.6,
+       55.75
+      ]
+     ],
+     "color": [
+      255,
+      214,
+      110
+     ],
+     "width": 5,
+     "dash": 0,
+     "curve": 0.12
+    },
+    {
+     "type": "route",
+     "t0": 30.509999999999998,
+     "t1": 31.009999999999998,
+     "points": [
+      [
+       116.4,
+       39.9
+      ],
+      [
+       77.2,
+       28.6
+      ]
+     ],
+     "color": [
+      255,
+      214,
+      110
+     ],
+     "width": 5,
+     "dash": 0,
+     "curve": 0.12
+    },
+    {
+     "type": "route",
+     "t0": 30.57,
+     "t1": 31.07,
+     "points": [
+      [
+       77.2,
+       28.6
+      ],
+      [
+       37.6,
+       55.75
+      ]
+     ],
+     "color": [
+      255,
+      214,
+      110
+     ],
+     "width": 5,
+     "dash": 0,
+     "curve": 0.12
+    },
+    {
+     "type": "route",
+     "t0": 30.63,
+     "t1": 31.13,
+     "points": [
+      [
+       37.6,
+       55.75
+      ],
+      [
+       51.4,
+       35.7
+      ]
+     ],
+     "color": [
+      255,
+      214,
+      110
+     ],
+     "width": 5,
+     "dash": 0,
+     "curve": 0.12
+    },
+    {
+     "type": "route",
+     "t0": 30.689999999999998,
+     "t1": 31.189999999999998,
+     "points": [
+      [
+       51.4,
+       35.7
+      ],
+      [
+       54.4,
+       24.5
+      ]
+     ],
+     "color": [
+      255,
+      214,
+      110
+     ],
+     "width": 5,
+     "dash": 0,
+     "curve": 0.12
+    },
+    {
+     "type": "route",
+     "t0": 30.75,
+     "t1": 31.25,
+     "points": [
+      [
+       54.4,
+       24.5
+      ],
+      [
+       77.2,
+       28.6
+      ]
+     ],
+     "color": [
+      255,
+      214,
+      110
+     ],
+     "width": 5,
+     "dash": 0,
+     "curve": 0.12
+    },
+    {
+     "type": "route",
+     "t0": 30.81,
+     "t1": 31.31,
+     "points": [
+      [
+       77.2,
+       28.6
+      ],
+      [
+       106.8,
+       -6.2
+      ]
+     ],
+     "color": [
+      255,
+      214,
+      110
+     ],
+     "width": 5,
+     "dash": 0,
+     "curve": 0.12
+    },
+    {
+     "type": "route",
+     "t0": 30.87,
+     "t1": 31.37,
+     "points": [
+      [
+       116.4,
+       39.9
+      ],
+      [
+       106.8,
+       -6.2
+      ]
+     ],
+     "color": [
+      255,
+      214,
+      110
+     ],
+     "width": 5,
+     "dash": 0,
+     "curve": 0.12
+    },
+    {
+     "type": "route",
+     "t0": 30.93,
+     "t1": 31.43,
+     "points": [
+      [
+       31.2,
+       30.0
+      ],
+      [
+       38.7,
+       9.0
+      ]
+     ],
+     "color": [
+      255,
+      214,
+      110
+     ],
+     "width": 5,
+     "dash": 0,
+     "curve": 0.12
+    },
+    {
+     "type": "route",
+     "t0": 30.99,
+     "t1": 31.49,
+     "points": [
+      [
+       31.2,
+       30.0
+      ],
+      [
+       54.4,
+       24.5
+      ]
+     ],
+     "color": [
+      255,
+      214,
+      110
+     ],
+     "width": 5,
+     "dash": 0,
+     "curve": 0.12
+    },
+    {
+     "type": "route",
+     "t0": 31.05,
+     "t1": 31.55,
+     "points": [
+      [
+       38.7,
+       9.0
+      ],
+      [
+       54.4,
+       24.5
+      ]
+     ],
+     "color": [
+      255,
+      214,
+      110
+     ],
+     "width": 5,
+     "dash": 0,
+     "curve": 0.12
+    },
+    {
+     "type": "route",
+     "t0": 31.11,
+     "t1": 31.61,
+     "points": [
+      [
+       31.2,
+       30.0
+      ],
+      [
+       37.6,
+       55.75
+      ]
+     ],
+     "color": [
+      255,
+      214,
+      110
+     ],
+     "width": 5,
+     "dash": 0,
+     "curve": 0.12
+    },
+    {
+     "type": "bigtext",
+     "t0": 30.5,
+     "t1": 31.55,
+     "text": "OWN PAYMENT SYSTEMS",
+     "pos": [
+      0.5,
+      0.2
+     ],
+     "size": 64,
+     "color": [
+      255,
+      255,
+      255
+     ],
+     "glow": [
+      255,
+      190,
+      80
+     ]
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "t0": 31.55,
+   "t1": 34.35,
+   "image": "bg/_preview_port.png",
+   "camera": {
+    "push": [
+     1.02,
+     1.08
+    ]
+   },
+   "caption_y": 0.6,
+   "characters": [
+    {
+     "id": "trader",
+     "at": [
+      0.3,
+      0.88
+     ],
+     "h": 0.22,
+     "script": [
+      {
+       "t": 31.55,
+       "state": "idle"
+      },
+      {
+       "t": 32.25,
+       "state": "cheer"
+      },
+      {
+       "t": 33.3,
+       "state": "grin"
+      }
+     ]
+    },
+    {
+     "id": "in_delegate",
+     "at": [
+      0.72,
+      0.88
+     ],
+     "h": 0.2,
+     "flip": true,
+     "script": [
+      {
+       "t": 31.55,
+       "state": "talk"
+      },
+      {
+       "t": 33.12,
+       "state": "cheer"
+      }
+     ]
+    }
+   ],
+   "layers": [
+    {
+     "type": "sprite",
+     "file": "@coin:¥:#d23c3c",
+     "t0": 31.65,
+     "t1": 33.25,
+     "pos": [
+      -0.12,
+      0.43
+     ],
+     "size": 0.11,
+     "linear": true,
+     "move": [
+      [
+       31.65,
+       [
+        -0.12,
+        0.44
+       ]
+      ],
+      [
+       33.25,
+       [
+        1.12,
+        0.4
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "sprite",
+     "file": "@coin:₹:#e98a15",
+     "t0": 31.95,
+     "t1": 33.55,
+     "pos": [
+      -0.12,
+      0.43
+     ],
+     "size": 0.11,
+     "linear": true,
+     "move": [
+      [
+       31.95,
+       [
+        -0.12,
+        0.425
+       ]
+      ],
+      [
+       33.55,
+       [
+        1.12,
+        0.385
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "sprite",
+     "file": "@coin:₽:#2f5fb3",
+     "t0": 32.25,
+     "t1": 33.85,
+     "pos": [
+      -0.12,
+      0.43
+     ],
+     "size": 0.11,
+     "linear": true,
+     "move": [
+      [
+       32.25,
+       [
+        -0.12,
+        0.44
+       ]
+      ],
+      [
+       33.85,
+       [
+        1.12,
+        0.4
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "sprite",
+     "file": "@coin:R$:#1f9d55",
+     "t0": 32.55,
+     "t1": 34.15,
+     "pos": [
+      -0.12,
+      0.43
+     ],
+     "size": 0.11,
+     "linear": true,
+     "move": [
+      [
+       32.55,
+       [
+        -0.12,
+        0.425
+       ]
+      ],
+      [
+       34.15,
+       [
+        1.12,
+        0.385
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "sprite",
+     "file": "@coin:¥:#d23c3c",
+     "t0": 32.85,
+     "t1": 34.45,
+     "pos": [
+      -0.12,
+      0.43
+     ],
+     "size": 0.11,
+     "linear": true,
+     "move": [
+      [
+       32.85,
+       [
+        -0.12,
+        0.44
+       ]
+      ],
+      [
+       34.45,
+       [
+        1.12,
+        0.4
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "sprite",
+     "file": "@coin:₹:#e98a15",
+     "t0": 33.15,
+     "t1": 34.75,
+     "pos": [
+      -0.12,
+      0.43
+     ],
+     "size": 0.11,
+     "linear": true,
+     "move": [
+      [
+       33.15,
+       [
+        -0.12,
+        0.425
+       ]
+      ],
+      [
+       34.75,
+       [
+        1.12,
+        0.385
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "sprite",
+     "file": "@coin:₽:#2f5fb3",
+     "t0": 33.449999999999996,
+     "t1": 35.05,
+     "pos": [
+      -0.12,
+      0.43
+     ],
+     "size": 0.11,
+     "linear": true,
+     "move": [
+      [
+       33.449999999999996,
+       [
+        -0.12,
+        0.44
+       ]
+      ],
+      [
+       35.05,
+       [
+        1.12,
+        0.4
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "t0": 34.35,
+   "t1": 41.32,
+   "plate": "asia",
+   "tilt_shift": 0,
+   "camera": [
+    {
+     "t": 34.35,
+     "lonlat": [
+      92,
+      27
+     ],
+     "view_km": 3500,
+     "rot": 0.02,
+     "pitch": 0.1
+    },
+    {
+     "t": 41.32,
+     "lonlat": [
+      91,
+      26
+     ],
+     "view_km": 3150,
+     "rot": 0,
+     "pitch": 0.1
+    }
+   ],
+   "shakes": [
+    {
+     "t": 34.96,
+     "dur": 0.5,
+     "amp": 12
+    }
+   ],
+   "layers": [
+    {
+     "type": "zonefill",
+     "t0": 0,
+     "t1": 36.2,
+     "regions": [
+      "China"
+     ],
+     "color": [
+      236,
+      142,
+      40
+     ],
+     "fill_s": 0.5,
+     "out_s": 0.3,
+     "fill_a": 0.8,
+     "rim": 4,
+     "rim_gain": 0.5,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 0,
+     "t1": 36.75,
+     "regions": [
+      "India"
+     ],
+     "color": [
+      236,
+      142,
+      40
+     ],
+     "fill_s": 0.5,
+     "out_s": 0.3,
+     "fill_a": 0.8,
+     "rim": 4,
+     "rim_gain": 0.5,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 35.92,
+     "regions": [
+      "China"
+     ],
+     "color": [
+      222,
+      62,
+      56
+     ],
+     "fill_s": 0.6,
+     "fill_a": 0.8,
+     "rim": 4,
+     "rim_gain": 0.5,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 36.48,
+     "regions": [
+      "India"
+     ],
+     "color": [
+      46,
+      160,
+      90
+     ],
+     "fill_s": 0.6,
+     "fill_a": 0.8,
+     "rim": 4,
+     "rim_gain": 0.5,
+     "sweep": false
+    },
+    {
+     "type": "face",
+     "t0": 35.95,
+     "region": "China",
+     "fit": 0.42,
+     "max_size": 0.25,
+     "look": [
+      [
+       35.95,
+       [
+        0,
+        0
+       ]
+      ],
+      [
+       36.6,
+       [
+        -0.8,
+        0.55
+       ]
+      ]
+     ],
+     "mouth": [
+      [
+       35.95,
+       "flat"
+      ],
+      [
+       37.3,
+       "frown"
+      ]
+     ],
+     "brow": [
+      [
+       35.95,
+       "none"
+      ],
+      [
+       36.6,
+       "angry"
+      ]
+     ]
+    },
+    {
+     "type": "face",
+     "t0": 36.5,
+     "region": "India",
+     "fit": 0.42,
+     "max_size": 0.3,
+     "look": [
+      [
+       36.5,
+       [
+        0,
+        0
+       ]
+      ],
+      [
+       36.9,
+       [
+        0.8,
+        -0.55
+       ]
+      ]
+     ],
+     "mouth": [
+      [
+       36.5,
+       "flat"
+      ],
+      [
+       37.3,
+       "frown"
+      ]
+     ],
+     "brow": [
+      [
+       36.5,
+       "none"
+      ],
+      [
+       36.9,
+       "angry"
+      ]
+     ]
+    },
+    {
+     "type": "bigtext",
+     "t0": 34.96,
+     "t1": 35.9,
+     "text": "!",
+     "pos": [
+      0.5,
+      0.3
+     ],
+     "size": 240,
+     "color": [
+      232,
+      36,
+      40
+     ],
+     "stroke": 6
+    },
+    {
+     "type": "bigtext",
+     "t0": 37.3,
+     "t1": 38.6,
+     "text": "VS",
+     "pos": [
+      0.43,
+      0.43
+     ],
+     "size": 130,
+     "color": [
+      255,
+      255,
+      255
+     ],
+     "glow": [
+      232,
+      60,
+      50
+     ]
+    },
+    {
+     "type": "sprite",
+     "file": "@coin:?:#d4a017",
+     "t0": 38.65,
+     "t1": 41.32,
+     "pos": [
+      0.44,
+      0.44
+     ],
+     "size": 0.17,
+     "shake": [
+      [
+       39.8,
+       41.2
+      ]
+     ]
+    },
+    {
+     "type": "bigtext",
+     "t0": 40.45,
+     "t1": 41.32,
+     "text": "X",
+     "pos": [
+      0.44,
+      0.44
+     ],
+     "size": 240,
+     "color": [
+      232,
+      36,
+      40
+     ],
+     "stroke": 6
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "t0": 41.32,
+   "t1": 46.4,
+   "image": "bg/_preview_vault.png",
+   "camera": {
+    "push": [
+     1.0,
+     1.06
+    ]
+   },
+   "caption_y": 0.52,
+   "characters": [
+    {
+     "id": "us_official",
+     "at": [
+      0.28,
+      0.88
+     ],
+     "h": 0.22,
+     "script": [
+      {
+       "t": 41.32,
+       "state": "idle"
+      },
+      {
+       "t": 42.0,
+       "state": "smile"
+      },
+      {
+       "t": 42.9,
+       "state": "grin"
+      },
+      {
+       "t": 44.3,
+       "state": "point"
+      },
+      {
+       "t": 45.4,
+       "state": "smile"
+      }
+     ]
+    }
+   ],
+   "layers": [
+    {
+     "type": "sprite",
+     "file": "@dollar",
+     "t0": 41.5,
+     "t1": 46.4,
+     "pos": [
+      0.7,
+      0.7
+     ],
+     "size": 0.4,
+     "bob": 0.012,
+     "face": {
+      "look": [
+       [
+        41.5,
+        [
+         -0.6,
+         0
+        ]
+       ],
+       [
+        42.9,
+        [
+         0,
+         -0.3
+        ]
+       ]
+      ],
+      "mouth": [
+       [
+        41.5,
+        "smile"
+       ],
+       [
+        42.9,
+        "grin"
+       ]
+      ],
+      "brow": [
+       [
+        41.5,
+        "none"
+       ],
+       [
+        42.9,
+        "up"
+       ]
+      ]
+     }
+    },
+    {
+     "type": "panel",
+     "t0": 42.8,
+     "t1": 46.4,
+     "box": [
+      0.12,
+      0.12,
+      0.88,
+      0.32
+     ],
+     "alpha": 0.5
+    },
+    {
+     "type": "ticker",
+     "t0": 42.88,
+     "t1": 46.4,
+     "from": 0,
+     "to": 57,
+     "suffix": "%",
+     "count_s": 0.9,
+     "pos": [
+      0.5,
+      0.2
+     ],
+     "size": 130,
+     "color": [
+      90,
+      255,
+      110
+     ]
+    },
+    {
+     "type": "bigtext",
+     "t0": 44.3,
+     "t1": 46.4,
+     "text": "OF GLOBAL FX RESERVES",
+     "pos": [
+      0.5,
+      0.285
+     ],
+     "size": 44,
+     "color": [
+      255,
+      255,
+      255
+     ]
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "t0": 46.4,
+   "t1": 58.84,
+   "plate": "world",
+   "tilt_shift": 0,
+   "sat": 0.75,
+   "camera": [
+    {
+     "t": 46.4,
+     "lonlat": [
+      -38,
+      20
+     ],
+     "view_km": 10000,
+     "pitch": 0.1
+    },
+    {
+     "t": 52.0,
+     "lonlat": [
+      -33,
+      17
+     ],
+     "view_km": 9500
+    },
+    {
+     "t": 58.84,
+     "lonlat": [
+      -30,
+      15
+     ],
+     "view_km": 9100
+    }
+   ],
+   "layers": [
+    {
+     "type": "zonefill",
+     "t0": 0,
+     "regions": [
+      "United States of America"
+     ],
+     "color": [
+      70,
+      196,
+      200
+     ],
+     "fill_s": 0.6,
+     "fill_a": 0.8,
+     "rim": 4,
+     "rim_gain": 0.5,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 0,
+     "regions": [
+      "Russia"
+     ],
+     "color": [
+      236,
+      142,
+      40
+     ],
+     "fill_s": 1.3,
+     "fill_a": 0.8,
+     "rim": 4,
+     "rim_gain": 0.5,
+     "sweep": false,
+     "exclude": [
+      [
+       [
+        32.3,
+        45.35
+       ],
+       [
+        33.4,
+        46.25
+       ],
+       [
+        34.7,
+        46.2
+       ],
+       [
+        35.5,
+        45.55
+       ],
+       [
+        36.62,
+        45.5
+       ],
+       [
+        36.62,
+        44.95
+       ],
+       [
+        35.3,
+        44.5
+       ],
+       [
+        33.7,
+        44.3
+       ],
+       [
+        32.3,
+        45.1
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "zonefill",
+     "t0": 0,
+     "regions": [
+      "China"
+     ],
+     "color": [
+      236,
+      142,
+      40
+     ],
+     "fill_s": 1.3,
+     "fill_a": 0.8,
+     "rim": 4,
+     "rim_gain": 0.5,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 0,
+     "regions": [
+      "India"
+     ],
+     "color": [
+      236,
+      142,
+      40
+     ],
+     "fill_s": 1.3,
+     "fill_a": 0.8,
+     "rim": 4,
+     "rim_gain": 0.5,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 0,
+     "regions": [
+      "Iran"
+     ],
+     "color": [
+      236,
+      142,
+      40
+     ],
+     "fill_s": 1.3,
+     "fill_a": 0.8,
+     "rim": 4,
+     "rim_gain": 0.5,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 0,
+     "regions": [
+      "United Arab Emirates"
+     ],
+     "color": [
+      236,
+      142,
+      40
+     ],
+     "fill_s": 1.3,
+     "fill_a": 0.8,
+     "rim": 4,
+     "rim_gain": 0.5,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 0,
+     "regions": [
+      "Egypt"
+     ],
+     "color": [
+      236,
+      142,
+      40
+     ],
+     "fill_s": 1.3,
+     "fill_a": 0.8,
+     "rim": 4,
+     "rim_gain": 0.5,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 0,
+     "regions": [
+      "Ethiopia"
+     ],
+     "color": [
+      236,
+      142,
+      40
+     ],
+     "fill_s": 1.3,
+     "fill_a": 0.8,
+     "rim": 4,
+     "rim_gain": 0.5,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 0,
+     "regions": [
+      "Indonesia"
+     ],
+     "color": [
+      236,
+      142,
+      40
+     ],
+     "fill_s": 1.3,
+     "fill_a": 0.8,
+     "rim": 4,
+     "rim_gain": 0.5,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 0,
+     "regions": [
+      "Brazil"
+     ],
+     "color": [
+      236,
+      142,
+      40
+     ],
+     "fill_s": 1.3,
+     "fill_a": 0.8,
+     "rim": 4,
+     "rim_gain": 0.5,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 0,
+     "regions": [
+      "South Africa"
+     ],
+     "color": [
+      236,
+      142,
+      40
+     ],
+     "fill_s": 1.3,
+     "fill_a": 0.8,
+     "rim": 4,
+     "rim_gain": 0.5,
+     "sweep": false
+    },
+    {
+     "type": "sprite",
+     "file": "@dollar",
+     "t0": 46.5,
+     "t1": 57.45,
+     "pos": [
+      0.5,
+      0.27
+     ],
+     "size": 0.5,
+     "bob": 0.01,
+     "shake": [
+      [
+       48.1,
+       48.7
+      ]
+     ],
+     "scale_keys": [
+      [
+       54.4,
+       1.0
+      ],
+      [
+       57.3,
+       0.74
+      ]
+     ],
+     "face": {
+      "look": [
+       [
+        46.5,
+        [
+         0,
+         0.3
+        ]
+       ],
+       [
+        48.1,
+        [
+         0,
+         0.8
+        ]
+       ],
+       [
+        53.0,
+        [
+         0,
+         0
+        ]
+       ]
+      ],
+      "mouth": [
+       [
+        46.5,
+        "smile"
+       ],
+       [
+        48.1,
+        "o"
+       ],
+       [
+        49.5,
+        "wavy"
+       ],
+       [
+        53.1,
+        "flat"
+       ],
+       [
+        54.5,
+        "frown"
+       ]
+      ],
+      "brow": [
+       [
+        46.5,
+        "up"
+       ],
+       [
+        48.1,
+        "worried"
+       ]
+      ],
+      "sweat": [
+       [
+        48.3,
+        50.6
+       ],
+       [
+        54.5,
+        57.4
+       ]
+      ]
+     }
+    },
+    {
+     "type": "sprite",
+     "file": "@coin:¥:#d23c3c",
+     "t0": 47.2,
+     "t1": 50.7,
+     "pos": [
+      0.2,
+      0.6
+     ],
+     "size": 0.14,
+     "bob": 0.02
+    },
+    {
+     "type": "sprite",
+     "file": "@coin:₹:#e98a15",
+     "t0": 47.28,
+     "t1": 50.7,
+     "pos": [
+      0.4,
+      0.6
+     ],
+     "size": 0.14,
+     "bob": 0.02
+    },
+    {
+     "type": "sprite",
+     "file": "@coin:₽:#2f5fb3",
+     "t0": 47.36,
+     "t1": 50.7,
+     "pos": [
+      0.6,
+      0.6
+     ],
+     "size": 0.14,
+     "bob": 0.02
+    },
+    {
+     "type": "sprite",
+     "file": "@coin:R$:#1f9d55",
+     "t0": 47.440000000000005,
+     "t1": 50.7,
+     "pos": [
+      0.8,
+      0.6
+     ],
+     "size": 0.14,
+     "bob": 0.02
+    },
+    {
+     "type": "bigtext",
+     "t0": 48.1,
+     "t1": 50.6,
+     "text": "VS",
+     "pos": [
+      0.5,
+      0.45
+     ],
+     "size": 120,
+     "color": [
+      255,
+      255,
+      255
+     ],
+     "glow": [
+      236,
+      142,
+      40
+     ]
+    },
+    {
+     "type": "sprite",
+     "file": "@coin:?:#d4a017",
+     "t0": 52.0,
+     "t1": 53.85,
+     "pos": [
+      1.2,
+      0.45
+     ],
+     "size": 0.16,
+     "move": [
+      [
+       52.0,
+       [
+        1.2,
+        0.45
+       ]
+      ],
+      [
+       52.45,
+       [
+        0.72,
+        0.45
+       ]
+      ]
+     ],
+     "shake": [
+      [
+       53.0,
+       53.8
+      ]
+     ]
+    },
+    {
+     "type": "bigtext",
+     "t0": 53.0,
+     "t1": 53.85,
+     "text": "OVERNIGHT",
+     "pos": [
+      0.5,
+      0.58
+     ],
+     "size": 96,
+     "color": [
+      255,
+      255,
+      255
+     ],
+     "glow": [
+      232,
+      60,
+      50
+     ],
+     "strike": 53.4
+    },
+    {
+     "type": "panel",
+     "t0": 54.3,
+     "t1": 57.45,
+     "box": [
+      0.08,
+      0.42,
+      0.92,
+      0.64
+     ],
+     "alpha": 0.58
+    },
+    {
+     "type": "bigtext",
+     "t0": 54.35,
+     "t1": 57.45,
+     "text": "2000",
+     "pos": [
+      0.28,
+      0.468
+     ],
+     "size": 48,
+     "color": [
+      215,
+      222,
+      230
+     ]
+    },
+    {
+     "type": "bigtext",
+     "t0": 54.35,
+     "t1": 57.45,
+     "text": "70%",
+     "pos": [
+      0.28,
+      0.56
+     ],
+     "size": 104,
+     "color": [
+      235,
+      238,
+      242
+     ]
+    },
+    {
+     "type": "bigtext",
+     "t0": 54.5,
+     "t1": 57.45,
+     "text": "→",
+     "pos": [
+      0.5,
+      0.555
+     ],
+     "size": 90,
+     "color": [
+      255,
+      226,
+      60
+     ]
+    },
+    {
+     "type": "bigtext",
+     "t0": 54.6,
+     "t1": 57.45,
+     "text": "2026",
+     "pos": [
+      0.72,
+      0.468
+     ],
+     "size": 48,
+     "color": [
+      215,
+      222,
+      230
+     ]
+    },
+    {
+     "type": "ticker",
+     "t0": 54.6,
+     "t1": 57.45,
+     "from": 70,
+     "to": 57,
+     "suffix": "%",
+     "count_s": 2.6,
+     "pos": [
+      0.72,
+      0.56
+     ],
+     "size": 104,
+     "color": [
+      90,
+      255,
+      110
+     ]
+    },
+    {
+     "type": "bigtext",
+     "t0": 57.45,
+     "t1": 58.84,
+     "text": "?",
+     "pos": [
+      0.5,
+      0.4
+     ],
+     "size": 320,
+     "color": [
+      255,
+      226,
+      60
+     ],
+     "stroke": 6
+    }
+   ]
+  }
+ ],
+ "transitions": [
+  {
+   "t": 12.3,
+   "type": "whip",
+   "dir": -1
+  },
+  {
+   "t": 16.25,
+   "type": "whip",
+   "dir": -1
+  },
+  {
+   "t": 20.3,
+   "type": "whip",
+   "dir": 1
+  },
+  {
+   "t": 29.35,
+   "type": "zoom"
+  },
+  {
+   "t": 31.55,
+   "type": "whip",
+   "dir": 1
+  },
+  {
+   "t": 34.35,
+   "type": "zoom"
+  },
+  {
+   "t": 41.32,
+   "type": "whip",
+   "dir": 1
+  },
+  {
+   "t": 46.4,
+   "type": "whip",
+   "dir": -1
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.15,
+   "name": "pop",
+   "gain": 0.4
+  },
+  {
+   "t": 0.96,
+   "name": "thud",
+   "gain": 0.3
+  },
+  {
+   "t": 1.45,
+   "name": "swish",
+   "gain": 0.3
+  },
+  {
+   "t": 3.45,
+   "name": "whoosh_big",
+   "gain": 0.25
+  },
+  {
+   "t": 5.5,
+   "name": "chime",
+   "gain": 0.3
+  },
+  {
+   "t": 5.52,
+   "name": "pop",
+   "gain": 0.25
+  },
+  {
+   "t": 5.6,
+   "name": "pop",
+   "gain": 0.25
+  },
+  {
+   "t": 5.68,
+   "name": "pop",
+   "gain": 0.25
+  },
+  {
+   "t": 5.76,
+   "name": "pop",
+   "gain": 0.25
+  },
+  {
+   "t": 5.84,
+   "name": "pop",
+   "gain": 0.25
+  },
+  {
+   "t": 6.9,
+   "name": "tick",
+   "gain": 0.25
+  },
+  {
+   "t": 7.25,
+   "name": "tick",
+   "gain": 0.25
+  },
+  {
+   "t": 7.6,
+   "name": "tick",
+   "gain": 0.25
+  },
+  {
+   "t": 7.95,
+   "name": "tick",
+   "gain": 0.25
+  },
+  {
+   "t": 8.3,
+   "name": "tick",
+   "gain": 0.25
+  },
+  {
+   "t": 8.6,
+   "name": "tick",
+   "gain": 0.25
+  },
+  {
+   "t": 10.24,
+   "name": "flag",
+   "gain": 0.35
+  },
+  {
+   "t": 10.96,
+   "name": "flag",
+   "gain": 0.35
+  },
+  {
+   "t": 11.68,
+   "name": "flag",
+   "gain": 0.35
+  },
+  {
+   "t": 12.48,
+   "name": "flag",
+   "gain": 0.35
+  },
+  {
+   "t": 13.15,
+   "name": "pop",
+   "gain": 0.35
+  },
+  {
+   "t": 14.6,
+   "name": "ding",
+   "gain": 0.35
+  },
+  {
+   "t": 16.4,
+   "name": "pop",
+   "gain": 0.35
+  },
+  {
+   "t": 18.45,
+   "name": "swish",
+   "gain": 0.3
+  },
+  {
+   "t": 22.85,
+   "name": "pop",
+   "gain": 0.3
+  },
+  {
+   "t": 23.05,
+   "name": "pop",
+   "gain": 0.3
+  },
+  {
+   "t": 23.25,
+   "name": "pop",
+   "gain": 0.3
+  },
+  {
+   "t": 23.450000000000003,
+   "name": "pop",
+   "gain": 0.3
+  },
+  {
+   "t": 24.1,
+   "name": "thud",
+   "gain": 0.3
+  },
+  {
+   "t": 27.3,
+   "name": "pop",
+   "gain": 0.35
+  },
+  {
+   "t": 27.95,
+   "name": "thud",
+   "gain": 0.35
+  },
+  {
+   "t": 30.45,
+   "name": "chime",
+   "gain": 0.3
+  },
+  {
+   "t": 31.65,
+   "name": "swish",
+   "gain": 0.25
+  },
+  {
+   "t": 34.96,
+   "name": "thud",
+   "gain": 0.35
+  },
+  {
+   "t": 35.95,
+   "name": "pop",
+   "gain": 0.3
+  },
+  {
+   "t": 36.5,
+   "name": "pop",
+   "gain": 0.3
+  },
+  {
+   "t": 37.3,
+   "name": "thud",
+   "gain": 0.3
+  },
+  {
+   "t": 38.65,
+   "name": "pop",
+   "gain": 0.3
+  },
+  {
+   "t": 40.45,
+   "name": "thud",
+   "gain": 0.35
+  },
+  {
+   "t": 42.9,
+   "name": "tick",
+   "gain": 0.15
+  },
+  {
+   "t": 43.0,
+   "name": "tick",
+   "gain": 0.15
+  },
+  {
+   "t": 43.1,
+   "name": "tick",
+   "gain": 0.15
+  },
+  {
+   "t": 43.2,
+   "name": "tick",
+   "gain": 0.15
+  },
+  {
+   "t": 43.3,
+   "name": "tick",
+   "gain": 0.15
+  },
+  {
+   "t": 43.4,
+   "name": "tick",
+   "gain": 0.15
+  },
+  {
+   "t": 43.5,
+   "name": "tick",
+   "gain": 0.15
+  },
+  {
+   "t": 43.6,
+   "name": "tick",
+   "gain": 0.15
+  },
+  {
+   "t": 43.7,
+   "name": "tick",
+   "gain": 0.15
+  },
+  {
+   "t": 43.85,
+   "name": "ding",
+   "gain": 0.35
+  },
+  {
+   "t": 46.5,
+   "name": "pop",
+   "gain": 0.35
+  },
+  {
+   "t": 48.1,
+   "name": "thud",
+   "gain": 0.3
+  },
+  {
+   "t": 52.0,
+   "name": "swish",
+   "gain": 0.3
+  },
+  {
+   "t": 53.4,
+   "name": "paper",
+   "gain": 0.3
+  },
+  {
+   "t": 54.4,
+   "name": "tick",
+   "gain": 0.12
+  },
+  {
+   "t": 54.72,
+   "name": "tick",
+   "gain": 0.12
+  },
+  {
+   "t": 55.04,
+   "name": "tick",
+   "gain": 0.12
+  },
+  {
+   "t": 55.36,
+   "name": "tick",
+   "gain": 0.12
+  },
+  {
+   "t": 55.68,
+   "name": "tick",
+   "gain": 0.12
+  },
+  {
+   "t": 56.0,
+   "name": "tick",
+   "gain": 0.12
+  },
+  {
+   "t": 56.32,
+   "name": "tick",
+   "gain": 0.12
+  },
+  {
+   "t": 56.64,
+   "name": "tick",
+   "gain": 0.12
+  },
+  {
+   "t": 56.96,
+   "name": "tick",
+   "gain": 0.12
+  },
+  {
+   "t": 57.45,
+   "name": "pop",
+   "gain": 0.4
+  },
+  {
+   "t": 12.25,
+   "name": "whoosh",
+   "gain": 0.3
+  },
+  {
+   "t": 16.2,
+   "name": "whoosh",
+   "gain": 0.3
+  },
+  {
+   "t": 20.25,
+   "name": "whoosh",
+   "gain": 0.3
+  },
+  {
+   "t": 29.3,
+   "name": "whoosh",
+   "gain": 0.3
+  },
+  {
+   "t": 31.5,
+   "name": "whoosh",
+   "gain": 0.3
+  },
+  {
+   "t": 34.300000000000004,
+   "name": "whoosh",
+   "gain": 0.3
+  },
+  {
+   "t": 41.27,
+   "name": "whoosh",
+   "gain": 0.3
+  },
+  {
+   "t": 46.35,
+   "name": "whoosh",
+   "gain": 0.3
+  }
+ ]
+}
