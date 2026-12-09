@@ -19,3 +19,5 @@ GeoStory-Pack/workspace/*/*.log
 GeoStory-Pack/workspace/*/check.jpg
 GeoStory-Pack/workspace/*/.spec_resolved.json
 GeoStory-Pack/workspace/*/frames_preview/
+GeoStory-Pack/workspace/*/*.mp4
+GeoStory-Pack/workspace/*/qa_sheet.jpg
