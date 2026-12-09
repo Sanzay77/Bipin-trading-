@@ -27,7 +27,7 @@ def main():
         for i, _ in enumerate(p.imap_unordered(_job, [(f, outdir) for f in frames], chunksize=2)):
             if i % 30 == 0: print(f'  frames {i}/{len(frames)}  {time.time() - t0:.0f}s', flush=True)
     mixp = os.path.join(root, 'mix.wav'); audio.mix(spec, voice, mixp, dur); out = a.out or os.path.join(root, 'final_preview.mp4' if a.preview else 'final.mp4')
-    cmd = ['ffmpeg', '-v', 'error', '-y', '-framerate', str(fps / step), '-pattern_type', 'glob', '-i', f'{outdir}/*.jpg', '-i', mixp, '-c:v', 'libx264', '-preset', 'veryfast' if a.preview else 'slow', '-crf', str(30 if a.preview else a.crf), '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-shortest', '-movflags', '+faststart', out]
+    cmd = ['ffmpeg', '-v', 'error', '-y', '-framerate', str(fps / step), '-pattern_type', 'glob', '-i', f'{outdir}/*.jpg', '-i', mixp, '-c:v', 'libx264', '-preset', 'veryfast' if a.preview else 'slow', '-crf', str(30 if a.preview else a.crf), '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-ar', '48000', '-shortest', '-movflags', '+faststart', out]
     subprocess.run(cmd, check=True)
     print('done', out, f'{time.time() - t0:.0f}s')
 if __name__ == '__main__': main()

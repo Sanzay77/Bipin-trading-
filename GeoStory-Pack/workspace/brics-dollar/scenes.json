@@ -1783,7 +1783,7 @@
    "type": "photo",
    "t0": 20.3,
    "t1": 29.35,
-   "image": "bg/_preview_summit.png",
+   "image": "bg/summit.png",
    "camera": {
     "push": [
      1.0,
@@ -2745,7 +2745,7 @@
    "type": "photo",
    "t0": 31.55,
    "t1": 34.35,
-   "image": "bg/_preview_port.png",
+   "image": "bg/port.png",
    "camera": {
     "push": [
      1.02,
@@ -3267,7 +3267,7 @@
    "type": "photo",
    "t0": 41.32,
    "t1": 46.4,
-   "image": "bg/_preview_vault.png",
+   "image": "bg/vault.png",
    "camera": {
     "push": [
      1.0,

@@ -4,7 +4,7 @@
 "t": 0.5,
 "shot": {
 "type": "photo",
-"image": "bg/_preview_vault.png",
+"image": "bg/vault.png",
 "camera": {
 "push": [
 1.06,
