@@ -72,3 +72,6 @@ Rule: ONE cue per visual event, aligned to the frame the event happens, gain <= 
 **FX**: `ash` {polygons, t0, dur, count, reverse, color} country dissolving into embers (or gathering back); `confetti` {lonlat, t0, dur, count}.
 **Bubble icons**: note flask crown book (plus earlier ones). **Flags**: pl. **SFX**: seal quill scroll slice cello drum_roll pluck geiger clock church_bell crowd cannon sparkle.
 **Stat/chips**: digits in Cormorant look like roman numerals ("III") - use `"weight":"ui_bold"` for numbers. Chips cannot show some Polish letters (ę, ł); ś works.
+
+## v3 additions (Cartoon Shorts look)
+`captions`, shot `caption_y`, the `photo` shot type, map layers `face` / `tag` / `target` / `fflag`, screen layers `bigtext` / `ticker`, more flag designs. Full reference: docs/STYLE-CARTOON-SHORTS.md section 3; example: examples/cartoon-shorts/make_scenes.py.

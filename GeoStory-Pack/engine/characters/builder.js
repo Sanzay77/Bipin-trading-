@@ -107,8 +107,17 @@ function pose(c, P, state, cuff) {
   return { back: A([[140, 352], [108, 420], [102, 468]]) + A([[360, 352], [392, 420], [398, 468]]), front: '' };
 }
 const EXPR = { neutral: { mouth: 'neutral', tilt: -2, lift: 0 }, talk: { mouth: 'open', tilt: 0, lift: 2 }, smile: { mouth: 'smile', tilt: 0, lift: 2 }, grin: { mouth: 'grin', tilt: -3, lift: 3, sq: .35 }, angry: { mouth: 'open', tilt: -9, lift: 0 }, worried: { mouth: 'worry', tilt: 8, lift: 4, wide: true }, sad: { mouth: 'worry', tilt: 7, lift: 1 }, shock: { shock: 1 } };
+// ---- 'flat' style (cartoon-shorts look): matte colours, thin dark outlines, dot eyes, tiny nose, no bevel/cloth/grain
+const flatTri = (a) => Array.isArray(a) && a.length === 3 ? [shade(a[1], .08), a[1], shade(a[1], -.14)] : a;
+function flatPal(P) { const o = {}; for (const k in P) o[k] = (k === 'skin' || k === 'hand') ? P[k].map((x, i) => i < 2 ? P[k][1] : shade(P[k][1], -.08)) : flatTri(P[k]); o.skin = [shade(P.skin[0], .05), P.skin[0], P.skin[0], shade(P.skin[0], -.1)]; o.hand = [P.skin[0], P.skin[0], shade(P.skin[0], -.08)]; return o; }
+const eyeFlat = (x, p = {}) => { if (p.closed) return `<path d="M${x - 11} 204 Q${x} 194 ${x + 11} 204" fill="none" stroke="#1a0a05" stroke-width="4.5" stroke-linecap="round"/>`; const ry = 10.5 * (p.wide ? 1.3 : 1) * (1 - (p.sq || 0) * .5), rx = 7.8 * (p.wide ? 1.15 : 1);
+  return `<ellipse cx="${x}" cy="203" rx="${rx}" ry="${ry}" fill="#17100c"/><circle cx="${x - 2.6}" cy="${203 - ry * .38}" r="2.8" fill="#fff"/>`; };
+const noseFlat = () => `<path d="M243 238 Q250 244 257 238" fill="none" stroke="${L.getPal().skinOl}" stroke-width="3.2" stroke-linecap="round" opacity=".55"/>`;
+function flatten(svg) { return svg.replace(/ filter="url\(#(vol|volS|cloth|cast)\)"/g, '').replace(/ filter="url\(#castS\)"/g, '').replace(/<ellipse cx="170" cy="150" rx="54" ry="26" fill="#fff0d6"[^>]*\/>/g, '').replace(/<ellipse cx="(206|294)" cy="199" rx="34" ry="28" fill="#6a3a1c"[^>]*\/>/g, '').replace(/<ellipse cx="250" cy="\d+" rx="130" ry="22" fill="#1a0a05"[^>]*\/>/g, ''); }
 function build(c, state) {
-  const P = palette(c); L.setPal(P); const e = { ...(EXPR[state.expr || 'neutral'] || EXPR.neutral) }; const female = !!c.female; const shock = e.shock ? 1 : 0; const sh = e.shock;
+  const flat = (c.style || process.env.GEOSTORY_CHAR_STYLE) === 'flat';
+  let P = palette(c); if (flat) P = flatPal(P); L.setPal(P);
+  const eye = flat ? eyeFlat : L.eye; const nose = flat ? noseFlat : L.nose; const mouth = flat ? (k, lip, o = {}) => `<g transform="translate(250 ${281 + (o.y || 0)}) scale(.62) translate(-250 -281)">${L.mouth(k, lip, {})}</g>` : L.mouth; const e = { ...(EXPR[state.expr || 'neutral'] || EXPR.neutral) }; const female = !!c.female; const shock = e.shock ? 1 : 0; const sh = e.shock;
   const g = c.garment || {}; const cuff = g.type === 'robe' || g.type === 'labcoat' ? stripCuff('url(#gShirt)', shade(g.color || '#888', -.3)) : stripCuff(g.type === 'civilian' ? 'url(#gCoat)' : 'url(#gCoat)', g.trim === 'none' ? '#222' : '#e6b830');
   const pz = pose(c, P, state, cuff); const shape = c.head || 'oval';
   let faceDraw = '';
@@ -125,6 +134,7 @@ function build(c, state) {
   const bgFx = shock ? Array.from({ length: 22 }, (_, i) => { const a = (-175 + i * 8.4) * Math.PI / 180, r1 = 190, r2 = r1 + 60 + (i % 2) * 14; return `<line x1="${250 + Math.cos(a) * r1}" y1="${190 + Math.sin(a) * r1}" x2="${250 + Math.cos(a) * r2}" y2="${190 + Math.sin(a) * r2}" stroke="#25345a" stroke-width="6" stroke-linecap="round" opacity=".5"/>`; }).join('') : '';
   const armsAfterHead = state.pose === 'think' ? pz.front : '';
   const svg = defs(P).replace('</defs>', metal + '</defs>') + floor() + bgFx + hairBack(c) + garment(c, P) + pz.back + `<ellipse cx="252" cy="330" rx="84" ry="20" fill="#0b0f18" opacity=".32" filter="url(#blur8)"/>` + faceDraw + facialHair(c) + ex + hairFront(c) + headwear(c, shock) + (state.pose !== 'think' ? pz.front : armsAfterHead) + sweat;
-  return wrap(svg, 'none').replace('viewBox="0 0 500 640" width="1000" height="1280"', 'viewBox="0 -120 500 760" width="1000" height="1520"').replace(/<rect width="500" height="640" fill="none"\/>/, '').replace(/<rect width="500" height="640" filter="url\(#grain\)" opacity="\.55"\/>/, '');
+  const out = wrap(flat ? flatten(svg.replace(floor(), '')) : svg, 'none').replace('viewBox="0 0 500 640" width="1000" height="1280"', 'viewBox="0 -120 500 760" width="1000" height="1520"').replace(/<rect width="500" height="640" fill="none"\/>/, '').replace(/<rect width="500" height="640" filter="url\(#grain\)" opacity="\.55"\/>/, '');
+  return out;
 }
 module.exports = { build, EXPR, SKINS };

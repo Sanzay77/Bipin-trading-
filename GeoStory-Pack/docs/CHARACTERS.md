@@ -26,3 +26,6 @@ Need something new (a new hat, uniform, prop, skin tone)? Extend `engine/charact
 * Movement is walking (constant speed 0.8-1.4 m/s, small bob), turning, gesturing, short real jumps (ballistic, <= 0.25 m), shaking when angry. Never "jump in the air" for fun; never spin in place.
 * Characters can only interact with things they touch: hand-over objects travel in a straight/ballistic path from hand to hand; thrown things follow gravity.
 * Reactions must match words: shock on surprising facts, talk while a line is spoken, smile/cheer on wins, worried on threats.
+
+## v3: flat "cartoon Shorts" style
+Add `"style":"flat"` at the top of `characters.json` (or per character): matte colours, thin dark outlines, small dot eyes with a highlight, blush, tiny nose, no bevel/cloth/grain, no baked floor shadow (the renderer draws one). This is the default for the user's Cartoon Shorts look (docs/STYLE-CARTOON-SHORTS.md). In `photo` shots size characters with `h` (fraction of frame height, .2-.28) and place feet with `at:[x,y]` in frame fractions.

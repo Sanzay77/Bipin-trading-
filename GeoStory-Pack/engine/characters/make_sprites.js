@@ -6,7 +6,7 @@ const DEFAULT_STATES = [{ name: 'idle', pose: 'rest', expr: 'neutral' }, { name:
   const { chromium } = require(path.join(NM, 'playwright')); const spec = JSON.parse(fs.readFileSync(process.argv[2], 'utf8')), out = process.argv[3]; const states = spec.states || DEFAULT_STATES;
   const exeDir = '/opt/pw-browsers'; let exe = process.env.CHROME_PATH; if (!exe && fs.existsSync(exeDir)) { const d = fs.readdirSync(exeDir).find(x => /^chromium-\d+/.test(x)); if (d) exe = ['chrome-linux64/chrome', 'chrome-linux/chrome'].map(x => path.join(exeDir, d, x)).find(fs.existsSync); }
   const browser = await chromium.launch({ executablePath: exe, args: ['--no-sandbox'] }); const page = await browser.newPage({ viewport: { width: 1000, height: 1520 } });
-  for (const c of spec.characters) { const dir = path.join(out, c.id); fs.mkdirSync(dir, { recursive: true });
+  for (const c of spec.characters) { if (spec.style && !c.style) c.style = spec.style; const dir = path.join(out, c.id); fs.mkdirSync(dir, { recursive: true });
     for (const st of (c.states || states)) { const svg = B.build(c, st); fs.writeFileSync(path.join(dir, st.name + '.svg'), svg); await page.setContent('<body style="margin:0;background:transparent">' + svg + '</body>'); await page.screenshot({ path: path.join(dir, st.name + '.png'), omitBackground: true }); }
     console.log('character', c.id, 'states', (c.states || states).length); }
   await browser.close();

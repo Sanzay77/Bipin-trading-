@@ -3,7 +3,7 @@
 import sys, os, json, cv2, numpy as np
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..'))
 from geostory import core, scene
-root = os.path.abspath(sys.argv[1]); spec = json.load(open(os.path.join(root, 'scenes.json'))); spec['duration'] = 999; core.set_format(spec['format'], spec.get('fps', 30)); scene.W, scene.H = core.W, core.H
+root = os.path.abspath(sys.argv[1]); spec = json.load(open(os.path.join(root, 'scenes.json'))); spec['_root'] = root; spec['duration'] = 999; core.set_format(spec['format'], spec.get('fps', 30)); scene.W, scene.H = core.W, core.H
 ctx = {'ws': scene.Workspace(root), 'ship': core.load_sprite(os.path.join(core.HERE, 'assets/ship.png'), .4, crop=False), 'plane': core.load_sprite(os.path.join(core.HERE, 'assets/plane.png'), .5, crop=False)}
 ts = [float(x) for x in sys.argv[2:]]; ims = []; th = 640; tw = int(th * core.W / core.H)
 for t in ts:

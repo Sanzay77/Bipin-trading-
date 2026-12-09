@@ -505,7 +505,8 @@ def render_env(shot, t, ctx):
 
 # ------------------------------------------------------------------ composition
 def render_shot(shot, t, ctx):
-    img = render_map(shot, t, ctx) if shot['type'] == 'map' else (render_env(shot, t, ctx) if shot['type'] == 'env' else np.zeros((H, W, 3), np.float32) + NAVY)
+    ty = shot['type']
+    img = render_map(shot, t, ctx) if ty == 'map' else (render_env(shot, t, ctx) if ty == 'env' else (CT.render_photo(shot, t, ctx, sys.modules[__name__]) if ty == 'photo' else np.zeros((H, W, 3), np.float32) + NAVY))
     for ly in shot.get('layers', []):
         if ly.get('type') in SCREEN_LAYERS and t >= ly['t0'] - .02 and t <= ly.get('t1', 1e9) + .6: SCREEN_LAYERS[ly['type']](img, ly, t, ctx)
     return img
@@ -524,11 +525,16 @@ def frame_at(spec, f, ctx):
         elif ty == 'zoom' and tw - .3 <= t <= tw + .3: img = zoom_blur(img, .08 * math.sin(seg(t, tw - .3, tw + .3) * math.pi))
         elif ty == 'flash' and tw <= t <= tw + .3: img += 255 * (1 - seg(t, tw, tw + .3)) * .8
         elif ty == 'dip' and tw - .25 <= t <= tw + .25: img *= abs(t - tw) / .25
-    if not any(sh['type'] == 'env' and sh['t0'] <= t < sh['t1'] for sh in spec['shots']):
+    if not any(sh['type'] in ('env', 'photo') and sh['t0'] <= t < sh['t1'] for sh in spec['shots']):
         for ly in spec.get('overlays', []):
             if ly.get('type') in SCREEN_LAYERS and t >= ly['t0'] - .02 and t <= ly.get('t1', 1e9) + .6: SCREEN_LAYERS[ly['type']](img, ly, t, ctx)
     for pair in C.check_boxes(t):
         if (pair, int(t)) not in _WARNED: _WARNED.add((pair, int(t))); print(f'WARN t={t:.1f}s text overlap: {pair[0]!r} x {pair[1]!r}', file=sys.stderr)
     if spec.get('bloom'): C.bloom(img, spec['bloom'].get('thr', 168.0), spec['bloom'].get('amt', .3), spec['bloom'].get('sigma', 14.0))
-    if spec.get('exposure') and not any(sh['type'] == 'env' and sh['t0'] <= t < sh['t1'] for sh in spec['shots']): img *= spec['exposure']
+    CT.draw_captions(img, spec, t)
+    if spec.get('exposure') and not any(sh['type'] in ('env', 'photo') and sh['t0'] <= t < sh['t1'] for sh in spec['shots']): img *= spec['exposure']
     return finish(img, f, t, spec['duration'], spec.get('fade_in', .25), spec.get('fade_out', .5))
+
+# v3 cartoon-shorts look (captions, photo shots, cartoon map stickers)
+from . import cartoon as CT
+CT.register(sys.modules[__name__])
