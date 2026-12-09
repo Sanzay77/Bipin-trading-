@@ -1,0 +1,138 @@
+{
+ "workspace": "/home/user/Bipin-trading-/GeoStory-Pack/workspace/europe-independence",
+ "format": "9x16",
+ "t": 0.5,
+ "tint": [
+  1.08,
+  1.08,
+  1.08
+ ],
+ "shot": {
+  "type": "map",
+  "plate": "europe",
+  "camera": [
+   {
+    "t": 0,
+    "lonlat": [
+     12.5,
+     50.5
+    ],
+    "view_km": 2650,
+    "rot": 0,
+    "pitch": -0.12
+   },
+   {
+    "t": 1,
+    "lonlat": [
+     12.5,
+     50.5
+    ],
+    "view_km": 2650,
+    "rot": 0,
+    "pitch": -0.12,
+    "ease": "lin"
+   }
+  ],
+  "layers": [
+   {
+    "type": "zonefill",
+    "t0": -5,
+    "regions": [
+     "Austria",
+     "Belgium",
+     "Bulgaria",
+     "Croatia",
+     "Cyprus",
+     "Czechia",
+     "Denmark",
+     "Estonia",
+     "Finland",
+     "France",
+     "Germany",
+     "Greece",
+     "Hungary",
+     "Ireland",
+     "Italy",
+     "Latvia",
+     "Lithuania",
+     "Luxembourg",
+     "Malta",
+     "Netherlands",
+     "Poland",
+     "Portugal",
+     "Romania",
+     "Slovakia",
+     "Slovenia",
+     "Spain",
+     "Sweden",
+     "United Kingdom",
+     "Norway"
+    ],
+    "color": [
+     64,
+     120,
+     255
+    ],
+    "fill_s": 1.0,
+    "out_s": 0.5,
+    "fill_a": 0.7,
+    "rim": 4,
+    "rim_gain": 0.55,
+    "sweep": false
+   },
+   {
+    "type": "sprite",
+    "file": "assets/card_tanks.png",
+    "t0": -3,
+    "t1": 9,
+    "pos": [
+     0.66,
+     0.5
+    ],
+    "size": 0.48,
+    "rot": 0.05,
+    "bob": 0.004,
+    "move": [
+     [
+      -3,
+      [
+       1.3,
+       0.5
+      ]
+     ],
+     [
+      -2.68,
+      [
+       0.66,
+       0.5
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "sprite",
+    "file": "assets/badge_up.png",
+    "t0": -3,
+    "t1": 9,
+    "pos": [
+     0.86,
+     0.37
+    ],
+    "size": 0.17,
+    "bob": 0.006
+   }
+  ]
+ },
+ "text": {
+  "words": [
+   "EUROPE",
+   "IS",
+   "REARMING"
+  ],
+  "highlight": [
+   "REARMING"
+  ],
+  "pos": "top",
+  "size": 112
+ }
+}

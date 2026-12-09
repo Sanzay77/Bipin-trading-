@@ -1,0 +1,5575 @@
+{
+ "format": "9x16",
+ "fps": 30,
+ "tail": 1.3,
+ "fade_in": 0.0,
+ "fade_out": 0.5,
+ "exposure": 1.05,
+ "vignette": 0.35,
+ "bloom": {
+  "thr": 210,
+  "amt": 0.2
+ },
+ "voice": "voiceover.wav",
+ "music": {
+  "file": "music.wav",
+  "db": -19,
+  "duck_db": 4
+ },
+ "captions": {
+  "words": "words.json",
+  "y": 0.715,
+  "size": 42,
+  "stroke": 3,
+  "hide": [
+   [
+    8.25,
+    10.2
+   ]
+  ]
+ },
+ "shots": [
+  {
+   "type": "map",
+   "t0": 0,
+   "t1": 6.05,
+   "plate": "europe",
+   "tilt_shift": 0,
+   "float": {
+    "amp": 8,
+    "tilt": 0.03
+   },
+   "speed_blur": 0.8,
+   "camera": [
+    {
+     "t": 0,
+     "lonlat": [
+      19.4,
+      52.0
+     ],
+     "view_km": 1750,
+     "rot": 0,
+     "pitch": -0.06
+    },
+    {
+     "t": 0.7,
+     "lonlat": [
+      19.4,
+      52.0
+     ],
+     "view_km": 1000,
+     "rot": 0,
+     "pitch": 0,
+     "ease": "io"
+    },
+    {
+     "t": 1.5,
+     "lonlat": [
+      19.3,
+      52.0
+     ],
+     "view_km": 950,
+     "rot": 0,
+     "pitch": 0,
+     "ease": "lin"
+    },
+    {
+     "t": 2.5,
+     "lonlat": [
+      17.5,
+      51.6
+     ],
+     "view_km": 1450,
+     "rot": 0,
+     "pitch": 0,
+     "ease": "out"
+    },
+    {
+     "t": 4.15,
+     "lonlat": [
+      16.8,
+      51.4
+     ],
+     "view_km": 1600,
+     "rot": 0,
+     "pitch": 0,
+     "ease": "lin"
+    },
+    {
+     "t": 5.3,
+     "lonlat": [
+      12.5,
+      50.6
+     ],
+     "view_km": 2800,
+     "rot": 0,
+     "pitch": -0.12,
+     "ease": "ramp"
+    },
+    {
+     "t": 6.05,
+     "lonlat": [
+      12.0,
+      50.5
+     ],
+     "view_km": 2850,
+     "rot": 0,
+     "pitch": -0.12,
+     "ease": "lin"
+    }
+   ],
+   "layers": [
+    {
+     "type": "zonefill",
+     "t0": -0.6,
+     "regions": [
+      "Poland"
+     ],
+     "color": [
+      235,
+      50,
+      80
+     ],
+     "fill_s": 0.5,
+     "out_s": 0.45,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false,
+     "t1": 4.75
+    },
+    {
+     "type": "zonefill",
+     "t0": 0.08,
+     "regions": [
+      "Poland"
+     ],
+     "color": [
+      255,
+      236,
+      190
+     ],
+     "fill_s": 0.12,
+     "out_s": 0.4,
+     "fill_a": 0.5,
+     "rim": 4,
+     "rim_gain": 0.9,
+     "sweep": false,
+     "t1": 0.58
+    },
+    {
+     "type": "marker",
+     "t0": 0.2,
+     "t1": 2.2,
+     "lonlat": [
+      21.01,
+      52.23
+     ],
+     "label": "WARSAW",
+     "label_dy": -72
+    },
+    {
+     "type": "fflag",
+     "t0": 0.35,
+     "t1": 4.6,
+     "lonlat": [
+      21.01,
+      52.23
+     ],
+     "design": "pl",
+     "size": 0.15,
+     "dy": 0.075
+    },
+    {
+     "type": "zonefill",
+     "t0": 4.333,
+     "regions": [
+      "Poland"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 4.367,
+     "regions": [
+      "Slovakia"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 4.378,
+     "regions": [
+      "Lithuania"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 4.408,
+     "regions": [
+      "Hungary"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 4.42,
+     "regions": [
+      "Latvia"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 4.427,
+     "regions": [
+      "Czechia"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 4.463,
+     "regions": [
+      "Estonia"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 4.464,
+     "regions": [
+      "Romania"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 4.483,
+     "regions": [
+      "Slovenia"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 4.485,
+     "regions": [
+      "Croatia"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 4.488,
+     "regions": [
+      "Austria"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 4.508,
+     "regions": [
+      "Sweden"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 4.532,
+     "regions": [
+      "Bulgaria"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 4.535,
+     "regions": [
+      "Germany"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 4.561,
+     "regions": [
+      "Finland"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 4.572,
+     "regions": [
+      "Italy"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 4.572,
+     "regions": [
+      "Denmark"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 4.595,
+     "regions": [
+      "Greece"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 4.627,
+     "regions": [
+      "Norway"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 4.64,
+     "regions": [
+      "Luxembourg"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 4.649,
+     "regions": [
+      "Netherlands"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 4.665,
+     "regions": [
+      "Belgium"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 4.698,
+     "regions": [
+      "Malta"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 4.764,
+     "regions": [
+      "France"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 4.78,
+     "regions": [
+      "Cyprus"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 4.869,
+     "regions": [
+      "United Kingdom"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 4.94,
+     "regions": [
+      "Spain"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 4.984,
+     "regions": [
+      "Ireland"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 5.03,
+     "regions": [
+      "Portugal"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "bars",
+     "t0": 2.25,
+     "t1": 4.15,
+     "title": "DEFENSE SPENDING, % OF GDP",
+     "decimals": 2,
+     "unit": "%",
+     "scale": 1.6,
+     "bar_x": 0.33,
+     "bar_w": 0.39,
+     "rows": [
+      [
+       "POLAND",
+       4.48,
+       true,
+       [
+        235,
+        50,
+        80
+       ]
+      ],
+      [
+       "U.S.",
+       3.22,
+       false,
+       [
+        70,
+        196,
+        200
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "text": "NATO estimates, 2025",
+     "t0": 2.6,
+     "t1": 4.1,
+     "pos": [
+      0.5,
+      0.3
+     ],
+     "size": 28
+    },
+    {
+     "type": "sprite",
+     "file": "assets/card_tanks.png",
+     "t0": 4.82,
+     "t1": 6.0,
+     "pos": [
+      0.72,
+      0.33
+     ],
+     "size": 0.4,
+     "rot": 0.04,
+     "bob": 0.004,
+     "move": [
+      [
+       4.82,
+       [
+        1.3,
+        0.33
+       ]
+      ],
+      [
+       5.140000000000001,
+       [
+        0.72,
+        0.33
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "sprite",
+     "file": "assets/badge_up.png",
+     "t0": 5.44,
+     "t1": 6.0,
+     "pos": [
+      0.88,
+      0.2
+     ],
+     "size": 0.12,
+     "bob": 0.006
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "t0": 6.05,
+   "t1": 8.3,
+   "plate": "atlantic",
+   "tilt_shift": 0,
+   "float": {
+    "amp": 8,
+    "tilt": 0.03
+   },
+   "speed_blur": 0.8,
+   "camera": [
+    {
+     "t": 6.05,
+     "lonlat": [
+      -72,
+      41
+     ],
+     "view_km": 7400,
+     "rot": 0,
+     "pitch": -0.12
+    },
+    {
+     "t": 6.75,
+     "lonlat": [
+      -84,
+      41.5
+     ],
+     "view_km": 6300,
+     "rot": 0,
+     "pitch": -0.12,
+     "ease": "out"
+    },
+    {
+     "t": 8.3,
+     "lonlat": [
+      -83,
+      41.5
+     ],
+     "view_km": 6000,
+     "rot": 0,
+     "pitch": -0.12,
+     "ease": "lin"
+    }
+   ],
+   "layers": [
+    {
+     "type": "zonefill",
+     "t0": 6.22,
+     "regions": [
+      "United States of America"
+     ],
+     "color": [
+      70,
+      196,
+      200
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.72,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "marker",
+     "t0": 6.5,
+     "lonlat": [
+      -77.04,
+      38.9
+     ],
+     "label": "WASHINGTON",
+     "label_dy": -78
+    },
+    {
+     "type": "route",
+     "t0": 6.7,
+     "t1": 7.9,
+     "points": [
+      [
+       -77.04,
+       38.9
+      ],
+      [
+       4.42,
+       50.88
+      ]
+     ],
+     "color": [
+      70,
+      196,
+      200
+     ],
+     "width": 6,
+     "dash": 22,
+     "curve": 0.22
+    },
+    {
+     "type": "msprite",
+     "file": "assets/badge_question.png",
+     "t0": 7.5,
+     "t1": 8.3,
+     "lonlat": [
+      -98,
+      40
+     ],
+     "size": 0.17
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "t0": 8.3,
+   "t1": 19.45,
+   "plate": "atlantic",
+   "tilt_shift": 0,
+   "float": {
+    "amp": 8,
+    "tilt": 0.03
+   },
+   "speed_blur": 0.7,
+   "camera": [
+    {
+     "t": 8.3,
+     "lonlat": [
+      -39,
+      45
+     ],
+     "view_km": 8500,
+     "rot": -0.24,
+     "pitch": -0.34
+    },
+    {
+     "t": 10.25,
+     "lonlat": [
+      -38,
+      45
+     ],
+     "view_km": 9200,
+     "rot": -0.28,
+     "pitch": -0.38,
+     "ease": "out"
+    },
+    {
+     "t": 13.7,
+     "lonlat": [
+      -36,
+      45.5
+     ],
+     "view_km": 9000,
+     "rot": -0.36,
+     "pitch": -0.34,
+     "ease": "lin"
+    },
+    {
+     "t": 15.0,
+     "lonlat": [
+      6,
+      50.5
+     ],
+     "view_km": 4300,
+     "rot": 0,
+     "pitch": -0.1,
+     "ease": "ramp"
+    },
+    {
+     "t": 19.45,
+     "lonlat": [
+      8,
+      50.5
+     ],
+     "view_km": 3900,
+     "rot": 0,
+     "pitch": -0.1,
+     "ease": "lin"
+    }
+   ],
+   "layers": [
+    {
+     "type": "zonefill",
+     "t0": 8.3,
+     "regions": [
+      "United States of America"
+     ],
+     "color": [
+      70,
+      196,
+      200
+     ],
+     "fill_s": 0.05,
+     "out_s": 0.3,
+     "fill_a": 0.7,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false,
+     "t1": 10.35
+    },
+    {
+     "type": "zonefill",
+     "t0": 8.3,
+     "regions": [
+      "Austria",
+      "Belgium",
+      "Bulgaria",
+      "Croatia",
+      "Cyprus",
+      "Czechia",
+      "Denmark",
+      "Estonia",
+      "Finland",
+      "France",
+      "Germany",
+      "Greece",
+      "Hungary",
+      "Ireland",
+      "Italy",
+      "Latvia",
+      "Lithuania",
+      "Luxembourg",
+      "Malta",
+      "Netherlands",
+      "Poland",
+      "Portugal",
+      "Romania",
+      "Slovakia",
+      "Slovenia",
+      "Spain",
+      "Sweden",
+      "United Kingdom",
+      "Norway"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.05,
+     "out_s": 0.3,
+     "fill_a": 0.55,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false,
+     "t1": 10.35
+    },
+    {
+     "type": "zonefill",
+     "t0": 11.83,
+     "regions": [
+      "United States of America"
+     ],
+     "color": [
+      70,
+      196,
+      200
+     ],
+     "fill_s": 0.8,
+     "out_s": 0.5,
+     "fill_a": 0.72,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 13.33,
+     "regions": [
+      "Canada"
+     ],
+     "color": [
+      70,
+      196,
+      200
+     ],
+     "fill_s": 0.8,
+     "out_s": 0.5,
+     "fill_a": 0.45,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 12.347,
+     "regions": [
+      "United Kingdom"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.68,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false,
+     "t1": 17.9
+    },
+    {
+     "type": "zonefill",
+     "t0": 12.351,
+     "regions": [
+      "France"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.68,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false,
+     "t1": 17.9
+    },
+    {
+     "type": "zonefill",
+     "t0": 12.357,
+     "regions": [
+      "Belgium"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.68,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false,
+     "t1": 17.9
+    },
+    {
+     "type": "zonefill",
+     "t0": 12.367,
+     "regions": [
+      "Netherlands"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.68,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false,
+     "t1": 17.9
+    },
+    {
+     "type": "zonefill",
+     "t0": 12.384,
+     "regions": [
+      "Luxembourg"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.68,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false,
+     "t1": 17.9
+    },
+    {
+     "type": "zonefill",
+     "t0": 12.471,
+     "regions": [
+      "Denmark"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.68,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false,
+     "t1": 17.9
+    },
+    {
+     "type": "zonefill",
+     "t0": 12.545,
+     "regions": [
+      "Portugal"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.68,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false,
+     "t1": 17.9
+    },
+    {
+     "type": "zonefill",
+     "t0": 12.555,
+     "regions": [
+      "Italy"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.68,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false,
+     "t1": 17.9
+    },
+    {
+     "type": "zonefill",
+     "t0": 12.657,
+     "regions": [
+      "Norway"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.68,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false,
+     "t1": 17.9
+    },
+    {
+     "type": "zonefill",
+     "t0": 12.75,
+     "regions": [
+      "Iceland"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.68,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false,
+     "t1": 17.9
+    },
+    {
+     "type": "msprite",
+     "file": "assets/badge_handshake.png",
+     "t0": 13.1,
+     "t1": 14.3,
+     "lonlat": [
+      -38,
+      47.5
+     ],
+     "size": 0.17
+    },
+    {
+     "type": "route",
+     "t0": 13.1,
+     "t1": 13.9,
+     "until": 14.6,
+     "points": [
+      [
+       -77.04,
+       38.9
+      ],
+      [
+       10.75,
+       59.91
+      ]
+     ],
+     "color": [
+      70,
+      196,
+      200
+     ],
+     "width": 5,
+     "dash": 20,
+     "curve": 0.2
+    },
+    {
+     "type": "route",
+     "t0": 13.2,
+     "t1": 14.0,
+     "until": 14.6,
+     "points": [
+      [
+       -77.04,
+       38.9
+      ],
+      [
+       2.35,
+       48.86
+      ]
+     ],
+     "color": [
+      70,
+      196,
+      200
+     ],
+     "width": 5,
+     "dash": 20,
+     "curve": 0.14
+    },
+    {
+     "type": "route",
+     "t0": 13.3,
+     "t1": 14.1,
+     "until": 14.6,
+     "points": [
+      [
+       -77.04,
+       38.9
+      ],
+      [
+       -9.14,
+       38.72
+      ]
+     ],
+     "color": [
+      70,
+      196,
+      200
+     ],
+     "width": 5,
+     "dash": 20,
+     "curve": 0.1
+    },
+    {
+     "type": "fly",
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      7.6,
+      49.8
+     ],
+     "t0": 14.62,
+     "dur": 1.0,
+     "file": "assets/badge_helmet.png",
+     "size": 0.075,
+     "arc": 0.18,
+     "stay": true,
+     "t1": 19.45
+    },
+    {
+     "type": "fly",
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      9.4,
+      50.9
+     ],
+     "t0": 14.77,
+     "dur": 1.0,
+     "file": "assets/badge_helmet.png",
+     "size": 0.075,
+     "arc": 0.2,
+     "stay": true,
+     "t1": 19.45
+    },
+    {
+     "type": "fly",
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      10.6,
+      49.3
+     ],
+     "t0": 14.92,
+     "dur": 1.0,
+     "file": "assets/badge_helmet.png",
+     "size": 0.075,
+     "arc": 0.22,
+     "stay": true,
+     "t1": 19.45
+    },
+    {
+     "type": "label",
+     "t0": 15.7,
+     "t1": 17.0,
+     "lonlat": [
+      9.2,
+      51.0
+     ],
+     "dy": -95,
+     "text": "U.S. TROOPS",
+     "size": 30
+    },
+    {
+     "type": "route",
+     "t0": 15.45,
+     "t1": 16.35,
+     "until": 17.55,
+     "points": [
+      [
+       10.9,
+       54.0
+      ],
+      [
+       10.6,
+       52.6
+      ],
+      [
+       10.5,
+       51.5
+      ],
+      [
+       12.1,
+       50.3
+      ],
+      [
+       13.8,
+       48.8
+      ],
+      [
+       15.0,
+       48.9
+      ],
+      [
+       16.5,
+       47.9
+      ],
+      [
+       16.4,
+       46.6
+      ],
+      [
+       13.8,
+       45.6
+      ]
+     ],
+     "color": [
+      235,
+      60,
+      60
+     ],
+     "width": 7,
+     "dash": 18,
+     "curve": 0
+    },
+    {
+     "type": "label",
+     "t0": 15.8,
+     "t1": 17.4,
+     "lonlat": [
+      15.6,
+      50.9
+     ],
+     "dy": 0,
+     "text": "IRON CURTAIN",
+     "size": 30,
+     "color": [
+      255,
+      200,
+      200
+     ]
+    },
+    {
+     "type": "zonefill",
+     "t0": 17.59,
+     "regions": [
+      "Austria",
+      "Belgium",
+      "Bulgaria",
+      "Croatia",
+      "Cyprus",
+      "Czechia",
+      "Denmark",
+      "Estonia",
+      "Finland",
+      "France",
+      "Germany",
+      "Greece",
+      "Hungary",
+      "Ireland",
+      "Italy",
+      "Latvia",
+      "Lithuania",
+      "Luxembourg",
+      "Malta",
+      "Netherlands",
+      "Poland",
+      "Portugal",
+      "Romania",
+      "Slovakia",
+      "Slovenia",
+      "Spain",
+      "Sweden",
+      "United Kingdom",
+      "Norway"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.6,
+     "out_s": 0.5,
+     "fill_a": 0.5,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "msprite",
+     "file": "assets/badge_helmet.png",
+     "t0": 17.62,
+     "t1": 19.0,
+     "lonlat": [
+      2.4,
+      47.0
+     ],
+     "size": 0.075,
+     "scale_keys": [
+      [
+       17.98,
+       1.0
+      ],
+      [
+       18.6,
+       0.3
+      ]
+     ]
+    },
+    {
+     "type": "msprite",
+     "file": "assets/badge_helmet.png",
+     "t0": 17.67,
+     "t1": 19.0,
+     "lonlat": [
+      -1.9,
+      52.6
+     ],
+     "size": 0.075,
+     "scale_keys": [
+      [
+       17.98,
+       1.0
+      ],
+      [
+       18.6,
+       0.3
+      ]
+     ]
+    },
+    {
+     "type": "msprite",
+     "file": "assets/badge_helmet.png",
+     "t0": 17.720000000000002,
+     "t1": 19.0,
+     "lonlat": [
+      12.4,
+      43.2
+     ],
+     "size": 0.075,
+     "scale_keys": [
+      [
+       17.98,
+       1.0
+      ],
+      [
+       18.6,
+       0.3
+      ]
+     ]
+    },
+    {
+     "type": "msprite",
+     "file": "assets/badge_helmet.png",
+     "t0": 17.77,
+     "t1": 19.0,
+     "lonlat": [
+      -3.6,
+      40.2
+     ],
+     "size": 0.075,
+     "scale_keys": [
+      [
+       17.98,
+       1.0
+      ],
+      [
+       18.6,
+       0.3
+      ]
+     ]
+    },
+    {
+     "type": "msprite",
+     "file": "assets/badge_helmet.png",
+     "t0": 17.82,
+     "t1": 19.0,
+     "lonlat": [
+      16.0,
+      62.0
+     ],
+     "size": 0.075,
+     "scale_keys": [
+      [
+       17.98,
+       1.0
+      ],
+      [
+       18.6,
+       0.3
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "text": "THIS IS",
+     "t0": 8.35,
+     "t1": 10.15,
+     "pos": [
+      0.5,
+      0.345
+     ],
+     "size": 34
+    },
+    {
+     "type": "sprite",
+     "file": "assets/badge_globe.png",
+     "t0": 8.4,
+     "t1": 10.15,
+     "pos": [
+      0.5,
+      0.265
+     ],
+     "size": 0.15,
+     "bob": 0.006
+    },
+    {
+     "type": "bigtext",
+     "text": "WORLD",
+     "t0": 8.95,
+     "t1": 10.15,
+     "pos": [
+      0.5,
+      0.425
+     ],
+     "size": 158,
+     "color": [
+      255,
+      255,
+      255
+     ],
+     "stroke": 5,
+     "glow": [
+      90,
+      170,
+      255
+     ]
+    },
+    {
+     "type": "bigtext",
+     "text": "UNFOLDED",
+     "t0": 9.28,
+     "t1": 10.15,
+     "pos": [
+      0.5,
+      0.51
+     ],
+     "size": 122,
+     "color": [
+      255,
+      222,
+      120
+     ],
+     "stroke": 5,
+     "glow": [
+      255,
+      150,
+      40
+     ]
+    },
+    {
+     "type": "bigtext",
+     "text": "1949",
+     "t0": 10.34,
+     "t1": 12.95,
+     "pos": [
+      0.5,
+      0.215
+     ],
+     "size": 210,
+     "color": [
+      255,
+      244,
+      222
+     ],
+     "stroke": 5,
+     "glow": [
+      255,
+      190,
+      90
+     ]
+    },
+    {
+     "type": "text",
+     "text": "NATO · 12 FOUNDING MEMBERS",
+     "t0": 13.33,
+     "t1": 15.2,
+     "pos": [
+      0.5,
+      0.215
+     ],
+     "size": 36
+    },
+    {
+     "type": "sprite",
+     "file": "assets/card_coldwar.png",
+     "t0": 16.25,
+     "t1": 17.2,
+     "pos": [
+      0.27,
+      0.25
+     ],
+     "size": 0.34,
+     "rot": -0.04,
+     "bob": 0.004,
+     "move": [
+      [
+       16.25,
+       [
+        -0.3,
+        0.25
+       ]
+      ],
+      [
+       16.57,
+       [
+        0.27,
+        0.25
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "bigtext",
+     "text": "1991",
+     "t0": 17.17,
+     "t1": 19.35,
+     "pos": [
+      0.5,
+      0.215
+     ],
+     "size": 200,
+     "color": [
+      255,
+      244,
+      222
+     ],
+     "stroke": 5,
+     "glow": [
+      255,
+      190,
+      90
+     ]
+    },
+    {
+     "type": "sprite",
+     "file": "assets/badge_down.png",
+     "t0": 18.0,
+     "t1": 19.35,
+     "pos": [
+      0.78,
+      0.33
+     ],
+     "size": 0.16,
+     "bob": 0.006
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "t0": 19.45,
+   "t1": 23.5,
+   "plate": "europe",
+   "tilt_shift": 0,
+   "float": {
+    "amp": 8,
+    "tilt": 0.03
+   },
+   "speed_blur": 0.7,
+   "shakes": [
+    {
+     "t": 19.8,
+     "dur": 0.45,
+     "amp": 12
+    },
+    {
+     "t": 22.36,
+     "dur": 0.55,
+     "amp": 15
+    }
+   ],
+   "camera": [
+    {
+     "t": 19.45,
+     "lonlat": [
+      31.0,
+      50.6
+     ],
+     "view_km": 2050,
+     "rot": 0,
+     "pitch": -0.08
+    },
+    {
+     "t": 23.5,
+     "lonlat": [
+      32.0,
+      50.0
+     ],
+     "view_km": 1700,
+     "rot": 0,
+     "pitch": -0.08,
+     "ease": "lin"
+    }
+   ],
+   "layers": [
+    {
+     "type": "zonefill",
+     "t0": 20.89,
+     "regions": [
+      "Russia"
+     ],
+     "color": [
+      190,
+      30,
+      35
+     ],
+     "fill_s": 0.9,
+     "out_s": 0.5,
+     "fill_a": 0.72,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false,
+     "exclude": [
+      [
+       [
+        32.3,
+        45.35
+       ],
+       [
+        33.4,
+        46.25
+       ],
+       [
+        34.7,
+        46.2
+       ],
+       [
+        35.5,
+        45.55
+       ],
+       [
+        36.62,
+        45.5
+       ],
+       [
+        36.62,
+        44.95
+       ],
+       [
+        35.3,
+        44.5
+       ],
+       [
+        33.7,
+        44.3
+       ],
+       [
+        32.3,
+        45.1
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "fflag",
+     "t0": 20.95,
+     "lonlat": [
+      37.62,
+      55.75
+     ],
+     "design": "ru",
+     "size": 0.12,
+     "dy": -0.02
+    },
+    {
+     "type": "arrow",
+     "t0": 21.3,
+     "t1": 22.1,
+     "points": [
+      [
+       27.6,
+       52.1
+      ],
+      [
+       30.2,
+       50.75
+      ]
+     ],
+     "color": [
+      225,
+      40,
+      45
+     ],
+     "width": 22,
+     "curve": 0.12
+    },
+    {
+     "type": "arrow",
+     "t0": 21.4,
+     "t1": 22.2,
+     "points": [
+      [
+       37.6,
+       51.3
+      ],
+      [
+       36.1,
+       49.95
+      ]
+     ],
+     "color": [
+      225,
+      40,
+      45
+     ],
+     "width": 22,
+     "curve": 0.1
+    },
+    {
+     "type": "arrow",
+     "t0": 21.5,
+     "t1": 22.3,
+     "points": [
+      [
+       40.2,
+       48.4
+      ],
+      [
+       38.0,
+       47.9
+      ]
+     ],
+     "color": [
+      225,
+      40,
+      45
+     ],
+     "width": 22,
+     "curve": -0.1
+    },
+    {
+     "type": "arrow",
+     "t0": 21.6,
+     "t1": 22.4,
+     "points": [
+      [
+       34.2,
+       45.6
+      ],
+      [
+       33.5,
+       46.75
+      ]
+     ],
+     "color": [
+      225,
+      40,
+      45
+     ],
+     "width": 22,
+     "curve": 0.1
+    },
+    {
+     "type": "zonefill",
+     "t0": 22.98,
+     "regions": [
+      "Ukraine"
+     ],
+     "color": [
+      255,
+      205,
+      40
+     ],
+     "fill_s": 0.8,
+     "out_s": 0.5,
+     "fill_a": 0.8,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false,
+     "polygons": [
+      [
+       [
+        32.3,
+        45.35
+       ],
+       [
+        33.4,
+        46.25
+       ],
+       [
+        34.7,
+        46.2
+       ],
+       [
+        35.5,
+        45.55
+       ],
+       [
+        36.62,
+        45.5
+       ],
+       [
+        36.62,
+        44.95
+       ],
+       [
+        35.3,
+        44.5
+       ],
+       [
+        33.7,
+        44.3
+       ],
+       [
+        32.3,
+        45.1
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "fflag",
+     "t0": 23.0,
+     "lonlat": [
+      31.4,
+      49.0
+     ],
+     "design": "ua",
+     "size": 0.14
+    },
+    {
+     "type": "marker",
+     "t0": 23.05,
+     "lonlat": [
+      30.52,
+      50.45
+     ],
+     "label": "KYIV",
+     "label_dy": -70
+    },
+    {
+     "type": "bigtext",
+     "text": "2022",
+     "t0": 19.8,
+     "t1": 21.4,
+     "pos": [
+      0.5,
+      0.215
+     ],
+     "size": 210,
+     "color": [
+      255,
+      255,
+      255
+     ],
+     "stroke": 5,
+     "glow": [
+      255,
+      70,
+      60
+     ]
+    },
+    {
+     "type": "date",
+     "text": "FEB 24, 2022",
+     "t0": 20.1,
+     "t1": 23.35,
+     "y": 0.305,
+     "size": 40
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "t0": 23.5,
+   "t1": 31.95,
+   "plate": "europe",
+   "tilt_shift": 0,
+   "float": {
+    "amp": 8,
+    "tilt": 0.03
+   },
+   "speed_blur": 0.8,
+   "camera": [
+    {
+     "t": 23.5,
+     "lonlat": [
+      10.4,
+      51.4
+     ],
+     "view_km": 1350,
+     "rot": 0,
+     "pitch": -0.06
+    },
+    {
+     "t": 26.95,
+     "lonlat": [
+      10.4,
+      51.2
+     ],
+     "view_km": 1150,
+     "rot": 0,
+     "pitch": -0.06,
+     "ease": "lin"
+    },
+    {
+     "t": 28.0,
+     "lonlat": [
+      12.0,
+      50.6
+     ],
+     "view_km": 2800,
+     "rot": 0,
+     "pitch": -0.12,
+     "ease": "ramp"
+    },
+    {
+     "t": 31.95,
+     "lonlat": [
+      12.5,
+      50.6
+     ],
+     "view_km": 2700,
+     "rot": 0,
+     "pitch": -0.12,
+     "ease": "lin"
+    }
+   ],
+   "layers": [
+    {
+     "type": "zonefill",
+     "t0": 23.96,
+     "regions": [
+      "Germany"
+     ],
+     "color": [
+      255,
+      170,
+      30
+     ],
+     "fill_s": 0.8,
+     "out_s": 0.5,
+     "fill_a": 0.78,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false,
+     "t1": 27.45
+    },
+    {
+     "type": "fflag",
+     "t0": 24.0,
+     "t1": 27.45,
+     "lonlat": [
+      13.4,
+      52.52
+     ],
+     "design": "de",
+     "size": 0.13,
+     "dy": -0.035
+    },
+    {
+     "type": "msprite",
+     "file": "assets/badge_scroll.png",
+     "t0": 24.5,
+     "t1": 26.95,
+     "lonlat": [
+      10.4,
+      51.2
+     ],
+     "size": 0.16,
+     "dx": -0.2,
+     "dy": 0.02
+    },
+    {
+     "type": "msprite",
+     "file": "assets/badge_money.png",
+     "t0": 26.1,
+     "t1": 26.95,
+     "lonlat": [
+      10.4,
+      51.2
+     ],
+     "size": 0.14,
+     "dx": 0.21,
+     "dy": 0.03
+    },
+    {
+     "type": "zonefill",
+     "t0": 27.273,
+     "regions": [
+      "Belgium"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 27.29,
+     "regions": [
+      "Netherlands"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 27.302,
+     "regions": [
+      "Luxembourg"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 27.367,
+     "regions": [
+      "France"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 27.386,
+     "regions": [
+      "Germany"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 27.416,
+     "regions": [
+      "Denmark"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 27.468,
+     "regions": [
+      "Austria"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 27.487,
+     "regions": [
+      "Italy"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 27.493,
+     "regions": [
+      "Czechia"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 27.508,
+     "regions": [
+      "Slovenia"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 27.542,
+     "regions": [
+      "Croatia"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 27.542,
+     "regions": [
+      "Spain"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 27.543,
+     "regions": [
+      "Ireland"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 27.569,
+     "regions": [
+      "Poland"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 27.586,
+     "regions": [
+      "Hungary"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 27.59,
+     "regions": [
+      "Slovakia"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 27.617,
+     "regions": [
+      "Portugal"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 27.617,
+     "regions": [
+      "Sweden"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 27.645,
+     "regions": [
+      "Malta"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 27.689,
+     "regions": [
+      "Lithuania"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 27.71,
+     "regions": [
+      "Latvia"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 27.722,
+     "regions": [
+      "Romania"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 27.728,
+     "regions": [
+      "Greece"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 27.735,
+     "regions": [
+      "Estonia"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 27.74,
+     "regions": [
+      "Bulgaria"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 27.767,
+     "regions": [
+      "Finland"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 27.96,
+     "regions": [
+      "Cyprus"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "marker",
+     "t0": 27.35,
+     "lonlat": [
+      4.42,
+      50.88
+     ],
+     "label": "BRUSSELS",
+     "label_dy": -72
+    },
+    {
+     "type": "fflag",
+     "t0": 27.45,
+     "lonlat": [
+      4.42,
+      50.88
+     ],
+     "design": "eu",
+     "size": 0.12,
+     "dy": 0.045
+    },
+    {
+     "type": "fly",
+     "from": [
+      4.42,
+      50.88
+     ],
+     "to": [
+      21.01,
+      52.23
+     ],
+     "t0": 29.45,
+     "dur": 0.95,
+     "file": "@coin:€:#d4a017",
+     "size": 0.06,
+     "arc": 0.25
+    },
+    {
+     "type": "fly",
+     "from": [
+      4.42,
+      50.88
+     ],
+     "to": [
+      26.1,
+      44.43
+     ],
+     "t0": 29.55,
+     "dur": 0.95,
+     "file": "@coin:€:#d4a017",
+     "size": 0.06,
+     "arc": 0.25
+    },
+    {
+     "type": "fly",
+     "from": [
+      4.42,
+      50.88
+     ],
+     "to": [
+      25.28,
+      54.69
+     ],
+     "t0": 29.65,
+     "dur": 0.95,
+     "file": "@coin:€:#d4a017",
+     "size": 0.06,
+     "arc": 0.25
+    },
+    {
+     "type": "fly",
+     "from": [
+      4.42,
+      50.88
+     ],
+     "to": [
+      -3.7,
+      40.42
+     ],
+     "t0": 29.75,
+     "dur": 0.95,
+     "file": "@coin:€:#d4a017",
+     "size": 0.06,
+     "arc": 0.25
+    },
+    {
+     "type": "fly",
+     "from": [
+      4.42,
+      50.88
+     ],
+     "to": [
+      12.5,
+      41.9
+     ],
+     "t0": 29.849999999999998,
+     "dur": 0.95,
+     "file": "@coin:€:#d4a017",
+     "size": 0.06,
+     "arc": 0.25
+    },
+    {
+     "type": "fly",
+     "from": [
+      4.42,
+      50.88
+     ],
+     "to": [
+      2.35,
+      48.86
+     ],
+     "t0": 29.95,
+     "dur": 0.95,
+     "file": "@coin:€:#d4a017",
+     "size": 0.06,
+     "arc": 0.25
+    },
+    {
+     "type": "date",
+     "text": "MARCH 2025",
+     "t0": 24.5,
+     "t1": 26.1,
+     "y": 0.305,
+     "size": 40
+    },
+    {
+     "type": "bigtext",
+     "text": "DEBT BRAKE",
+     "t0": 25.05,
+     "t1": 26.95,
+     "pos": [
+      0.5,
+      0.215
+     ],
+     "size": 120,
+     "color": [
+      255,
+      255,
+      255
+     ],
+     "stroke": 5,
+     "glow": [
+      255,
+      170,
+      30
+     ]
+    },
+    {
+     "type": "text",
+     "text": "DEFENSE ABOVE 1% OF GDP: EXEMPT",
+     "t0": 26.15,
+     "t1": 26.95,
+     "pos": [
+      0.5,
+      0.29
+     ],
+     "size": 32
+    },
+    {
+     "type": "ticker",
+     "t0": 28.04,
+     "t1": 31.9,
+     "from": 0,
+     "to": 150,
+     "prefix": "€",
+     "suffix": " BILLION",
+     "count_s": 1.0,
+     "pos": [
+      0.5,
+      0.215
+     ],
+     "size": 86,
+     "color": [
+      255,
+      214,
+      90
+     ]
+    },
+    {
+     "type": "text",
+     "text": "IN LOANS",
+     "t0": 30.06,
+     "t1": 31.9,
+     "pos": [
+      0.5,
+      0.29
+     ],
+     "size": 36
+    },
+    {
+     "type": "sprite",
+     "file": "assets/card_factory.png",
+     "t0": 30.6,
+     "t1": 31.9,
+     "pos": [
+      0.72,
+      0.44
+     ],
+     "size": 0.36,
+     "rot": 0.04,
+     "bob": 0.004,
+     "move": [
+      [
+       30.6,
+       [
+        1.3,
+        0.44
+       ]
+      ],
+      [
+       30.92,
+       [
+        0.72,
+        0.44
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "t0": 31.95,
+   "t1": 37.2,
+   "plate": "atlantic",
+   "tilt_shift": 0,
+   "float": {
+    "amp": 8,
+    "tilt": 0.03
+   },
+   "speed_blur": 0.8,
+   "camera": [
+    {
+     "t": 31.95,
+     "lonlat": [
+      -79,
+      40.5
+     ],
+     "view_km": 6000,
+     "rot": 0,
+     "pitch": -0.12
+    },
+    {
+     "t": 34.35,
+     "lonlat": [
+      -78,
+      40.5
+     ],
+     "view_km": 5500,
+     "rot": 0,
+     "pitch": -0.12,
+     "ease": "lin"
+    },
+    {
+     "t": 35.6,
+     "lonlat": [
+      -22,
+      62
+     ],
+     "view_km": 8200,
+     "rot": -0.18,
+     "pitch": -0.16,
+     "ease": "ramp"
+    },
+    {
+     "t": 37.2,
+     "lonlat": [
+      -21,
+      62.2
+     ],
+     "view_km": 8000,
+     "rot": -0.18,
+     "pitch": -0.16,
+     "ease": "lin"
+    }
+   ],
+   "layers": [
+    {
+     "type": "zonefill",
+     "t0": 33.87,
+     "regions": [
+      "United States of America"
+     ],
+     "color": [
+      70,
+      196,
+      200
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.72,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "marker",
+     "t0": 33.9,
+     "lonlat": [
+      -77.04,
+      38.9
+     ],
+     "label": "WASHINGTON",
+     "label_dy": -78
+    },
+    {
+     "type": "zonefill",
+     "t0": 35.47,
+     "regions": [
+      "Denmark"
+     ],
+     "color": [
+      255,
+      90,
+      90
+     ],
+     "fill_s": 0.5,
+     "out_s": 0.5,
+     "fill_a": 0.85,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "tag",
+     "t0": 35.5,
+     "t1": 36.4,
+     "lonlat": [
+      9.3,
+      56.2
+     ],
+     "text": "10% TARIFF",
+     "color": [
+      214,
+      52,
+      70
+     ],
+     "size": 40,
+     "angle": -12,
+     "dx": -0.24,
+     "dy": -0.01
+    },
+    {
+     "type": "zonefill",
+     "t0": 35.85,
+     "regions": [
+      "Norway",
+      "Sweden",
+      "Finland",
+      "United Kingdom",
+      "Netherlands",
+      "Germany",
+      "France"
+     ],
+     "color": [
+      170,
+      110,
+      255
+     ],
+     "fill_s": 0.6,
+     "out_s": 0.5,
+     "fill_a": 0.5,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 36.45,
+     "regions": [
+      "Greenland"
+     ],
+     "color": [
+      120,
+      230,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.55,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "fflag",
+     "t0": 36.6,
+     "lonlat": [
+      -41,
+      72.5
+     ],
+     "design": "gl",
+     "size": 0.13
+    },
+    {
+     "type": "bigtext",
+     "text": "TARIFFS",
+     "t0": 34.6,
+     "t1": 35.45,
+     "pos": [
+      0.5,
+      0.215
+     ],
+     "size": 150,
+     "color": [
+      255,
+      255,
+      255
+     ],
+     "stroke": 5,
+     "glow": [
+      255,
+      70,
+      70
+     ]
+    },
+    {
+     "type": "bigtext",
+     "text": "JANUARY 2026",
+     "t0": 32.16,
+     "t1": 34.45,
+     "pos": [
+      0.5,
+      0.215
+     ],
+     "size": 112,
+     "color": [
+      255,
+      255,
+      255
+     ],
+     "stroke": 5,
+     "glow": [
+      90,
+      170,
+      255
+     ]
+    },
+    {
+     "type": "text",
+     "text": "10% TARIFFS ON 8 COUNTRIES",
+     "t0": 35.9,
+     "t1": 37.15,
+     "pos": [
+      0.5,
+      0.29
+     ],
+     "size": 34
+    },
+    {
+     "type": "sflag",
+     "design": "dk",
+     "t0": 35.9,
+     "t1": 37.15,
+     "pos": [
+      0.122,
+      0.215
+     ],
+     "size": 0.088
+    },
+    {
+     "type": "sflag",
+     "design": "no",
+     "t0": 35.96,
+     "t1": 37.15,
+     "pos": [
+      0.23,
+      0.215
+     ],
+     "size": 0.088
+    },
+    {
+     "type": "sflag",
+     "design": "se",
+     "t0": 36.02,
+     "t1": 37.15,
+     "pos": [
+      0.338,
+      0.215
+     ],
+     "size": 0.088
+    },
+    {
+     "type": "sflag",
+     "design": "fi",
+     "t0": 36.08,
+     "t1": 37.15,
+     "pos": [
+      0.446,
+      0.215
+     ],
+     "size": 0.088
+    },
+    {
+     "type": "sflag",
+     "design": "uk",
+     "t0": 36.14,
+     "t1": 37.15,
+     "pos": [
+      0.554,
+      0.215
+     ],
+     "size": 0.088
+    },
+    {
+     "type": "sflag",
+     "design": "nl",
+     "t0": 36.2,
+     "t1": 37.15,
+     "pos": [
+      0.662,
+      0.215
+     ],
+     "size": 0.088
+    },
+    {
+     "type": "sflag",
+     "design": "de",
+     "t0": 36.26,
+     "t1": 37.15,
+     "pos": [
+      0.77,
+      0.215
+     ],
+     "size": 0.088
+    },
+    {
+     "type": "sflag",
+     "design": "fr",
+     "t0": 36.32,
+     "t1": 37.15,
+     "pos": [
+      0.878,
+      0.215
+     ],
+     "size": 0.088
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "t0": 37.2,
+   "t1": 41.6,
+   "plate": "atlantic",
+   "tilt_shift": 0,
+   "float": {
+    "amp": 8,
+    "tilt": 0.03
+   },
+   "speed_blur": 0.6,
+   "camera": [
+    {
+     "t": 37.2,
+     "lonlat": [
+      -39,
+      45
+     ],
+     "view_km": 8500,
+     "rot": -0.24,
+     "pitch": -0.34
+    },
+    {
+     "t": 41.6,
+     "lonlat": [
+      -38,
+      45
+     ],
+     "view_km": 9200,
+     "rot": -0.28,
+     "pitch": -0.38,
+     "ease": "out"
+    }
+   ],
+   "layers": [
+    {
+     "type": "zonefill",
+     "t0": 37.2,
+     "regions": [
+      "United States of America"
+     ],
+     "color": [
+      70,
+      196,
+      200
+     ],
+     "fill_s": 0.05,
+     "out_s": 0.5,
+     "fill_a": 0.7,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 38.36,
+     "regions": [
+      "United States of America"
+     ],
+     "color": [
+      255,
+      236,
+      190
+     ],
+     "fill_s": 0.12,
+     "out_s": 0.4,
+     "fill_a": 0.5,
+     "rim": 4,
+     "rim_gain": 0.9,
+     "sweep": false,
+     "t1": 38.91
+    },
+    {
+     "type": "zonefill",
+     "t0": 39.6,
+     "regions": [
+      "Austria",
+      "Belgium",
+      "Bulgaria",
+      "Croatia",
+      "Cyprus",
+      "Czechia",
+      "Denmark",
+      "Estonia",
+      "Finland",
+      "France",
+      "Germany",
+      "Greece",
+      "Hungary",
+      "Ireland",
+      "Italy",
+      "Latvia",
+      "Lithuania",
+      "Luxembourg",
+      "Malta",
+      "Netherlands",
+      "Poland",
+      "Portugal",
+      "Romania",
+      "Slovakia",
+      "Slovenia",
+      "Spain",
+      "Sweden",
+      "United Kingdom",
+      "Norway"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "fly",
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      4.42,
+      50.88
+     ],
+     "t0": 39.95,
+     "dur": 1.0,
+     "file": "assets/badge_shield.png",
+     "size": 0.11,
+     "arc": 0.25,
+     "stay": true,
+     "t1": 41.6
+    },
+    {
+     "type": "date",
+     "text": "JAN 23, 2026",
+     "t0": 37.3,
+     "t1": 38.1,
+     "y": 0.305,
+     "size": 40
+    },
+    {
+     "type": "bigtext",
+     "text": "NEW U.S. STRATEGY",
+     "t0": 38.13,
+     "t1": 41.45,
+     "pos": [
+      0.5,
+      0.215
+     ],
+     "size": 88,
+     "color": [
+      255,
+      255,
+      255
+     ],
+     "stroke": 5,
+     "glow": [
+      40,
+      160,
+      170
+     ]
+    },
+    {
+     "type": "text",
+     "text": "NATIONAL DEFENSE STRATEGY",
+     "t0": 38.4,
+     "t1": 41.45,
+     "pos": [
+      0.5,
+      0.275
+     ],
+     "size": 30
+    },
+    {
+     "type": "sprite",
+     "file": "assets/badge_scroll.png",
+     "t0": 38.5,
+     "t1": 41.45,
+     "pos": [
+      0.5,
+      0.345
+     ],
+     "size": 0.12,
+     "bob": 0.006
+    }
+   ],
+   "fx": [
+    {
+     "type": "ripple",
+     "t0": 40.85,
+     "lonlat": [
+      4.42,
+      50.88
+     ],
+     "radius_km": 1500,
+     "rings": 3,
+     "dur": 1.6,
+     "color": [
+      200,
+      230,
+      255
+     ]
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "t0": 41.6,
+   "t1": 48.75,
+   "plate": "europe",
+   "tilt_shift": 0,
+   "float": {
+    "amp": 8,
+    "tilt": 0.03
+   },
+   "speed_blur": 0.6,
+   "shakes": [
+    {
+     "t": 41.62,
+     "dur": 0.5,
+     "amp": 14
+    }
+   ],
+   "camera": [
+    {
+     "t": 41.6,
+     "lonlat": [
+      12,
+      50.5
+     ],
+     "view_km": 2850,
+     "rot": 0,
+     "pitch": -0.12
+    },
+    {
+     "t": 42.6,
+     "lonlat": [
+      12,
+      50.5
+     ],
+     "view_km": 2550,
+     "rot": 0,
+     "pitch": -0.12,
+     "ease": "out"
+    },
+    {
+     "t": 48.75,
+     "lonlat": [
+      12.5,
+      50.6
+     ],
+     "view_km": 2400,
+     "rot": 0,
+     "pitch": -0.12,
+     "ease": "lin"
+    }
+   ],
+   "layers": [
+    {
+     "type": "zonefill",
+     "t0": 42.811,
+     "regions": [
+      "Czechia"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.6,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 42.814,
+     "regions": [
+      "Germany"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.6,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 42.844,
+     "regions": [
+      "Austria"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.6,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 42.854,
+     "regions": [
+      "Denmark"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.6,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 42.856,
+     "regions": [
+      "Poland"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.6,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 42.875,
+     "regions": [
+      "Slovenia"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.6,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 42.889,
+     "regions": [
+      "Slovakia"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.6,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 42.899,
+     "regions": [
+      "Luxembourg"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.6,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 42.9,
+     "regions": [
+      "Hungary"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.6,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 42.901,
+     "regions": [
+      "Netherlands"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.6,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 42.902,
+     "regions": [
+      "Croatia"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.6,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 42.915,
+     "regions": [
+      "Belgium"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.6,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 42.92,
+     "regions": [
+      "Italy"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.6,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 42.932,
+     "regions": [
+      "Sweden"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.6,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 42.957,
+     "regions": [
+      "Lithuania"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.6,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 42.978,
+     "regions": [
+      "Latvia"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.6,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 42.987,
+     "regions": [
+      "Norway"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.6,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 43.002,
+     "regions": [
+      "France"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.6,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 43.003,
+     "regions": [
+      "Estonia"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.6,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 43.011,
+     "regions": [
+      "Romania"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.6,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 43.044,
+     "regions": [
+      "Bulgaria"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.6,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 43.047,
+     "regions": [
+      "Finland"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.6,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 43.061,
+     "regions": [
+      "Greece"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.6,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 43.066,
+     "regions": [
+      "Malta"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.6,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 43.076,
+     "regions": [
+      "United Kingdom"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.6,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 43.152,
+     "regions": [
+      "Spain"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.6,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 43.168,
+     "regions": [
+      "Ireland"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.6,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 43.223,
+     "regions": [
+      "Portugal"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.6,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 43.25,
+     "regions": [
+      "Cyprus"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.6,
+     "out_s": 0.5,
+     "fill_a": 0.62,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "msprite",
+     "file": "assets/badge_shield.png",
+     "t0": 45.6,
+     "t1": 46.9,
+     "lonlat": [
+      11.5,
+      50.0
+     ],
+     "size": 0.24
+    },
+    {
+     "type": "msprite",
+     "file": "assets/badge_nuclear.png",
+     "t0": 45.93,
+     "t1": 46.9,
+     "lonlat": [
+      11.5,
+      50.0
+     ],
+     "size": 0.1,
+     "dx": 0.1,
+     "dy": -0.07
+    },
+    {
+     "type": "msprite",
+     "file": "assets/badge_hourglass.png",
+     "t0": 46.94,
+     "t1": 48.6,
+     "lonlat": [
+      11.5,
+      50.0
+     ],
+     "size": 0.17,
+     "spin": 1.1
+    },
+    {
+     "type": "sprite",
+     "file": "assets/badge_warning.png",
+     "t0": 41.7,
+     "t1": 42.65,
+     "pos": [
+      0.5,
+      0.3
+     ],
+     "size": 0.26,
+     "bob": 0.006,
+     "shake": [
+      [
+       41.7,
+       42.2
+      ]
+     ]
+    },
+    {
+     "type": "sprite",
+     "file": "assets/card_satellite.png",
+     "t0": 44.2,
+     "t1": 45.85,
+     "pos": [
+      0.72,
+      0.38
+     ],
+     "size": 0.36,
+     "rot": 0.04,
+     "bob": 0.004,
+     "move": [
+      [
+       44.2,
+       [
+        1.3,
+        0.38
+       ]
+      ],
+      [
+       44.52,
+       [
+        0.72,
+        0.38
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "sprite",
+     "file": "assets/badge_satellite.png",
+     "t0": 44.3,
+     "t1": 47.4,
+     "size": 0.11,
+     "linear": true,
+     "move": [
+      [
+       44.3,
+       [
+        -0.1,
+        0.13
+       ]
+      ],
+      [
+       47.4,
+       [
+        1.1,
+        0.09
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "sprite",
+     "file": "assets/badge_satellite.png",
+     "t0": 44.6,
+     "t1": 47.6,
+     "size": 0.09,
+     "linear": true,
+     "move": [
+      [
+       44.6,
+       [
+        1.1,
+        0.21
+       ]
+      ],
+      [
+       47.6,
+       [
+        -0.1,
+        0.25
+       ]
+      ]
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "beam",
+     "t0": 44.5,
+     "t1": 46.2,
+     "lonlat": [
+      13.4,
+      52.52
+     ],
+     "color": [
+      120,
+      200,
+      255
+     ],
+     "height": 0.24,
+     "width": 0.03
+    },
+    {
+     "type": "beam",
+     "t0": 44.65,
+     "t1": 46.2,
+     "lonlat": [
+      2.35,
+      48.86
+     ],
+     "color": [
+      120,
+      200,
+      255
+     ],
+     "height": 0.24,
+     "width": 0.03
+    },
+    {
+     "type": "beam",
+     "t0": 44.8,
+     "t1": 46.2,
+     "lonlat": [
+      -0.13,
+      51.5
+     ],
+     "color": [
+      120,
+      200,
+      255
+     ],
+     "height": 0.24,
+     "width": 0.03
+    },
+    {
+     "type": "zone",
+     "t0": 45.65,
+     "t1": 46.95,
+     "lonlat": [
+      11.5,
+      50.0
+     ],
+     "radius_km": 1500,
+     "color": [
+      70,
+      196,
+      200
+     ],
+     "fill_a": 0.14
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "t0": 48.75,
+   "t1": 60.5,
+   "plate": "atlantic",
+   "tilt_shift": 0,
+   "float": {
+    "amp": 8,
+    "tilt": 0.03
+   },
+   "speed_blur": 0.7,
+   "camera": [
+    {
+     "t": 48.75,
+     "lonlat": [
+      -8,
+      48.5
+     ],
+     "view_km": 6800,
+     "rot": -0.06,
+     "pitch": -0.2
+    },
+    {
+     "t": 54.6,
+     "lonlat": [
+      -10,
+      48.0
+     ],
+     "view_km": 6400,
+     "rot": -0.06,
+     "pitch": -0.2,
+     "ease": "lin"
+    },
+    {
+     "t": 56.3,
+     "lonlat": [
+      -38,
+      45
+     ],
+     "view_km": 9000,
+     "rot": -0.28,
+     "pitch": -0.38,
+     "ease": "ramp"
+    },
+    {
+     "t": 60.5,
+     "lonlat": [
+      -38,
+      45
+     ],
+     "view_km": 9200,
+     "rot": -0.28,
+     "pitch": -0.38,
+     "ease": "lin"
+    }
+   ],
+   "layers": [
+    {
+     "type": "zonefill",
+     "t0": 50.45,
+     "regions": [
+      "United States of America"
+     ],
+     "color": [
+      70,
+      196,
+      200
+     ],
+     "fill_s": 0.7,
+     "out_s": 0.5,
+     "fill_a": 0.72,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 48.75,
+     "regions": [
+      "Austria",
+      "Belgium",
+      "Bulgaria",
+      "Croatia",
+      "Cyprus",
+      "Czechia",
+      "Denmark",
+      "Estonia",
+      "Finland",
+      "France",
+      "Germany",
+      "Greece",
+      "Hungary",
+      "Ireland",
+      "Italy",
+      "Latvia",
+      "Lithuania",
+      "Luxembourg",
+      "Malta",
+      "Netherlands",
+      "Poland",
+      "Portugal",
+      "Romania",
+      "Slovakia",
+      "Slovenia",
+      "Spain",
+      "Sweden",
+      "United Kingdom",
+      "Norway"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.4,
+     "out_s": 0.5,
+     "fill_a": 0.45,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 52.98,
+     "regions": [
+      "Austria",
+      "Belgium",
+      "Bulgaria",
+      "Croatia",
+      "Cyprus",
+      "Czechia",
+      "Denmark",
+      "Estonia",
+      "Finland",
+      "France",
+      "Germany",
+      "Greece",
+      "Hungary",
+      "Ireland",
+      "Italy",
+      "Latvia",
+      "Lithuania",
+      "Luxembourg",
+      "Malta",
+      "Netherlands",
+      "Poland",
+      "Portugal",
+      "Romania",
+      "Slovakia",
+      "Slovenia",
+      "Spain",
+      "Sweden",
+      "United Kingdom",
+      "Norway"
+     ],
+     "color": [
+      255,
+      236,
+      190
+     ],
+     "fill_s": 0.12,
+     "out_s": 0.4,
+     "fill_a": 0.5,
+     "rim": 4,
+     "rim_gain": 0.9,
+     "sweep": false,
+     "t1": 53.68
+    },
+    {
+     "type": "zonefill",
+     "t0": 53.0,
+     "regions": [
+      "Austria",
+      "Belgium",
+      "Bulgaria",
+      "Croatia",
+      "Cyprus",
+      "Czechia",
+      "Denmark",
+      "Estonia",
+      "Finland",
+      "France",
+      "Germany",
+      "Greece",
+      "Hungary",
+      "Ireland",
+      "Italy",
+      "Latvia",
+      "Lithuania",
+      "Luxembourg",
+      "Malta",
+      "Netherlands",
+      "Poland",
+      "Portugal",
+      "Romania",
+      "Slovakia",
+      "Slovenia",
+      "Spain",
+      "Sweden",
+      "United Kingdom",
+      "Norway"
+     ],
+     "color": [
+      64,
+      120,
+      255
+     ],
+     "fill_s": 0.5,
+     "out_s": 0.5,
+     "fill_a": 0.68,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 55.0,
+     "regions": [
+      "Canada"
+     ],
+     "color": [
+      70,
+      196,
+      200
+     ],
+     "fill_s": 0.8,
+     "out_s": 0.5,
+     "fill_a": 0.45,
+     "rim": 4,
+     "rim_gain": 0.55,
+     "sweep": false
+    },
+    {
+     "type": "zonefill",
+     "t0": 56.37,
+     "regions": [
+      "United States of America",
+      "Canada",
+      "Austria",
+      "Belgium",
+      "Bulgaria",
+      "Croatia",
+      "Cyprus",
+      "Czechia",
+      "Denmark",
+      "Estonia",
+      "Finland",
+      "France",
+      "Germany",
+      "Greece",
+      "Hungary",
+      "Ireland",
+      "Italy",
+      "Latvia",
+      "Lithuania",
+      "Luxembourg",
+      "Malta",
+      "Netherlands",
+      "Poland",
+      "Portugal",
+      "Romania",
+      "Slovakia",
+      "Slovenia",
+      "Spain",
+      "Sweden",
+      "United Kingdom",
+      "Norway"
+     ],
+     "color": [
+      255,
+      236,
+      190
+     ],
+     "fill_s": 0.12,
+     "out_s": 0.4,
+     "fill_a": 0.5,
+     "rim": 4,
+     "rim_gain": 0.9,
+     "sweep": false,
+     "t1": 57.17
+    },
+    {
+     "type": "bigtext",
+     "text": "JUNE 2026",
+     "t0": 49.09,
+     "t1": 50.95,
+     "pos": [
+      0.5,
+      0.215
+     ],
+     "size": 112,
+     "color": [
+      255,
+      255,
+      255
+     ],
+     "stroke": 5,
+     "glow": [
+      90,
+      170,
+      255
+     ]
+    },
+    {
+     "type": "sprite",
+     "file": "assets/badge_scissors.png",
+     "t0": 51.15,
+     "t1": 52.4,
+     "pos": [
+      0.2,
+      0.3
+     ],
+     "size": 0.15,
+     "bob": 0.006
+    },
+    {
+     "type": "sprite",
+     "file": "assets/card_carrier.png",
+     "t0": 51.6,
+     "t1": 52.95,
+     "pos": [
+      0.72,
+      0.4
+     ],
+     "size": 0.36,
+     "rot": 0.04,
+     "bob": 0.004,
+     "move": [
+      [
+       51.6,
+       [
+        1.3,
+        0.4
+       ]
+      ],
+      [
+       51.92,
+       [
+        0.72,
+        0.4
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "sprite",
+     "file": "assets/badge_check.png",
+     "t0": 53.37,
+     "t1": 54.6,
+     "pos": [
+      0.5,
+      0.3
+     ],
+     "size": 0.17,
+     "bob": 0.006
+    },
+    {
+     "type": "bigtext",
+     "text": "STRONGER?",
+     "t0": 56.68,
+     "t1": 60.5,
+     "pos": [
+      0.5,
+      0.2
+     ],
+     "size": 110,
+     "color": [
+      80,
+      230,
+      120
+     ],
+     "stroke": 5,
+     "glow": [
+      20,
+      120,
+      50
+     ]
+    },
+    {
+     "type": "sprite",
+     "file": "assets/badge_up.png",
+     "t0": 56.75,
+     "t1": 60.5,
+     "pos": [
+      0.085,
+      0.2
+     ],
+     "size": 0.11,
+     "bob": 0.006
+    },
+    {
+     "type": "bigtext",
+     "text": "WEAKER?",
+     "t0": 57.46,
+     "t1": 60.5,
+     "pos": [
+      0.5,
+      0.29
+     ],
+     "size": 110,
+     "color": [
+      255,
+      80,
+      80
+     ],
+     "stroke": 5,
+     "glow": [
+      150,
+      20,
+      20
+     ]
+    },
+    {
+     "type": "sprite",
+     "file": "assets/badge_down.png",
+     "t0": 57.5,
+     "t1": 60.5,
+     "pos": [
+      0.9,
+      0.29
+     ],
+     "size": 0.11,
+     "bob": 0.006
+    },
+    {
+     "type": "bigtext",
+     "text": "WORLD UNFOLDED",
+     "t0": 58.2,
+     "t1": 60.5,
+     "pos": [
+      0.5,
+      0.43
+     ],
+     "size": 88,
+     "color": [
+      255,
+      255,
+      255
+     ],
+     "stroke": 5,
+     "glow": [
+      90,
+      170,
+      255
+     ]
+    },
+    {
+     "type": "text",
+     "text": "COMMENT: STRONGER OR WEAKER?",
+     "t0": 58.45,
+     "t1": 60.5,
+     "pos": [
+      0.5,
+      0.495
+     ],
+     "size": 32
+    }
+   ],
+   "actors": [
+    {
+     "kind": "vehicle",
+     "asset": "jet",
+     "length_km": 330,
+     "wake": false,
+     "id": "us1",
+     "label": "U.S. JETS",
+     "label_show": [
+      51.1,
+      52.6
+     ],
+     "keys": [
+      {
+       "t": 51.0,
+       "lonlat": [
+        8.0,
+        49.8
+       ]
+      },
+      {
+       "t": 54.2,
+       "lonlat": [
+        -48.0,
+        45.0
+       ]
+      }
+     ],
+     "show": [
+      51.0,
+      54.2
+     ]
+    },
+    {
+     "kind": "vehicle",
+     "asset": "jet",
+     "length_km": 330,
+     "wake": false,
+     "id": "us2",
+     "keys": [
+      {
+       "t": 51.25,
+       "lonlat": [
+        12.5,
+        45.5
+       ]
+      },
+      {
+       "t": 54.4,
+       "lonlat": [
+        -46.0,
+        40.0
+       ]
+      }
+     ],
+     "show": [
+      51.25,
+      54.4
+     ]
+    },
+    {
+     "kind": "vehicle",
+     "asset": "jet",
+     "length_km": 330,
+     "wake": false,
+     "id": "us3",
+     "keys": [
+      {
+       "t": 51.5,
+       "lonlat": [
+        0.5,
+        52.4
+       ]
+      },
+      {
+       "t": 54.5,
+       "lonlat": [
+        -50.0,
+        50.0
+       ]
+      }
+     ],
+     "show": [
+      51.5,
+      54.5
+     ]
+    },
+    {
+     "kind": "vehicle",
+     "asset": "carrier",
+     "id": "cv",
+     "length_km": 360,
+     "keys": [
+      {
+       "t": 51.3,
+       "lonlat": [
+        4.0,
+        38.6
+       ]
+      },
+      {
+       "t": 52.6,
+       "lonlat": [
+        -5.4,
+        36.0
+       ]
+      },
+      {
+       "t": 54.6,
+       "lonlat": [
+        -20.0,
+        36.4
+       ]
+      }
+     ],
+     "show": [
+      51.3,
+      54.6
+     ]
+    },
+    {
+     "kind": "vehicle",
+     "asset": "jet",
+     "length_km": 300,
+     "wake": false,
+     "id": "eu1",
+     "label": "EUROPE",
+     "label_show": [
+      53.3,
+      54.6
+     ],
+     "keys": [
+      {
+       "t": 53.1,
+       "lonlat": [
+        -1.5,
+        47.5
+       ]
+      },
+      {
+       "t": 54.6,
+       "lonlat": [
+        17.0,
+        52.5
+       ]
+      }
+     ],
+     "show": [
+      53.1,
+      54.65
+     ]
+    },
+    {
+     "kind": "vehicle",
+     "asset": "jet",
+     "length_km": 300,
+     "wake": false,
+     "id": "eu2",
+     "keys": [
+      {
+       "t": 53.25,
+       "lonlat": [
+        2.0,
+        44.0
+       ]
+      },
+      {
+       "t": 54.6,
+       "lonlat": [
+        18.5,
+        49.0
+       ]
+      }
+     ],
+     "show": [
+      53.25,
+      54.65
+     ]
+    },
+    {
+     "kind": "vehicle",
+     "asset": "jet",
+     "length_km": 300,
+     "wake": false,
+     "id": "eu3",
+     "keys": [
+      {
+       "t": 53.4,
+       "lonlat": [
+        -3.0,
+        53.5
+       ]
+      },
+      {
+       "t": 54.65,
+       "lonlat": [
+        16.0,
+        56.0
+       ]
+      }
+     ],
+     "show": [
+      53.4,
+      54.7
+     ]
+    }
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "sprite",
+   "file": "assets/card_greenland.png",
+   "t0": 36.45,
+   "t1": 38.3,
+   "pos": [
+    0.62,
+    0.58
+   ],
+   "size": 0.34,
+   "rot": 0.04,
+   "bob": 0.004,
+   "move": [
+    [
+     36.45,
+     [
+      1.3,
+      0.58
+     ]
+    ],
+    [
+     36.77,
+     [
+      0.62,
+      0.58
+     ]
+    ]
+   ]
+  }
+ ],
+ "grade": [
+  {
+   "t0": 10.25,
+   "t1": 19.35,
+   "type": "sepia",
+   "amt": 0.3
+  },
+  {
+   "t0": 19.45,
+   "t1": 23.45,
+   "type": "cold",
+   "amt": 0.35
+  },
+  {
+   "t0": 41.6,
+   "t1": 42.9,
+   "type": "desat",
+   "amt": 0.8
+  },
+  {
+   "t0": 54.6,
+   "type": "warm",
+   "amt": 0.22
+  }
+ ],
+ "transitions": [
+  {
+   "t": 6.05,
+   "type": "whip",
+   "dir": -1
+  },
+  {
+   "t": 8.3,
+   "type": "flash"
+  },
+  {
+   "t": 10.28,
+   "type": "zoom"
+  },
+  {
+   "t": 19.45,
+   "type": "whip",
+   "dir": 1
+  },
+  {
+   "t": 23.5,
+   "type": "whip",
+   "dir": -1
+  },
+  {
+   "t": 31.95,
+   "type": "whip",
+   "dir": -1
+  },
+  {
+   "t": 37.2,
+   "type": "zoom"
+  },
+  {
+   "t": 41.6,
+   "type": "flash"
+  },
+  {
+   "t": 48.75,
+   "type": "whip",
+   "dir": -1
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.0,
+   "name": "whoosh",
+   "gain": 0.3
+  },
+  {
+   "t": 0.08,
+   "name": "zap_in",
+   "gain": 0.3
+  },
+  {
+   "t": 0.2,
+   "name": "pop",
+   "gain": 0.3
+  },
+  {
+   "t": 0.35,
+   "name": "flag_snap",
+   "gain": 0.25
+  },
+  {
+   "t": 1.42,
+   "name": "whoosh",
+   "gain": 0.22
+  },
+  {
+   "t": 2.25,
+   "name": "swish",
+   "gain": 0.3
+  },
+  {
+   "t": 3.18,
+   "name": "ding",
+   "gain": 0.25
+  },
+  {
+   "t": 4.28,
+   "name": "sparkle",
+   "gain": 0.3
+  },
+  {
+   "t": 4.82,
+   "name": "pop",
+   "gain": 0.4
+  },
+  {
+   "t": 5.44,
+   "name": "pop",
+   "gain": 0.3
+  },
+  {
+   "t": 5.98,
+   "name": "whoosh_big",
+   "gain": 0.35
+  },
+  {
+   "t": 6.22,
+   "name": "zap_in",
+   "gain": 0.25
+  },
+  {
+   "t": 6.5,
+   "name": "pop",
+   "gain": 0.3
+  },
+  {
+   "t": 7.5,
+   "name": "pop",
+   "gain": 0.3
+  },
+  {
+   "t": 8.3,
+   "name": "whoosh_big",
+   "gain": 0.3
+  },
+  {
+   "t": 8.4,
+   "name": "pop",
+   "gain": 0.3
+  },
+  {
+   "t": 8.95,
+   "name": "sparkle",
+   "gain": 0.35
+  },
+  {
+   "t": 9.28,
+   "name": "chime",
+   "gain": 0.3
+  },
+  {
+   "t": 10.3,
+   "name": "seal",
+   "gain": 0.45
+  },
+  {
+   "t": 11.83,
+   "name": "zap_in",
+   "gain": 0.25
+  },
+  {
+   "t": 12.25,
+   "name": "sparkle",
+   "gain": 0.25
+  },
+  {
+   "t": 13.1,
+   "name": "pop",
+   "gain": 0.35
+  },
+  {
+   "t": 13.33,
+   "name": "ding",
+   "gain": 0.3
+  },
+  {
+   "t": 13.85,
+   "name": "whoosh",
+   "gain": 0.3
+  },
+  {
+   "t": 14.6,
+   "name": "swish",
+   "gain": 0.2
+  },
+  {
+   "t": 14.75,
+   "name": "swish",
+   "gain": 0.2
+  },
+  {
+   "t": 14.9,
+   "name": "swish",
+   "gain": 0.2
+  },
+  {
+   "t": 15.45,
+   "name": "slice",
+   "gain": 0.3
+  },
+  {
+   "t": 15.7,
+   "name": "pop",
+   "gain": 0.25
+  },
+  {
+   "t": 16.25,
+   "name": "pop",
+   "gain": 0.35
+  },
+  {
+   "t": 17.17,
+   "name": "thud",
+   "gain": 0.35
+  },
+  {
+   "t": 17.6,
+   "name": "pop",
+   "gain": 0.2
+  },
+  {
+   "t": 17.98,
+   "name": "swish",
+   "gain": 0.2
+  },
+  {
+   "t": 18.0,
+   "name": "pop",
+   "gain": 0.3
+  },
+  {
+   "t": 19.4,
+   "name": "whoosh_big",
+   "gain": 0.35
+  },
+  {
+   "t": 19.8,
+   "name": "boom",
+   "gain": 0.3
+  },
+  {
+   "t": 20.1,
+   "name": "tick",
+   "gain": 0.25
+  },
+  {
+   "t": 20.89,
+   "name": "zap_in",
+   "gain": 0.25
+  },
+  {
+   "t": 21.3,
+   "name": "whoosh",
+   "gain": 0.25
+  },
+  {
+   "t": 22.36,
+   "name": "boom",
+   "gain": 0.22
+  },
+  {
+   "t": 22.98,
+   "name": "chime",
+   "gain": 0.25
+  },
+  {
+   "t": 23.05,
+   "name": "pop",
+   "gain": 0.25
+  },
+  {
+   "t": 23.45,
+   "name": "whoosh",
+   "gain": 0.3
+  },
+  {
+   "t": 24.0,
+   "name": "flag_snap",
+   "gain": 0.3
+  },
+  {
+   "t": 24.5,
+   "name": "scroll",
+   "gain": 0.35
+  },
+  {
+   "t": 25.05,
+   "name": "thud",
+   "gain": 0.3
+  },
+  {
+   "t": 26.15,
+   "name": "ding",
+   "gain": 0.3
+  },
+  {
+   "t": 26.95,
+   "name": "whoosh",
+   "gain": 0.3
+  },
+  {
+   "t": 27.26,
+   "name": "sparkle",
+   "gain": 0.3
+  },
+  {
+   "t": 27.45,
+   "name": "flag_snap",
+   "gain": 0.2
+  },
+  {
+   "t": 28.04,
+   "name": "tick",
+   "gain": 0.15
+  },
+  {
+   "t": 28.15,
+   "name": "tick",
+   "gain": 0.15
+  },
+  {
+   "t": 28.26,
+   "name": "tick",
+   "gain": 0.15
+  },
+  {
+   "t": 28.37,
+   "name": "tick",
+   "gain": 0.15
+  },
+  {
+   "t": 28.48,
+   "name": "tick",
+   "gain": 0.15
+  },
+  {
+   "t": 28.59,
+   "name": "tick",
+   "gain": 0.15
+  },
+  {
+   "t": 28.7,
+   "name": "tick",
+   "gain": 0.15
+  },
+  {
+   "t": 28.81,
+   "name": "tick",
+   "gain": 0.15
+  },
+  {
+   "t": 28.92,
+   "name": "tick",
+   "gain": 0.15
+  },
+  {
+   "t": 29.05,
+   "name": "ding",
+   "gain": 0.3
+  },
+  {
+   "t": 29.45,
+   "name": "pop",
+   "gain": 0.18
+  },
+  {
+   "t": 29.55,
+   "name": "pop",
+   "gain": 0.18
+  },
+  {
+   "t": 29.65,
+   "name": "pop",
+   "gain": 0.18
+  },
+  {
+   "t": 29.75,
+   "name": "pop",
+   "gain": 0.18
+  },
+  {
+   "t": 29.85,
+   "name": "pop",
+   "gain": 0.18
+  },
+  {
+   "t": 29.95,
+   "name": "pop",
+   "gain": 0.18
+  },
+  {
+   "t": 30.06,
+   "name": "pop",
+   "gain": 0.25
+  },
+  {
+   "t": 30.6,
+   "name": "pop",
+   "gain": 0.4
+  },
+  {
+   "t": 31.9,
+   "name": "whoosh_big",
+   "gain": 0.35
+  },
+  {
+   "t": 32.16,
+   "name": "tick",
+   "gain": 0.3
+  },
+  {
+   "t": 33.9,
+   "name": "pop",
+   "gain": 0.3
+  },
+  {
+   "t": 34.4,
+   "name": "whoosh",
+   "gain": 0.3
+  },
+  {
+   "t": 34.6,
+   "name": "thud",
+   "gain": 0.4
+  },
+  {
+   "t": 35.5,
+   "name": "paper",
+   "gain": 0.35
+  },
+  {
+   "t": 35.9,
+   "name": "pop",
+   "gain": 0.18
+  },
+  {
+   "t": 35.96,
+   "name": "pop",
+   "gain": 0.18
+  },
+  {
+   "t": 36.02,
+   "name": "pop",
+   "gain": 0.18
+  },
+  {
+   "t": 36.08,
+   "name": "pop",
+   "gain": 0.18
+  },
+  {
+   "t": 36.14,
+   "name": "pop",
+   "gain": 0.18
+  },
+  {
+   "t": 36.2,
+   "name": "pop",
+   "gain": 0.18
+  },
+  {
+   "t": 36.26,
+   "name": "pop",
+   "gain": 0.18
+  },
+  {
+   "t": 36.32,
+   "name": "pop",
+   "gain": 0.18
+  },
+  {
+   "t": 36.45,
+   "name": "sparkle",
+   "gain": 0.3
+  },
+  {
+   "t": 36.5,
+   "name": "pop",
+   "gain": 0.3
+  },
+  {
+   "t": 37.15,
+   "name": "whoosh",
+   "gain": 0.3
+  },
+  {
+   "t": 37.3,
+   "name": "tick",
+   "gain": 0.3
+  },
+  {
+   "t": 38.15,
+   "name": "scroll",
+   "gain": 0.3
+  },
+  {
+   "t": 39.6,
+   "name": "sparkle",
+   "gain": 0.25
+  },
+  {
+   "t": 39.95,
+   "name": "swish",
+   "gain": 0.3
+  },
+  {
+   "t": 40.85,
+   "name": "sonar",
+   "gain": 0.3
+  },
+  {
+   "t": 41.6,
+   "name": "thud",
+   "gain": 0.45
+  },
+  {
+   "t": 41.72,
+   "name": "pop",
+   "gain": 0.35
+  },
+  {
+   "t": 42.75,
+   "name": "sparkle",
+   "gain": 0.2
+  },
+  {
+   "t": 44.2,
+   "name": "pop",
+   "gain": 0.35
+  },
+  {
+   "t": 44.45,
+   "name": "sonar",
+   "gain": 0.2
+  },
+  {
+   "t": 45.6,
+   "name": "riser",
+   "gain": 0.25
+  },
+  {
+   "t": 45.95,
+   "name": "ding",
+   "gain": 0.25
+  },
+  {
+   "t": 46.94,
+   "name": "clock",
+   "gain": 0.3
+  },
+  {
+   "t": 47.39,
+   "name": "clock",
+   "gain": 0.3
+  },
+  {
+   "t": 47.84,
+   "name": "clock",
+   "gain": 0.3
+  },
+  {
+   "t": 48.29,
+   "name": "clock",
+   "gain": 0.3
+  },
+  {
+   "t": 48.7,
+   "name": "whoosh_big",
+   "gain": 0.35
+  },
+  {
+   "t": 49.1,
+   "name": "tick",
+   "gain": 0.3
+  },
+  {
+   "t": 50.45,
+   "name": "zap_in",
+   "gain": 0.25
+  },
+  {
+   "t": 51.0,
+   "name": "jet",
+   "gain": 0.3
+  },
+  {
+   "t": 51.15,
+   "name": "slice",
+   "gain": 0.3
+  },
+  {
+   "t": 51.6,
+   "name": "pop",
+   "gain": 0.35
+  },
+  {
+   "t": 52.98,
+   "name": "sparkle",
+   "gain": 0.25
+  },
+  {
+   "t": 53.37,
+   "name": "ding",
+   "gain": 0.35
+  },
+  {
+   "t": 53.3,
+   "name": "jet",
+   "gain": 0.22
+  },
+  {
+   "t": 54.65,
+   "name": "whoosh_big",
+   "gain": 0.35
+  },
+  {
+   "t": 56.37,
+   "name": "chime",
+   "gain": 0.3
+  },
+  {
+   "t": 56.68,
+   "name": "pop",
+   "gain": 0.4
+  },
+  {
+   "t": 57.46,
+   "name": "pop",
+   "gain": 0.4
+  },
+  {
+   "t": 58.2,
+   "name": "sparkle",
+   "gain": 0.3
+  }
+ ]
+}

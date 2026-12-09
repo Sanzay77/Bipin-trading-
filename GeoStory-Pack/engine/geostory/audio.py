@@ -1,4 +1,5 @@
 """audio.py - quiet, natural SFX synth + mix. NO ambient bed (a constant drone sounds like a generator). Voice first, SFX ducked, loudness-normalised."""
+import os
 import numpy as np, soundfile as sf
 from scipy.signal import butter, sosfilt, resample_poly
 SR = 44100; _rng = np.random.default_rng(3)
@@ -136,5 +137,15 @@ def mix(spec, voice_path, out_path, total, sfx_scale=.30, duck=.55):
         x = x / (np.abs(x).max() + 1e-9) * c.get('gain', .5) * sfx_scale; x = hp(x, 45); o = int(max(0, c['t']) * SR)
         if o < N: m = min(len(x), N - o); sfx[o:o + m] += x[:m]
     venv = np.convolve(np.abs(v), np.ones(int(.08 * SR)) / int(.08 * SR), 'same'); venv = np.clip(venv / (venv.max() * .35 + 1e-9), 0, 1); dk = 1 - duck * np.r_[venv, np.zeros(max(0, N - len(venv)))][:N]; sfx *= dk
-    vv = np.zeros(N); vv[:min(N, len(v))] = v[:N]; out = vv + sfx; fade = np.ones(N); fade[-int(.5 * SR):] = np.linspace(1, 0, int(.5 * SR)); out *= fade; out = out / np.abs(out).max() * .9
+    vv = np.zeros(N); vv[:min(N, len(v))] = v[:N]; out = vv + sfx
+    mu = spec.get('music')
+    if mu:   # music bed: {file, db: level under the speech (default -19), duck_db: lift in pauses, fade_in, fade_out}
+        m, msr = sf.read(os.path.join(spec.get('_root', '.'), mu['file'])); m = m.mean(axis=1) if m.ndim > 1 else m; m = resample_poly(m, SR, msr) if msr != SR else m
+        mm = np.zeros(N); L = min(N, len(m)); mm[:L] = m[:L]; sp = np.abs(v) > .02
+        vr = np.sqrt(np.mean(v[sp] ** 2)) if sp.any() else .1; mr = np.sqrt(np.mean(mm[:L] ** 2)) + 1e-9; mm *= vr / mr * 10 ** (mu.get('db', -19) / 20)
+        w = int(.35 * SR); ve = np.convolve(np.abs(vv), np.ones(w) / w, 'same'); ve = np.clip(ve / (np.percentile(ve[ve > 1e-4], 60) + 1e-9), 0, 1) if (ve > 1e-4).any() else ve
+        mm *= 10 ** (mu.get('duck_db', 4) * (1 - ve) / 20)
+        fi, fo = int(mu.get('fade_in', .3) * SR), int(mu.get('fade_out', 1.2) * SR); mm[:fi] *= np.linspace(0, 1, fi); mm[N - fo:] *= np.linspace(1, 0, fo)
+        out = out + mm
+    fade = np.ones(N); fade[-int(.5 * SR):] = np.linspace(1, 0, int(.5 * SR)); out *= fade; out = out / np.abs(out).max() * .9
     st = np.stack([out, out], 1); sf.write(out_path, st.astype(np.float32), SR); return out_path

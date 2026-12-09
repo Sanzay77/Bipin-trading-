@@ -21,3 +21,4 @@ GeoStory-Pack/workspace/*/.spec_resolved.json
 GeoStory-Pack/workspace/*/frames_preview/
 GeoStory-Pack/workspace/*/*.mp4
 GeoStory-Pack/workspace/*/qa_sheet.jpg
+GeoStory-Pack/workspace/*/assets/photo_*.png   # raw crops of bg/grid.png; the finished cards (card_*.png) are kept

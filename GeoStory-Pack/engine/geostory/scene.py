@@ -102,7 +102,10 @@ def _route_pts(mp, d, cam):
 def L_route(img, cam, mp, d, t, ctx):
     P = _route_pts(mp, d, cam); pr = EASE['io'](seg(t, d['t0'], d['t1'])); col = tuple(d.get('color', [255, 255, 255]))
     if pr <= 0: return
-    sp = cam.projp(P); lay = line_layer(poly_partial(sp, pr), col, d.get('width', 6) * K, d.get('dash', 24) * K); add_layer(img, lay, 1.2, 1.0, 10 * K)
+    if 'until' in d: pr_a = 1 - sm(d['until'] - .35, d['until'], t)
+    else: pr_a = 1.0
+    if pr_a <= 0: return
+    sp = cam.projp(P); lay = line_layer(poly_partial(sp, pr), col, d.get('width', 6) * K, d.get('dash', 24) * K) * pr_a; add_layer(img, lay, 1.2, 1.0, 10 * K)
     icon = d.get('icon', 'none'); pp = poly_partial(sp, pr)
     if icon in ('ship', 'plane') and len(pp) >= 2:
         a = pp[-1]; b0 = pp[max(0, len(pp) - 3)]; ang = math.atan2(a[1] - b0[1], a[0] - b0[0]) + math.pi / 2; k = min(len(P) - 1, int(pr * (len(P) - 1)))
@@ -113,11 +116,14 @@ def L_route(img, cam, mp, d, t, ctx):
 def L_arrow(img, cam, mp, d, t, ctx):  # thick animated flow arrow (invasion, trade flow, migration)
     P = _route_pts(mp, d, cam); pr = EASE['out'](seg(t, d['t0'], d['t1'])); col = tuple(d.get('color', [255, 80, 70]))
     if pr <= 0: return
-    sp = poly_partial(cam.projp(P), pr); w = d.get('width', 26)
+    sp = poly_partial(cam.projp(P), pr); w = d.get('width', 26); fo = (1 - sm(d['until'] - .35, d['until'], t)) if 'until' in d else 1.0
+    if fo <= 0: return
     if len(sp) >= 2:
-        lay = line_layer(sp, col, w); add_layer(img, lay, 1.0, .9, 14)
+        lay = line_layer(sp, col, w) * fo; add_layer(img, lay, 1.0, .9, 14)
         if pr > .08:
-            e, q = sp[-1], sp[max(0, len(sp) - 6)]; v = e - q; v = v / (np.linalg.norm(v) + 1e-9); n = np.array([-v[1], v[0]]); tri = np.array([e + v * w * 1.2, e + n * w * 1.1, e - n * w * 1.1], np.int32); cv2.fillPoly(img, [tri], col, cv2.LINE_AA)
+            e, q = sp[-1], sp[max(0, len(sp) - 6)]; v = e - q; v = v / (np.linalg.norm(v) + 1e-9); n = np.array([-v[1], v[0]]); tri = np.array([e + v * w * 1.2, e + n * w * 1.1, e - n * w * 1.1], np.int32)
+            if fo >= .999: cv2.fillPoly(img, [tri], col, cv2.LINE_AA)
+            else: tl = img.copy(); cv2.fillPoly(tl, [tri], col, cv2.LINE_AA); img[:] = img * (1 - fo) + tl * fo
 def L_marker(img, cam, mp, d, t, ctx):
     p = e_back(seg(t, d['t0'], d['t0'] + .3));
     if p <= 0: return
@@ -155,7 +161,7 @@ def panel(img, x, y, w, h, a=.82, color=(10, 52, 104)):
     m = cv2.GaussianBlur(m, (0, 0), 1.0)[..., None]; img[y0:y1, x0:x1] = reg * (1 - m) + (blur * .55 + np.array(color, np.float32) * .45) * m * a + reg * m * (1 - a) * 0
     cv2.rectangle(img, (x0 + 1, y0 + 1), (x1 - 1, y1 - 1), (120, 170, 230), 1, cv2.LINE_AA)
 def S_bars(img, d, t, ctx):
-    rows = d['rows']; t0, t1 = d['t0'], d.get('t1', 1e9); k = d.get('scale', 1.0); pin = e_out(seg(t, t0, t0 + .55)); pout = e_in(seg(t, t1, t1 + .45)); side = d.get('side', 'right'); pw = int(W * (.40 if W > H else .90)); rh = 66 * k; ph = int(rh * len(rows) + 140 * k)
+    rows = d['rows']; t0, t1 = d['t0'], d.get('t1', 1e9); k = d.get('scale', 1.0) * K; pin = e_out(seg(t, t0, t0 + .55)); pout = e_in(seg(t, t1, t1 + .45)); side = d.get('side', 'right'); pw = int(W * (.40 if W > H else .90)); rh = 66 * k; ph = int(rh * len(rows) + 140 * k)
     px = lerp(W + 40, W - pw - (60 if W > H else (W - pw) / 2), pin) + pout * (pw + 120) if side == 'right' else lerp(-pw - 40, 60, pin) - pout * (pw + 120); py = d.get('y', int(H * (.18 if W > H else .1)))
     if pin <= 0 or px > W or px < -pw: return
     panel(img, px, py, pw, ph); ts = int(32 * k); put_text(img, d.get('title', ''), px + 30 * k + text_spr(d.get('title', ''), 'SemiBold', ts).shape[1] / 2 - 30, py + 48 * k, 1, 1, 0, wt='SemiBold', size=ts, fill=(190, 215, 255), shad=False)
@@ -166,9 +172,9 @@ def S_bars(img, d, t, ctx):
             if ch['row'] == i: val = lerp(val, ch['to'], e_io(seg(t, ch['t0'], ch['t1'])))
         y_ = py + 120 * k + i * rh; col = tuple(r[3]) if len(r) > 3 else ((255, 220, 40) if hi else (235, 240, 250)); fs = int(30 * k)
         put_text(img, nm, px + 30 * k + text_spr(nm, 'SemiBold', fs).shape[1] / 2 - 30, y_ - 4 * k, pr, 1, 0, wt='SemiBold', size=fs, fill=col, shad=False)
-        bx0 = int(px + pw * .40); bwid = int(pw * .40); cv2.rectangle(img, (bx0, int(y_ - 16 * k)), (bx0 + bwid, int(y_ + 8 * k)), (20, 60, 110), -1); bw = int(bwid * val / mx)
+        bx0 = int(px + pw * d.get('bar_x', .40)); bwid = int(pw * d.get('bar_w', .40)); cv2.rectangle(img, (bx0, int(y_ - 16 * k)), (bx0 + bwid, int(y_ + 8 * k)), (20, 60, 110), -1); bw = int(bwid * val / mx)
         if bw > 1: cv2.rectangle(img, (bx0, int(y_ - 16 * k)), (bx0 + bw, int(y_ + 8 * k)), col, -1, cv2.LINE_AA)
-        put_text(img, f"{val:0.0f}{d.get('unit', '%')}", px + pw - 70 * k, y_ - 4 * k, pr, 1, 0, wt='ExtraBold' if hi else 'SemiBold', size=int(34 * k), fill=col, shad=False)
+        put_text(img, f"{val:0.{d.get('decimals', 0)}f}{d.get('unit', '%')}", px + pw - 70 * k, y_ - 4 * k, pr, 1, 0, wt='ExtraBold' if hi else 'SemiBold', size=int(34 * k), fill=col, shad=False)
 def S_text(img, d, t, ctx):
     p = e_back(seg(t, d['t0'], d['t0'] + .35)) * (1 - sm(d.get('t1', 1e9) - .35, d.get('t1', 1e9), t))
     if p > 0: put_text(img, d['text'], d['pos'][0] * W, d['pos'][1] * H + (1 - clamp(p)) * 14 * K, clamp(p), min(1.05, p), d.get('rot', 0), wt=d.get('weight', 'ExtraBold'), size=int(d.get('size', 100) * K), fill=tuple(d.get('color', [255, 255, 255])), stroke=d.get('stroke', 0), sfill=tuple(d.get('stroke_color', [0, 0, 0])))
@@ -409,7 +415,10 @@ def render_map(shot, t, ctx):
     ws = ctx['ws']; mp = MapPlate.get(ws, shot['plate']); acts = {a['id']: a for a in shot.get('actors', [])}; cam = cam_at(mp, shot['camera'], t, acts)
     for sk in shot.get('shakes', []):  # camera shake on impacts: {t, dur, amp(px)}
         if sk['t'] <= t <= sk['t'] + sk['dur']: u = 1 - (t - sk['t']) / sk['dur']; amp = sk.get('amp', 14) * u * u / max(cam.s, 1e-6); cam.cx += math.sin(t * 61) * amp; cam.cy += math.cos(t * 53) * amp * .8; cam.rot += math.sin(t * 47) * .004 * u
-    img = mp.plate.render(cam, 'const', getattr(mp.meta, 'deep', None)) if getattr(mp.meta, 'deep', None) else mp.plate.render(cam); haze(img, cam.pitch)
+    fl = shot.get('float')
+    if fl:   # 'floating map': slow drift + gentle 3D tilt + breathing scale, so the map hovers under the screen-space cards
+        fl = fl if isinstance(fl, dict) else {'amp': fl}; _float(cam, fl, t)
+    img = mp.plate.render(cam, 'const', getattr(mp.meta, 'deep', None)) if getattr(mp.meta, 'deep', None) else mp.plate.render(cam); haze(img, cam.pitch, shot.get('haze', 1.0))
     for sk_ in ([shot['sat']] if isinstance(shot.get('sat'), (int, float)) else []):
         g_ = img.mean(axis=2, keepdims=True); img[:] = g_ + (img - g_) * sk_
     if isinstance(shot.get('sat'), list):   # [[t, sat], ...] keyed saturation (map desaturates, highlights stay vivid)
@@ -428,13 +437,31 @@ def render_map(shot, t, ctx):
         else: c = mp.px(tg['point']); m = focus_mask(cam, [c], tg.get('radius_km', 80) * 2 / mp.meta.km_per_px() * cam.s, 140)
         spotlight(img, m, lerp(1, sp.get('dim', .62), a_), lerp(1, sp.get('boost', 1.18), a_))
     for ly in shot.get('layers', []):
-        if ly.get('type') in MAP_LAYERS and t >= ly['t0'] - .05 and t <= ly.get('t1', 1e9) + .6: MAP_LAYERS[ly['type']](img, cam, mp, ly, t, ctx)
+        if ly.get('type') in MAP_LAYERS and t >= ly['t0'] - .05 and t <= ly.get('until', ly.get('t1', 1e9)) + .6: MAP_LAYERS[ly['type']](img, cam, mp, ly, t, ctx)
     MX.draw_fx_below(img, cam, mp, shot, t, ctx)
     MX.draw_actors(img, cam, mp, shot, t, ctx)
     MX.draw_fx(img, cam, mp, shot, t, ctx)
     tilt_shift_ = shot.get('tilt_shift', 1.0)
     if tilt_shift_: MX.tilt_shift(img, cam, tilt_shift_)
+    if shot.get('speed_blur'):   # speed ramp VFX: zoom/motion blur that follows the camera's own speed (fast zooms smear, holds stay sharp)
+        img = _speed_blur(img, mp, shot, t, acts, cam, shot['speed_blur'])
     ctx['cam'] = cam; ctx['mp'] = mp
+    return img
+def _float(cam, fl, t):
+    A = fl.get('amp', 10) * K / max(cam.s, 1e-6); w_ = 2 * math.pi / fl.get('period', 7.0); u = t + fl.get('phase', 0.0)
+    cam.cx += math.sin(w_ * u) * A; cam.cy += math.sin(w_ * .77 * u + 1.3) * A * .8; cam.rot += math.sin(w_ * .61 * u + .4) * fl.get('rot', .006)
+    tl = fl.get('tilt', .035); cam.pitch += tl * (.5 + .5 * math.sin(w_ * .53 * u + 2.1)); cam.yaw += math.sin(w_ * .71 * u + .9) * tl * .7
+    cam.s *= 1 + math.sin(w_ * .9 * u + .2) * fl.get('breathe', .012)
+def _speed_blur(img, mp, shot, t, acts, cam, amt):
+    amt = 1.0 if amt is True else float(amt); dt = 1.0 / 30
+    a = cam_at(mp, shot['camera'], t - dt, acts); b = cam_at(mp, shot['camera'], t + dt, acts)
+    zr = math.log(b.s / a.s) / (2 * dt)                                     # zoom speed (log-scale per s)
+    v = (np.array(cam.proj(b.cx, b.cy)) - np.array(cam.proj(a.cx, a.cy))) / (2 * dt)   # pan speed (screen px/s)
+    z = clamp(abs(zr) * .045 * amt, 0, .09); m = float(np.hypot(*v)) * amt / FPS * .9
+    if z > .006: img = zoom_blur(img, z, 9)
+    if m > 6 * K:
+        ang = math.atan2(v[1], v[0]); Rm = cv2.getRotationMatrix2D((W / 2, H / 2), math.degrees(ang), 1.0); Ri = cv2.getRotationMatrix2D((W / 2, H / 2), -math.degrees(ang), 1.0)
+        r = cv2.warpAffine(img, Rm, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT); r = motion_blur(r, min(m, 90 * K), 9); img = cv2.warpAffine(r, Ri, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
     return img
 
 # ------------------------------------------------------------------ env shot
@@ -546,7 +573,7 @@ def frame_at(spec, f, ctx):
     if spec.get('bloom'): C.bloom(img, spec['bloom'].get('thr', 168.0), spec['bloom'].get('amt', .3), spec['bloom'].get('sigma', 14.0))
     CT.draw_captions(img, spec, t)
     if spec.get('exposure') and not any(sh['type'] in ('env', 'photo') and sh['t0'] <= t < sh['t1'] for sh in spec['shots']): img *= spec['exposure']
-    return finish(img, f, t, spec['duration'], spec.get('fade_in', .25), spec.get('fade_out', .5))
+    return finish(img, f, t, spec['duration'], spec.get('fade_in', .25), spec.get('fade_out', .5), spec.get('vignette', 1.0))
 
 # v3 cartoon-shorts look (captions, photo shots, cartoon map stickers)
 from . import cartoon as CT

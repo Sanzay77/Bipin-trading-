@@ -22,7 +22,8 @@ def e_out(x): x = clamp(x); return 1 - (1 - x) ** 3
 def e_in(x): x = clamp(x); return x ** 3
 def e_back(x, c=1.9): x = clamp(x); return 1 + (c + 1) * (x - 1) ** 3 + c * (x - 1) ** 2
 def seg(t, a, b): return clamp((t - a) / (b - a)) if b > a else (1.0 if t >= a else 0.0)
-EASE = {'io': e_io, 'out': e_out, 'in': e_in, 'lin': clamp}
+def e_ramp(x): x = clamp(x); return 16 * x ** 5 if x < .5 else 1 - (-2 * x + 2) ** 5 / 2   # speed ramp: slow - very fast - slow
+EASE = {'io': e_io, 'out': e_out, 'in': e_in, 'lin': clamp, 'ramp': e_ramp}
 NAVY = np.array([5, 15, 28], np.float32)
 
 # ------------------------------------------------------------------ 3D camera (homography)
@@ -166,9 +167,16 @@ def grade(img, kind, amt=1.0):
     elif kind == 'cold': img *= (1 - amt) + amt * np.array([.9, .98, 1.08], np.float32)
     elif kind == 'desat': g = img.mean(axis=2, keepdims=True); img[:] = img * (1 - .55 * amt) + g * .55 * amt
     elif kind == 'sepia': g = img.mean(axis=2, keepdims=True); img[:] = img * (1 - amt) + g * np.array([1.12, 1.0, .8], np.float32) * amt
-def finish(img, f, t, total, fade_in=.25, fade_out=.45):
-    img *= VIG; img += GR[f % 3][..., None]
-    img *= sm(0, fade_in, t) * (1 - sm(total - fade_out, total, t)); return np.clip(img, 0, 255).astype(np.uint8)
+_VIGK = {}
+def finish(img, f, t, total, fade_in=.25, fade_out=.45, vig=1.0):
+    """vig: vignette strength (1.0 = classic dark corners, .3 = light touch for bright maps, 0 = none)"""
+    if vig >= .999: img *= VIG
+    elif vig > .001:
+        k = (round(vig, 3), W, H)
+        if k not in _VIGK: _VIGK.clear(); _VIGK[k] = (1 - vig * (1 - VIG)).astype(np.float32)
+        img *= _VIGK[k]
+    img += GR[f % 3][..., None]
+    img *= (sm(0, fade_in, t) if fade_in > 0 else 1.0) * (1 - sm(total - fade_out, total, t)); return np.clip(img, 0, 255).astype(np.uint8)   # fade_in 0: no black first frame (Shorts)
 
 # ------------------------------------------------------------------ premium text chips (slim font, glass pill, dotted outline)
 IVORY = (246, 241, 232); SILVER = (206, 214, 224); CHAMP = (222, 205, 176); ROSE = (232, 198, 190); SAGE = (186, 214, 196); ICE = (196, 220, 236)

@@ -1,0 +1,171 @@
+{
+ "workspace": "/home/user/Bipin-trading-/GeoStory-Pack/workspace/europe-independence",
+ "format": "9x16",
+ "t": 0.5,
+ "tint": [
+  1.08,
+  1.08,
+  1.08
+ ],
+ "shot": {
+  "type": "map",
+  "plate": "atlantic",
+  "camera": [
+   {
+    "t": 0,
+    "lonlat": [
+     -38,
+     45
+    ],
+    "view_km": 9200,
+    "rot": -0.28,
+    "pitch": -0.38
+   },
+   {
+    "t": 1,
+    "lonlat": [
+     -38,
+     45
+    ],
+    "view_km": 9200,
+    "rot": -0.28,
+    "pitch": -0.38,
+    "ease": "lin"
+   }
+  ],
+  "layers": [
+   {
+    "type": "zonefill",
+    "t0": -5,
+    "regions": [
+     "United States of America"
+    ],
+    "color": [
+     70,
+     196,
+     200
+    ],
+    "fill_s": 1.0,
+    "out_s": 0.5,
+    "fill_a": 0.8,
+    "rim": 4,
+    "rim_gain": 0.55,
+    "sweep": false
+   },
+   {
+    "type": "zonefill",
+    "t0": -5,
+    "regions": [
+     "Austria",
+     "Belgium",
+     "Bulgaria",
+     "Croatia",
+     "Cyprus",
+     "Czechia",
+     "Denmark",
+     "Estonia",
+     "Finland",
+     "France",
+     "Germany",
+     "Greece",
+     "Hungary",
+     "Ireland",
+     "Italy",
+     "Latvia",
+     "Lithuania",
+     "Luxembourg",
+     "Malta",
+     "Netherlands",
+     "Poland",
+     "Portugal",
+     "Romania",
+     "Slovakia",
+     "Slovenia",
+     "Spain",
+     "Sweden",
+     "United Kingdom",
+     "Norway"
+    ],
+    "color": [
+     64,
+     120,
+     255
+    ],
+    "fill_s": 1.0,
+    "out_s": 0.5,
+    "fill_a": 0.75,
+    "rim": 4,
+    "rim_gain": 0.55,
+    "sweep": false
+   },
+   {
+    "type": "route",
+    "t0": -3,
+    "t1": -2,
+    "points": [
+     [
+      -77.04,
+      38.9
+     ],
+     [
+      4.42,
+      50.88
+     ]
+    ],
+    "color": [
+     235,
+     245,
+     255
+    ],
+    "width": 7,
+    "dash": 26,
+    "curve": 0.2,
+    "until": 9
+   },
+   {
+    "type": "sflag",
+    "design": "us",
+    "t0": -3,
+    "pos": [
+     0.27,
+     0.58
+    ],
+    "size": 0.3
+   },
+   {
+    "type": "sflag",
+    "design": "eu",
+    "t0": -3,
+    "pos": [
+     0.73,
+     0.47
+    ],
+    "size": 0.3
+   },
+   {
+    "type": "sprite",
+    "file": "assets/badge_question.png",
+    "t0": -3,
+    "t1": 9,
+    "pos": [
+     0.5,
+     0.68
+    ],
+    "size": 0.16,
+    "bob": 0.006
+   }
+  ]
+ },
+ "text": {
+  "words": [
+   "EUROPE",
+   "BREAKING",
+   "AWAY?"
+  ],
+  "highlight": [
+   "AWAY?"
+  ],
+  "pos": "top",
+  "size": 92
+ }
+}

@@ -1,0 +1,787 @@
+[
+{
+"word": "Poland",
+"start": 0.078,
+"end": 0.466
+},
+{
+"word": "now",
+"start": 0.544,
+"end": 0.699
+},
+{
+"word": "spends",
+"start": 0.777,
+"end": 1.087
+},
+{
+"word": "more",
+"start": 1.243,
+"end": 1.398
+},
+{
+"word": "of",
+"start": 1.476,
+"end": 1.553
+},
+{
+"word": "its",
+"start": 1.631,
+"end": 1.709
+},
+{
+"word": "economy",
+"start": 1.748,
+"end": 2.175
+},
+{
+"word": "on",
+"start": 2.214,
+"end": 2.252
+},
+{
+"word": "defense",
+"start": 2.33,
+"end": 2.796
+},
+{
+"word": "than",
+"start": 2.874,
+"end": 2.951
+},
+{
+"word": "the",
+"start": 3.029,
+"end": 3.107
+},
+{
+"word": "U.S.",
+"start": 3.184,
+"end": 3.495
+},
+{
+"word": "does.",
+"start": 3.573,
+"end": 3.95
+},
+{
+"word": "Europe",
+"start": 4.275,
+"end": 4.585
+},
+{
+"word": "is",
+"start": 4.663,
+"end": 4.741
+},
+{
+"word": "rearming",
+"start": 4.818,
+"end": 5.362
+},
+{
+"word": "fast,",
+"start": 5.44,
+"end": 6.061
+},
+{
+"word": "and",
+"start": 6.1,
+"end": 6.139
+},
+{
+"word": "America",
+"start": 6.217,
+"end": 6.76
+},
+{
+"word": "is",
+"start": 6.993,
+"end": 7.149
+},
+{
+"word": "part",
+"start": 7.265,
+"end": 7.382
+},
+{
+"word": "of",
+"start": 7.42,
+"end": 7.459
+},
+{
+"word": "the",
+"start": 7.537,
+"end": 7.615
+},
+{
+"word": "reason.",
+"start": 7.809,
+"end": 7.961
+},
+{
+"word": "This",
+"start": 8.3,
+"end": 8.688
+},
+{
+"word": "is",
+"start": 8.766,
+"end": 8.921
+},
+{
+"word": "World",
+"start": 8.999,
+"end": 9.232
+},
+{
+"word": "Unfolded.",
+"start": 9.31,
+"end": 9.873
+},
+{
+"word": "In",
+"start": 10.279,
+"end": 10.305
+},
+{
+"word": "1949,",
+"start": 10.344,
+"end": 11.295
+},
+{
+"word": "America",
+"start": 11.832,
+"end": 12.014
+},
+{
+"word": "and",
+"start": 12.091,
+"end": 12.169
+},
+{
+"word": "Western",
+"start": 12.247,
+"end": 12.557
+},
+{
+"word": "Europe",
+"start": 12.635,
+"end": 12.946
+},
+{
+"word": "formed",
+"start": 13.101,
+"end": 13.256
+},
+{
+"word": "NATO.",
+"start": 13.334,
+"end": 13.697
+},
+{
+"word": "For",
+"start": 13.887,
+"end": 13.965
+},
+{
+"word": "decades,",
+"start": 14.082,
+"end": 14.625
+},
+{
+"word": "American",
+"start": 14.664,
+"end": 15.13
+},
+{
+"word": "troops",
+"start": 15.208,
+"end": 15.518
+},
+{
+"word": "stood",
+"start": 15.635,
+"end": 15.751
+},
+{
+"word": "guard.",
+"start": 15.829,
+"end": 16.134
+},
+{
+"word": "When",
+"start": 16.278,
+"end": 16.355
+},
+{
+"word": "the",
+"start": 16.394,
+"end": 16.433
+},
+{
+"word": "Cold",
+"start": 16.511,
+"end": 16.666
+},
+{
+"word": "War",
+"start": 16.744,
+"end": 16.977
+},
+{
+"word": "ended,",
+"start": 17.171,
+"end": 17.398
+},
+{
+"word": "Europe",
+"start": 17.586,
+"end": 17.897
+},
+{
+"word": "shrank",
+"start": 17.975,
+"end": 18.208
+},
+{
+"word": "its",
+"start": 18.285,
+"end": 18.441
+},
+{
+"word": "armies.",
+"start": 18.557,
+"end": 18.933
+},
+{
+"word": "Then",
+"start": 19.1,
+"end": 19.333
+},
+{
+"word": "in",
+"start": 19.488,
+"end": 19.644
+},
+{
+"word": "2022,",
+"start": 19.799,
+"end": 20.809
+},
+{
+"word": "Russia",
+"start": 20.886,
+"end": 21.197
+},
+{
+"word": "launched",
+"start": 21.236,
+"end": 21.508
+},
+{
+"word": "a",
+"start": 21.585,
+"end": 21.741
+},
+{
+"word": "full-scale",
+"start": 21.818,
+"end": 22.284
+},
+{
+"word": "invasion",
+"start": 22.362,
+"end": 22.75
+},
+{
+"word": "of",
+"start": 22.828,
+"end": 22.906
+},
+{
+"word": "Ukraine.",
+"start": 22.983,
+"end": 23.403
+},
+{
+"word": "Even",
+"start": 23.571,
+"end": 23.882
+},
+{
+"word": "Germany",
+"start": 23.959,
+"end": 24.425
+},
+{
+"word": "changed",
+"start": 24.503,
+"end": 24.736
+},
+{
+"word": "its",
+"start": 24.814,
+"end": 24.969
+},
+{
+"word": "constitution",
+"start": 25.047,
+"end": 25.668
+},
+{
+"word": "to",
+"start": 25.746,
+"end": 25.901
+},
+{
+"word": "borrow",
+"start": 26.017,
+"end": 26.134
+},
+{
+"word": "for",
+"start": 26.212,
+"end": 26.289
+},
+{
+"word": "defense.",
+"start": 26.6,
+"end": 26.9
+},
+{
+"word": "The",
+"start": 27.16,
+"end": 27.183
+},
+{
+"word": "EU",
+"start": 27.26,
+"end": 27.571
+},
+{
+"word": "offered",
+"start": 27.649,
+"end": 27.959
+},
+{
+"word": "150",
+"start": 28.037,
+"end": 28.93
+},
+{
+"word": "billion",
+"start": 28.969,
+"end": 29.435
+},
+{
+"word": "euros",
+"start": 29.513,
+"end": 29.823
+},
+{
+"word": "in",
+"start": 29.901,
+"end": 29.979
+},
+{
+"word": "loans",
+"start": 30.056,
+"end": 30.367
+},
+{
+"word": "for",
+"start": 30.445,
+"end": 30.522
+},
+{
+"word": "European-made",
+"start": 30.6,
+"end": 31.299
+},
+{
+"word": "weapons.",
+"start": 31.377,
+"end": 31.849
+},
+{
+"word": "In",
+"start": 32.01,
+"end": 32.087
+},
+{
+"word": "January",
+"start": 32.165,
+"end": 32.553
+},
+{
+"word": "2026,",
+"start": 32.631,
+"end": 33.796
+},
+{
+"word": "Washington",
+"start": 33.874,
+"end": 34.262
+},
+{
+"word": "threatened",
+"start": 34.34,
+"end": 34.65
+},
+{
+"word": "tariffs",
+"start": 34.728,
+"end": 35.117
+},
+{
+"word": "on",
+"start": 35.194,
+"end": 35.35
+},
+{
+"word": "Denmark",
+"start": 35.466,
+"end": 35.738
+},
+{
+"word": "and",
+"start": 35.816,
+"end": 35.893
+},
+{
+"word": "others",
+"start": 35.971,
+"end": 36.282
+},
+{
+"word": "over",
+"start": 36.359,
+"end": 36.515
+},
+{
+"word": "Greenland.",
+"start": 36.592,
+"end": 36.951
+},
+{
+"word": "Days",
+"start": 37.235,
+"end": 37.351
+},
+{
+"word": "later,",
+"start": 37.429,
+"end": 37.895
+},
+{
+"word": "a",
+"start": 37.973,
+"end": 38.05
+},
+{
+"word": "new",
+"start": 38.128,
+"end": 38.283
+},
+{
+"word": "U.S.",
+"start": 38.361,
+"end": 38.594
+},
+{
+"word": "strategy",
+"start": 38.672,
+"end": 39.216
+},
+{
+"word": "asked",
+"start": 39.293,
+"end": 39.526
+},
+{
+"word": "Europe",
+"start": 39.604,
+"end": 39.837
+},
+{
+"word": "to",
+"start": 39.915,
+"end": 39.992
+},
+{
+"word": "lead",
+"start": 40.07,
+"end": 40.225
+},
+{
+"word": "its",
+"start": 40.342,
+"end": 40.458
+},
+{
+"word": "own",
+"start": 40.536,
+"end": 40.691
+},
+{
+"word": "defense.",
+"start": 40.769,
+"end": 41.273
+},
+{
+"word": "But",
+"start": 41.628,
+"end": 41.637
+},
+{
+"word": "there's",
+"start": 41.715,
+"end": 41.87
+},
+{
+"word": "a",
+"start": 41.909,
+"end": 41.948
+},
+{
+"word": "catch.",
+"start": 42.025,
+"end": 42.472
+},
+{
+"word": "Europe",
+"start": 42.747,
+"end": 42.98
+},
+{
+"word": "still",
+"start": 43.135,
+"end": 43.368
+},
+{
+"word": "leans",
+"start": 43.446,
+"end": 43.679
+},
+{
+"word": "on",
+"start": 43.717,
+"end": 43.756
+},
+{
+"word": "American",
+"start": 43.834,
+"end": 44.222
+},
+{
+"word": "spy",
+"start": 44.3,
+"end": 44.611
+},
+{
+"word": "satellites",
+"start": 44.688,
+"end": 45.232
+},
+{
+"word": "and",
+"start": 45.31,
+"end": 45.349
+},
+{
+"word": "the",
+"start": 45.387,
+"end": 45.465
+},
+{
+"word": "U.S.",
+"start": 45.62,
+"end": 45.853
+},
+{
+"word": "nuclear",
+"start": 45.931,
+"end": 46.242
+},
+{
+"word": "shield.",
+"start": 46.397,
+"end": 46.652
+},
+{
+"word": "Building",
+"start": 46.939,
+"end": 47.017
+},
+{
+"word": "its",
+"start": 47.094,
+"end": 47.25
+},
+{
+"word": "own",
+"start": 47.327,
+"end": 47.56
+},
+{
+"word": "will",
+"start": 47.638,
+"end": 47.793
+},
+{
+"word": "take",
+"start": 47.91,
+"end": 48.026
+},
+{
+"word": "years.",
+"start": 48.182,
+"end": 48.615
+},
+{
+"word": "In",
+"start": 48.819,
+"end": 48.975
+},
+{
+"word": "June",
+"start": 49.091,
+"end": 49.208
+},
+{
+"word": "2026,",
+"start": 49.285,
+"end": 50.412
+},
+{
+"word": "the",
+"start": 50.45,
+"end": 50.528
+},
+{
+"word": "U.S.",
+"start": 50.606,
+"end": 50.994
+},
+{
+"word": "trimmed",
+"start": 51.15,
+"end": 51.305
+},
+{
+"word": "the",
+"start": 51.383,
+"end": 51.46
+},
+{
+"word": "forces",
+"start": 51.616,
+"end": 51.771
+},
+{
+"word": "it",
+"start": 51.849,
+"end": 51.926
+},
+{
+"word": "commits",
+"start": 52.004,
+"end": 52.237
+},
+{
+"word": "to",
+"start": 52.315,
+"end": 52.392
+},
+{
+"word": "NATO.",
+"start": 52.47,
+"end": 52.773
+},
+{
+"word": "Europe",
+"start": 52.983,
+"end": 53.294
+},
+{
+"word": "covered",
+"start": 53.372,
+"end": 53.605
+},
+{
+"word": "most",
+"start": 53.683,
+"end": 53.838
+},
+{
+"word": "of",
+"start": 53.916,
+"end": 53.954
+},
+{
+"word": "the",
+"start": 53.993,
+"end": 54.071
+},
+{
+"word": "gap.",
+"start": 54.149,
+"end": 54.315
+},
+{
+"word": "Would",
+"start": 54.649,
+"end": 54.661
+},
+{
+"word": "a",
+"start": 54.739,
+"end": 54.778
+},
+{
+"word": "more",
+"start": 54.817,
+"end": 54.972
+},
+{
+"word": "independent",
+"start": 55.05,
+"end": 55.671
+},
+{
+"word": "Europe",
+"start": 55.749,
+"end": 56.059
+},
+{
+"word": "make",
+"start": 56.137,
+"end": 56.215
+},
+{
+"word": "the",
+"start": 56.253,
+"end": 56.292
+},
+{
+"word": "West",
+"start": 56.37,
+"end": 56.603
+},
+{
+"word": "stronger,",
+"start": 56.681,
+"end": 57.196
+},
+{
+"word": "or",
+"start": 57.457,
+"end": 57.535
+},
+{
+"word": "weaker?",
+"start": 57.613,
+"end": 58.156
+}
+]

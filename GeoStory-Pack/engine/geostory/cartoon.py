@@ -67,6 +67,19 @@ def flag_canvas(design, w=300, h=190):
         cv2.polylines(c, [np.array(pts, np.int32)], False, (252, 221, 9), max(2, h // 45), LA)
     elif design == 'ir': hs((35, 159, 64), WH, (218, 0, 0)); cv2.circle(c, (w // 2, h // 2), int(h * .1), (218, 0, 0), max(2, h // 40), LA)
     elif design == 'ae': hs((0, 115, 47), WH, (0, 0, 0)); c[:, :w // 4] = (255, 0, 0)
+    elif design == 'eu':   # 12 gold stars on blue
+        c[:] = (0, 51, 153); R_ = h * .3; rs = h * .055
+        for i in range(12):
+            a0 = i * math.pi / 6; sx_, sy_ = w / 2 + math.cos(a0) * R_, h / 2 + math.sin(a0) * R_
+            pts = [(sx_ + math.cos(-math.pi / 2 + j * math.pi / 5) * (rs if j % 2 == 0 else rs * .42), sy_ + math.sin(-math.pi / 2 + j * math.pi / 5) * (rs if j % 2 == 0 else rs * .42)) for j in range(10)]
+            cv2.fillPoly(c, [np.round(np.array(pts) * 16).astype(np.int32)], (255, 204, 0), LA, shift=4)
+    elif design in ('no', 'se', 'fi'):   # Nordic crosses
+        bg, cr, inner = {'no': ((186, 12, 47), WH, (0, 32, 91)), 'se': ((0, 106, 167), (254, 204, 0), None), 'fi': (WH, (0, 47, 108), None)}[design]; c[:] = bg; cx_ = int(w * .36); a_ = int(h * .14); b_ = int(h * .07)
+        cv2.rectangle(c, (0, h // 2 - a_), (w, h // 2 + a_), cr, -1); cv2.rectangle(c, (cx_ - a_, 0), (cx_ + a_, h), cr, -1)
+        if inner: cv2.rectangle(c, (0, h // 2 - b_), (w, h // 2 + b_), inner, -1); cv2.rectangle(c, (cx_ - b_, 0), (cx_ + b_, h), inner, -1)
+    elif design == 'gl':   # Greenland: white over red, counter-changed disc
+        RED = (200, 16, 46); c[:h // 2] = WH; c[h // 2:] = RED; cx_, R_ = int(w * .37), int(h * .33)
+        cv2.ellipse(c, (cx_, h // 2), (R_, R_), 0, 180, 360, RED, -1, LA); cv2.ellipse(c, (cx_, h // 2), (R_, R_), 0, 0, 180, WH, -1, LA)
     elif isinstance(design, str) and design[:3] in ('h3:', 'v3:', 'h2:', 'v2:'):   # custom stripes: "h3:#aa0000,#ffffff,#0000aa"
         cols = [tuple(int(x.strip('#')[i:i + 2], 16) for i in (0, 2, 4)) for x in design[3:].split(',')]
         (hs if design[0] == 'h' else vs)(*cols)
@@ -230,7 +243,7 @@ def S_bigtext(img, d, t, ctx):
     """{type:bigtext, text:'1819', pos:[x,y], size:120, color, t0,t1}  big bold pop-in stamp (years, short shouts)"""
     p, out = _life(d, t, .35)
     if p <= .01 or out <= .01: return
-    sz = int(d.get('size', 120) * _K()); sp = _txt(d['text'], d.get('wt', 'ExtraBold'), sz, d.get('color', [255, 255, 255]), d.get('glow'), d.get('stroke', 0))
+    sz = int(d.get('size', 120) * _K()); sp = _txt(d['text'], d.get('wt', 'ExtraBold'), sz, d.get('color', [255, 255, 255]), d.get('glow'), int(round(d.get('stroke', 0) * _K())))   # stroke in px @1080 wide, scaled like the text
     blit(img, sp, d.get('pos', [.5, .45])[0] * C.W, d.get('pos', [.5, .45])[1] * C.H, p, p, d.get('rot', 0), out)
     if 'strike' in d and t >= d['strike']:
         q = e_out(seg(t, d['strike'], d['strike'] + .3)); x = d.get('pos', [.5, .45])[0] * C.W; y = d.get('pos', [.5, .45])[1] * C.H; hw = (sp.shape[1] - 60 - (2 * _glow_pad(sz) if d.get('glow') else 0)) / 2 * p
@@ -274,6 +287,7 @@ def _shear(sp, k):
 def draw_captions(img, spec, t):
     cfg = spec.get('captions')
     if not cfg or cfg.get('off'): return
+    if any(a <= t < b for a, b in cfg.get('hide', [])): return   # e.g. hide the captions while a big on-screen title says the same words
     gs = _cap_groups(spec); g = next((g for g in gs if g['t0'] - .02 <= t < g['t1']), None)
     if not g: return
     ital = any(a <= g['t0'] + .01 < b for a, b in cfg.get('italic', []))
@@ -376,6 +390,21 @@ def L_fly(img, cam, mp, d, t, ctx):
         pop = e_back(clamp(u * 5)) if u < .2 else 1.0
         blit(img, spr, x, y, f * pop, f * pop, math.sin(t * 6 + i) * .2, 1.0)
 
+# ------------------------------------------------------------------ map-anchored sprite (badge/icon pinned to a place; rides the floating map)
+def L_msprite(img, cam, mp, d, t, ctx):
+    """{type:msprite, lonlat|region, file:'assets/badge_x.png'|'@coin:..', size: frac of W, t0, t1, dx, dy (frac), bob, rot, spin (rad/s), scale_keys:[[t,k],..]}"""
+    p, out = _life(d, t, .35)
+    if p <= .01 or out <= .01: return
+    c, _ = _anchor(cam, mp, d)
+    if c is None: return
+    spr = builtin(d['file'], ctx['ws'].root); k = 1.0
+    if d.get('scale_keys'):
+        ks = sorted(d['scale_keys'], key=lambda q: q[0]); k = ks[0][1] if t <= ks[0][0] else ks[-1][1]
+        for a_, b_ in zip(ks[:-1], ks[1:]):
+            if a_[0] <= t <= b_[0]: k = a_[1] + (b_[1] - a_[1]) * e_io(seg(t, a_[0], b_[0]))
+    f = d.get('size', .1) * C.W * k / spr.shape[1] * clamp(p, 0, 1.2); x = c[0] + d.get('dx', 0) * C.W; y = c[1] + d.get('dy', 0) * C.H + math.sin(t * 2.6 + d['t0']) * d.get('bob', .004) * C.H
+    blit(img, spr, x, y, f, f, d.get('rot', 0) + math.sin(t * 1.9 + d['t0']) * .04 + d.get('spin', 0) * (t - d['t0']), out)
+
 # ------------------------------------------------------------------ screen flag sticker + dark backing panel
 def S_flag(img, d, t, ctx):
     """{type:sflag, design:'br', pos:[x,y], size: frac of W (flag width, default .14), t0, t1, rot}"""
@@ -397,5 +426,5 @@ def S_panel(img, d, t, ctx):
 
 # ------------------------------------------------------------------ registration
 def register(scene):
-    scene.MAP_LAYERS.update({'face': L_face, 'tag': L_tag, 'target': L_target, 'fflag': L_fflag, 'fly': L_fly})
+    scene.MAP_LAYERS.update({'face': L_face, 'tag': L_tag, 'target': L_target, 'fflag': L_fflag, 'fly': L_fly, 'msprite': L_msprite})
     scene.SCREEN_LAYERS.update({'bigtext': S_bigtext, 'ticker': S_ticker, 'sface': S_face, 'sprite': S_sprite, 'sflag': S_flag, 'panel': S_panel})
