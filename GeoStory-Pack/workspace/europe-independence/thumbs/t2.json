@@ -1,0 +1,112 @@
+{
+ "workspace": "/home/user/Bipin-trading-/GeoStory-Pack/workspace/europe-independence",
+ "format": "9x16",
+ "t": 0.5,
+ "tint": [
+  1.08,
+  1.08,
+  1.08
+ ],
+ "shot": {
+  "type": "map",
+  "plate": "europe",
+  "camera": [
+   {
+    "t": 0,
+    "lonlat": [
+     19.2,
+     51.0
+    ],
+    "view_km": 1500,
+    "rot": 0,
+    "pitch": -0.08
+   },
+   {
+    "t": 1,
+    "lonlat": [
+     19.2,
+     51.0
+    ],
+    "view_km": 1500,
+    "rot": 0,
+    "pitch": -0.08,
+    "ease": "lin"
+   }
+  ],
+  "layers": [
+   {
+    "type": "zonefill",
+    "t0": -5,
+    "regions": [
+     "Poland"
+    ],
+    "color": [
+     235,
+     50,
+     80
+    ],
+    "fill_s": 1.0,
+    "out_s": 0.5,
+    "fill_a": 0.78,
+    "rim": 4,
+    "rim_gain": 0.55,
+    "sweep": false
+   },
+   {
+    "type": "fflag",
+    "t0": -3,
+    "lonlat": [
+     21.01,
+     52.23
+    ],
+    "design": "pl",
+    "size": 0.2,
+    "dy": 0.06
+   },
+   {
+    "type": "bars",
+    "t0": -3,
+    "title": "DEFENSE SPENDING, % OF GDP",
+    "decimals": 2,
+    "unit": "%",
+    "scale": 1.6,
+    "bar_x": 0.33,
+    "bar_w": 0.39,
+    "rows": [
+     [
+      "POLAND",
+      4.48,
+      true,
+      [
+       235,
+       50,
+       80
+      ]
+     ],
+     [
+      "U.S.",
+      3.22,
+      false,
+      [
+       70,
+       196,
+       200
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ "text": {
+  "words": [
+   "POLAND",
+   "VS",
+   "AMERICA"
+  ],
+  "highlight": [
+   "POLAND"
+  ],
+  "pos": "bottom",
+  "size": 108
+ }
+}

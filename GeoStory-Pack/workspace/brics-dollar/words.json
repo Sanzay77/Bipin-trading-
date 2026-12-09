@@ -1,0 +1,767 @@
+[
+{
+"word": "What",
+"start": 0.0,
+"end": 0.16
+},
+{
+"word": "if",
+"start": 0.24,
+"end": 0.32
+},
+{
+"word": "the",
+"start": 0.36,
+"end": 0.4
+},
+{
+"word": "world",
+"start": 0.56,
+"end": 0.88
+},
+{
+"word": "stopped",
+"start": 0.96,
+"end": 1.36
+},
+{
+"word": "using",
+"start": 1.44,
+"end": 1.68
+},
+{
+"word": "the",
+"start": 1.72,
+"end": 1.76
+},
+{
+"word": "US",
+"start": 1.92,
+"end": 2.16
+},
+{
+"word": "dollar?",
+"start": 2.24,
+"end": 2.72
+},
+{
+"word": "A",
+"start": 3.28,
+"end": 3.36
+},
+{
+"word": "group",
+"start": 3.44,
+"end": 3.6
+},
+{
+"word": "of",
+"start": 3.68,
+"end": 3.84
+},
+{
+"word": "powerful",
+"start": 3.92,
+"end": 4.32
+},
+{
+"word": "economies",
+"start": 4.4,
+"end": 5.04
+},
+{
+"word": "called",
+"start": 5.12,
+"end": 5.36
+},
+{
+"word": "BRICS",
+"start": 5.52,
+"end": 6.0
+},
+{
+"word": "wants",
+"start": 6.16,
+"end": 6.48
+},
+{
+"word": "more",
+"start": 6.6,
+"end": 6.72
+},
+{
+"word": "control",
+"start": 7.0,
+"end": 7.28
+},
+{
+"word": "over",
+"start": 7.36,
+"end": 7.52
+},
+{
+"word": "how",
+"start": 7.6,
+"end": 7.76
+},
+{
+"word": "countries",
+"start": 7.84,
+"end": 8.24
+},
+{
+"word": "trade",
+"start": 8.32,
+"end": 8.56
+},
+{
+"word": "money.",
+"start": 8.64,
+"end": 9.16
+},
+{
+"word": "It",
+"start": 9.36,
+"end": 9.52
+},
+{
+"word": "brings",
+"start": 9.56,
+"end": 9.76
+},
+{
+"word": "together",
+"start": 9.84,
+"end": 10.16
+},
+{
+"word": "China,",
+"start": 10.24,
+"end": 10.88
+},
+{
+"word": "India,",
+"start": 10.96,
+"end": 11.6
+},
+{
+"word": "Russia,",
+"start": 11.68,
+"end": 12.24
+},
+{
+"word": "Brazil",
+"start": 12.48,
+"end": 12.72
+},
+{
+"word": "and",
+"start": 12.96,
+"end": 13.04
+},
+{
+"word": "others.",
+"start": 13.12,
+"end": 13.68
+},
+{
+"word": "That's",
+"start": 13.84,
+"end": 14.08
+},
+{
+"word": "nearly",
+"start": 14.12,
+"end": 14.48
+},
+{
+"word": "half",
+"start": 14.56,
+"end": 14.8
+},
+{
+"word": "the",
+"start": 14.84,
+"end": 14.88
+},
+{
+"word": "world's",
+"start": 14.96,
+"end": 15.28
+},
+{
+"word": "people.",
+"start": 15.36,
+"end": 16.16
+},
+{
+"word": "For",
+"start": 16.28,
+"end": 16.4
+},
+{
+"word": "decades,",
+"start": 16.52,
+"end": 17.2
+},
+{
+"word": "the",
+"start": 17.24,
+"end": 17.28
+},
+{
+"word": "US",
+"start": 17.36,
+"end": 17.6
+},
+{
+"word": "dollar",
+"start": 17.68,
+"end": 18.0
+},
+{
+"word": "has",
+"start": 18.16,
+"end": 18.32
+},
+{
+"word": "dominated",
+"start": 18.44,
+"end": 18.88
+},
+{
+"word": "global",
+"start": 18.96,
+"end": 19.2
+},
+{
+"word": "finance.",
+"start": 19.28,
+"end": 20.24
+},
+{
+"word": "But",
+"start": 20.32,
+"end": 20.4
+},
+{
+"word": "BRICS",
+"start": 20.48,
+"end": 20.72
+},
+{
+"word": "countries",
+"start": 20.8,
+"end": 21.2
+},
+{
+"word": "are",
+"start": 21.24,
+"end": 21.28
+},
+{
+"word": "exploring",
+"start": 21.36,
+"end": 21.84
+},
+{
+"word": "ways",
+"start": 21.92,
+"end": 22.16
+},
+{
+"word": "to",
+"start": 22.24,
+"end": 22.32
+},
+{
+"word": "trade",
+"start": 22.4,
+"end": 22.64
+},
+{
+"word": "in",
+"start": 22.68,
+"end": 22.72
+},
+{
+"word": "their",
+"start": 22.84,
+"end": 22.96
+},
+{
+"word": "own",
+"start": 23.04,
+"end": 23.2
+},
+{
+"word": "currencies",
+"start": 23.28,
+"end": 23.76
+},
+{
+"word": "instead.",
+"start": 24.04,
+"end": 24.56
+},
+{
+"word": "Here's",
+"start": 24.8,
+"end": 25.04
+},
+{
+"word": "the",
+"start": 25.08,
+"end": 25.12
+},
+{
+"word": "interesting",
+"start": 25.2,
+"end": 25.6
+},
+{
+"word": "part.",
+"start": 25.76,
+"end": 26.24
+},
+{
+"word": "They",
+"start": 26.32,
+"end": 26.4
+},
+{
+"word": "don't",
+"start": 26.44,
+"end": 26.56
+},
+{
+"word": "even",
+"start": 26.68,
+"end": 26.8
+},
+{
+"word": "need",
+"start": 26.96,
+"end": 27.12
+},
+{
+"word": "a",
+"start": 27.16,
+"end": 27.2
+},
+{
+"word": "new",
+"start": 27.28,
+"end": 27.36
+},
+{
+"word": "currency",
+"start": 27.44,
+"end": 27.84
+},
+{
+"word": "to",
+"start": 27.92,
+"end": 28.0
+},
+{
+"word": "challenge",
+"start": 28.08,
+"end": 28.4
+},
+{
+"word": "the",
+"start": 28.48,
+"end": 28.56
+},
+{
+"word": "dollar.",
+"start": 28.6,
+"end": 29.28
+},
+{
+"word": "They",
+"start": 29.36,
+"end": 29.44
+},
+{
+"word": "can",
+"start": 29.52,
+"end": 29.68
+},
+{
+"word": "build",
+"start": 29.76,
+"end": 29.84
+},
+{
+"word": "their",
+"start": 29.92,
+"end": 30.16
+},
+{
+"word": "own",
+"start": 30.24,
+"end": 30.4
+},
+{
+"word": "payment",
+"start": 30.48,
+"end": 30.72
+},
+{
+"word": "systems",
+"start": 30.88,
+"end": 31.36
+},
+{
+"word": "and",
+"start": 31.44,
+"end": 31.52
+},
+{
+"word": "settle",
+"start": 31.6,
+"end": 31.92
+},
+{
+"word": "more",
+"start": 32.04,
+"end": 32.16
+},
+{
+"word": "trade",
+"start": 32.24,
+"end": 32.56
+},
+{
+"word": "in",
+"start": 32.64,
+"end": 32.72
+},
+{
+"word": "local",
+"start": 32.8,
+"end": 33.04
+},
+{
+"word": "currencies.",
+"start": 33.12,
+"end": 34.24
+},
+{
+"word": "But",
+"start": 34.4,
+"end": 34.56
+},
+{
+"word": "there's",
+"start": 34.64,
+"end": 34.8
+},
+{
+"word": "a",
+"start": 34.84,
+"end": 34.88
+},
+{
+"word": "problem.",
+"start": 34.96,
+"end": 35.84
+},
+{
+"word": "China",
+"start": 35.92,
+"end": 36.24
+},
+{
+"word": "and",
+"start": 36.32,
+"end": 36.4
+},
+{
+"word": "India",
+"start": 36.48,
+"end": 36.8
+},
+{
+"word": "have",
+"start": 36.88,
+"end": 37.12
+},
+{
+"word": "different",
+"start": 37.28,
+"end": 37.44
+},
+{
+"word": "interests,",
+"start": 37.68,
+"end": 38.24
+},
+{
+"word": "and",
+"start": 38.28,
+"end": 38.32
+},
+{
+"word": "a",
+"start": 38.4,
+"end": 38.48
+},
+{
+"word": "common",
+"start": 38.64,
+"end": 38.8
+},
+{
+"word": "currency",
+"start": 38.88,
+"end": 39.28
+},
+{
+"word": "would",
+"start": 39.36,
+"end": 39.44
+},
+{
+"word": "be",
+"start": 39.52,
+"end": 39.6
+},
+{
+"word": "extremely",
+"start": 39.8,
+"end": 40.32
+},
+{
+"word": "difficult.",
+"start": 40.4,
+"end": 41.28
+},
+{
+"word": "The",
+"start": 41.36,
+"end": 41.44
+},
+{
+"word": "dollar",
+"start": 41.52,
+"end": 41.84
+},
+{
+"word": "still",
+"start": 42.0,
+"end": 42.16
+},
+{
+"word": "holds",
+"start": 42.24,
+"end": 42.48
+},
+{
+"word": "about",
+"start": 42.56,
+"end": 42.8
+},
+{
+"word": "57",
+"start": 42.88,
+"end": 43.44
+},
+{
+"word": "percent",
+"start": 43.52,
+"end": 44.0
+},
+{
+"word": "of",
+"start": 44.08,
+"end": 44.16
+},
+{
+"word": "global",
+"start": 44.32,
+"end": 44.48
+},
+{
+"word": "foreign",
+"start": 44.56,
+"end": 44.8
+},
+{
+"word": "exchange",
+"start": 44.88,
+"end": 45.28
+},
+{
+"word": "reserves.",
+"start": 45.36,
+"end": 46.32
+},
+{
+"word": "So,",
+"start": 46.44,
+"end": 46.88
+},
+{
+"word": "can",
+"start": 46.96,
+"end": 47.12
+},
+{
+"word": "BRICS",
+"start": 47.2,
+"end": 47.52
+},
+{
+"word": "really",
+"start": 47.68,
+"end": 48.0
+},
+{
+"word": "challenge",
+"start": 48.08,
+"end": 48.4
+},
+{
+"word": "America's",
+"start": 48.48,
+"end": 48.96
+},
+{
+"word": "financial",
+"start": 49.2,
+"end": 49.44
+},
+{
+"word": "dominance?",
+"start": 49.52,
+"end": 50.56
+},
+{
+"word": "The",
+"start": 50.64,
+"end": 50.72
+},
+{
+"word": "battle",
+"start": 50.88,
+"end": 51.04
+},
+{
+"word": "may",
+"start": 51.16,
+"end": 51.28
+},
+{
+"word": "not",
+"start": 51.4,
+"end": 51.52
+},
+{
+"word": "be",
+"start": 51.56,
+"end": 51.6
+},
+{
+"word": "about",
+"start": 51.76,
+"end": 51.92
+},
+{
+"word": "replacing",
+"start": 52.0,
+"end": 52.4
+},
+{
+"word": "the",
+"start": 52.48,
+"end": 52.56
+},
+{
+"word": "dollar",
+"start": 52.6,
+"end": 52.88
+},
+{
+"word": "overnight.",
+"start": 53.04,
+"end": 53.76
+},
+{
+"word": "It",
+"start": 53.84,
+"end": 53.92
+},
+{
+"word": "may",
+"start": 54.0,
+"end": 54.08
+},
+{
+"word": "be",
+"start": 54.16,
+"end": 54.24
+},
+{
+"word": "about",
+"start": 54.44,
+"end": 54.64
+},
+{
+"word": "slowly",
+"start": 54.72,
+"end": 55.12
+},
+{
+"word": "reducing",
+"start": 55.2,
+"end": 55.68
+},
+{
+"word": "the",
+"start": 55.76,
+"end": 55.84
+},
+{
+"word": "world's",
+"start": 55.92,
+"end": 56.08
+},
+{
+"word": "dependence",
+"start": 56.36,
+"end": 56.64
+},
+{
+"word": "on",
+"start": 56.72,
+"end": 56.8
+},
+{
+"word": "it.",
+"start": 56.88,
+"end": 57.36
+},
+{
+"word": "What",
+"start": 57.4,
+"end": 57.44
+},
+{
+"word": "do",
+"start": 57.52,
+"end": 57.56
+},
+{
+"word": "you",
+"start": 57.6,
+"end": 57.68
+},
+{
+"word": "think?",
+"start": 57.76,
+"end": 58.24
+}
+]
