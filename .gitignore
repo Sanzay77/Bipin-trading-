@@ -1,0 +1,9 @@
+# GeoStory Studio: installed deps, caches and render output (recreated by setup/setup.sh)
+GeoStory-Studio-Pack.zip
+GeoStory-Pack/setup/node_modules/
+GeoStory-Pack/workspace/_selftest/
+GeoStory-Pack/workspace/*/final_*.mp4
+GeoStory-Pack/workspace/*/frames/
+__pycache__/
+*.pyc
+*.tmp
